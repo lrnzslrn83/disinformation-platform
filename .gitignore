@@ -38,3 +38,34 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.bak
+
+# Prove: il repository è pubblico. Si pubblicano rapporti e materiale di valutazione; restano in locale registrazioni,
+# video, documenti scaricati da siti terzi (e le loro copie), dati di seduta ed esiti integrali rigenerabili.
+prove/**
+!prove/**/
+!prove/**/*.md
+!prove/valutazione/**/strumenti/**
+!prove/valutazione/**/congelato/**
+!prove/valutazione/**/esiti/**
+!prove/valutazione/**/casi_*
+!prove/valutazione/**/*.sha256
+!prove/valutazione/**/chiamate_tavily.json
+!prove/valutazione/**/query_*.json
+!prove/valutazione/**/anteprima_query.txt
+!prove/valutazione/**/ricerca.txt
+!prove/valutazione/**/diagnosi_selettore.txt
+!prove/valutazione/**/prima_dopo.txt
+!prove/valutazione/**/giudizi.csv
+!prove/valutazione/**/giudizi_agente.json
+!prove/valutazione/**/controlli_attribuzione.json
+!prove/valutazione/**/parti_riaperte.json
+!prove/valutazione/**/esiti_v*.json
+!prove/valutazione/**/regole_v7.json
+# Dentro le cartelle ammesse, restano comunque fuori:
+prove/valutazione/**/sessioni/**
+prove/valutazione/**/copie/**
+prove/valutazione/**/documenti_letti/**
+prove/valutazione/**/documenti_testo/**
+prove/valutazione/**/esiti/cache_*.json
+prove/valutazione/**/esiti/campione_*.json
+**/__pycache__/**

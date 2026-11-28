@@ -1,0 +1,80 @@
+{
+ "A1": {
+  "riferimento": null,
+  "ambiguo": [],
+  "soggetto": null,
+  "azione": "",
+  "oggetto": [],
+  "oggetto_testo": "",
+  "grandezza": null,
+  "primato": "",
+  "compiuta": false,
+  "percorso": "",
+  "righe": []
+ },
+ "A2": {
+  "riferimento": null,
+  "ambiguo": [],
+  "soggetto": null,
+  "azione": "",
+  "oggetto": [],
+  "oggetto_testo": "",
+  "grandezza": null,
+  "primato": "",
+  "compiuta": false,
+  "percorso": "",
+  "righe": []
+ },
+ "B1": {
+  "riferimento": null,
+  "ambiguo": [],
+  "soggetto": null,
+  "azione": "",
+  "oggetto": [],
+  "oggetto_testo": "",
+  "grandezza": null,
+  "primato": "",
+  "compiuta": false,
+  "percorso": "",
+  "righe": []
+ },
+ "B2": {
+  "riferimento": null,
+  "ambiguo": [],
+  "soggetto": null,
+  "azione": "",
+  "oggetto": [],
+  "oggetto_testo": "",
+  "grandezza": null,
+  "primato": "",
+  "compiuta": false,
+  "percorso": "",
+  "righe": []
+ },
+ "C1": {
+  "riferimento": null,
+  "ambiguo": [],
+  "soggetto": null,
+  "azione": "",
+  "oggetto": [],
+  "oggetto_testo": "",
+  "grandezza": null,
+  "primato": "",
+  "compiuta": false,
+  "percorso": "",
+  "righe": []
+ },
+ "C2": {
+  "riferimento": null,
+  "ambiguo": [],
+  "soggetto": null,
+  "azione": "",
+  "oggetto": [],
+  "oggetto_testo": "",
+  "grandezza": null,
+  "primato": "",
+  "compiuta": false,
+  "percorso": "",
+  "righe": []
+ }
+}

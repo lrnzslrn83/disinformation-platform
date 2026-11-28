@@ -1,0 +1,362 @@
+[
+ {
+  "n": 1,
+  "casella": "PDF-evento",
+  "claim_id": "clm_cfa7da3aa92e497f00d3",
+  "il": "2026-11-28T20:31:07+01:00",
+  "richiesta": {
+   "query": "Questo è il primo Governo, nella storia della nostra Repubblica, che effettivamente l'ha fatto, quindi è sicuramente un'iniziativa utile — quanti Governi in passato, in campagna elettorale, hanno promesso di eliminare il bollo auto?",
+   "max_results": 5,
+   "search_depth": "basic",
+   "include_answer": false,
+   "include_raw_content": false
+  },
+  "esito": "risposta",
+  "risultati": [
+   {
+    "titolo": "Legislatura 19ª - Aula - Resoconto stenografico della seduta n. 475 del 11/11/2026",
+    "url": "https://www.senato.it/show-doc?leg=19&tipodoc=Resaula&id=1528094&idoggetto=0&part=doc_dc",
+    "snippet": "quanti Governi in passato, in campagna elettorale, hanno promesso di eliminare il bollo auto? Questo è il primo Governo, nella storia della nostra Repubblica, che effettivamente l'ha fatto, quindi è sicuramente un'iniziativa utile. Non credo che questo decreto-legge sia inutile per gli italiani; certo, si deve fare di più e si sta cercando di fare di più. [...] TREVISI _(FI-BP-PPE)_. Signor Presidente, dai commenti dell'opposizione sembra quasi che il bollo auto l'abbiamo inserito, invece di toglierlo. Si dice che è un provvedimento inutile per gli italiani; eppure, pensando che milioni di cittadini non pagheranno più il bollo su un'auto di potenza inferiore agli 80 chilowatt, credo che per molti questo provvedimento si rivelerà invece una misura molto utile. Certo, il carovita è forte a causa dell'aumento dei prezzi petroliferi. Però, quanti Governi [...] Vi è poi il pezzo forte del provvedimento, che è contenuto nell'articolo 2, ossia la così denominata e rubricata nel testo del decreto esenzione dalla tassa automobilistica, quindi il tema del bollo con cui il Governo Meloni sperava di far tornare un innamoramento da parte degli elettori verso la propria azione nelle settimane in cui le piazze italiane erano affollate di proteste di diverso tipo, anche da parte di settori che non hanno guardato con antipatia al Governo, ma che sono stati"
+   },
+   {
+    "titolo": "Meloni abolisce il bollo auto, ma allontana il voto anticipato",
+    "url": "https://www.editorialedomani.it/politica/italia/governo-abolisce-bollo-auto-meloni-berlusconi-ncwt8tiz",
+    "snippet": "battaglia di Silvio Berlusconi che promise (senza realizzare) l’abolizione del bollo nell’ultimo giorno di campagna elettorale del 2008 e che, durante il governo, preferì poi abolire l’Imu sulla prima casa. «Gli altri propongono la patrimoniale, noi togliamo le tasse sulla proprietà», è stato lo slogan coniato dalla premier. [...] L’iniziativa è stata presentata con tutti gli onori: Meloni circondata dai due vicepremier Matteo Salvini e Antonio Tajani, gongolanti davanti a una misura certamente spendibile. In particolare per Forza Italia, che da sempre cavalca questo tema e lo aveva fatto anche a fine agosto con il governatore della Calabria Roberto Occhiuto, che in una intervista al Corriere della Sera aveva ipotizzato «l’abolizione del bollo auto per tutti». E Meloni lo ha parzialmente preso in parola. [...] Guai a scambiarla per misura elettorale perché non ci sono elezioni alle porte, è l’avvertimento della premier Giorgia Meloni nella conferenza stampa post Consiglio dei ministri. Il suo governo ha abolito il bollo auto per le vetture di piccola e media potenza fino a 80 kilowattora (circa il 70 per cento dei mezzi in circolazione) e l’esenzione vale anche per i motocicli, ma ogni cittadino avrà diritto a una sola agevolazione. «Finché ho una maggioranza solida per governare intendo governare»"
+   },
+   {
+    "titolo": "Bollo auto abolito, è scontro. Bonelli: «Mossa alla Cetto La Qualunque». Ecco quanto dura",
+    "url": "https://www.youtube.com/watch?v=xJEdUTydIIY",
+    "snippet": "«Il governo Meloni ha approvato la norma 'Cetto La Qualunque': via il bollo auto per il 2027 perché c’è la campagna elettorale, mentre si tagliano risorse alla sanità e alle Regioni. Una misura elettorale pagata con i soldi dei cittadini. Intanto gli italiani sono in ginocchio: hanno stipendi tra i più bassi d’Europa e devono fare i conti con la nuova stangata delle bollette elettriche. Invece di affrontare il caro vita e sostenere salari e servizi pubblici, il governo pensa alla campagna [...] ### Transcript\n[0:00] Il governo Meloni approva la norma cettola qualunque, via il bollo auto, ma solo per il 2027, perché c'è la campagna elettorale, tagliando risorse alla\n[0:08] sanità e alle regioni. Intanto gli italiani sono in ginocchio per la stangata della bolletta elettrica e perché hanno gli stipendi tra i più bassi in Europa.\n[0:17] Promessa mantenuta. Via il bollo auto e moto nel 2027. Tac. Qua Ministero delle Infrastrutture e dei trasporti. Era un [...] # Bollo auto abolito, è scontro. Bonelli: «Mossa alla Cetto La Qualunque». Ecco quanto dura\n## Channel: Il Messaggero (verified)\n131K subscribers\n49 likes\n\n### Description\n1,037 views\nPosted: 2026-09-16\n«Abbiamo scelto di continuare il nostro lavoro di taglio delle tasse, siamo fieri di farlo, altri propongono la patrimoniale e noi cerchiamo di togliere le tasse sulla proprieta». Lo dice la premier Giorgia Meloni, in conferenza stampa a Palazzo Chigi dopo il Consiglio dei ministri."
+   },
+   {
+    "titolo": "Press conference with Giorgia Meloni following the Council of Ministers",
+    "url": "https://www.youtube.com/watch?v=TG8fxkhA4s8",
+    "snippet": "[6:12] Non è una novità questa proposta. Eh, siamo riusciti a raggiungere l'accordo\n[6:20] perché sono anni che noi parlavamo dell'abolizione del bollo. Era stata spesso anche nei programmi de del\n[6:27] centrodestra siamo riusciti a raggiungere questo impegno, a raggiungere questo risultato che è figlio anche di di una visione\n[6:36] politica, meno tasse per favorire la crescita. Quindi per noi di Forza Italia è stata sempre il taglio del del bollo [...] [2:47] e come avete già visto per le famiglie ci siamo concentrati sul modo più facile di aiutare chi usa il carburante, cioè i\n[2:55] possessori di veicoli. Abbiamo deciso di abolire in modo strutturale il bollo auto per tutte le macchine di piccola e media\n[3:04] potenza, cioè quelle che hanno fino a 80 che quelle fino a 80 kW.\n[3:10] Si tratta di oltre il 70% delle auto in circolazione. Sono più di\n[3:16] 13,2 milioni di veicoli, cioè quelli più utilizzati in città dalle famiglie. Eh, [...] [9:42] parco moto e molto semplicemente la Panda, la 500, la Clio,\n[9:51] la Yaris, la Polo, che è la stragrande maggioranza del parco circolante che c'è attualmente in Italia.\n[10:00] Ministro Giorgetti, diciamo, era un desiderata\n[10:07] questa dellaeliminazione del bollo auto, ovviamente per le fasce che sono state richiamate\n[10:13] e ci siamo arrivati in modo, diciamo, sofferto, valutando tante opzioni, come ha detto la presidente del Consiglio."
+   },
+   {
+    "titolo": "Conferenza stampa del Consiglio dei Ministri n. 189",
+    "url": "https://www.youtube.com/watch?v=qH6eGFtW4Ik",
+    "snippet": "[6:36] perché sono anni che noi parlavamo dell'abolizione del bollo. Era stata spesso anche nei programmi de del\n[6:44] centrodestra siamo riusciti a raggiungere questo impegno, a raggiungere questo risultato che è figlio anche di di una visione\n[6:53] politica, meno tasse per favorire la crescita. Quindi per noi di Forza Italia è stata sempre il taglio del del bollo [...] [3:04] e come avete già visto per le famiglie ci siamo concentrati sul modo più facile di aiutare chi usa il carburante, cioè i\n[3:12] possessori di veicoli, abbiamo deciso di abolire in modo strutturale il bollo auto per tutte le macchine. di piccola e media\n[3:21] potenza, cioè quelle che hanno fino a 80 che quelle fino a 80 kW.\n[3:26] Si tratta di oltre il 70% delle auto in circolazione. Sono più di\n[3:33] 13,2 milioni di veicoli, cioè quelli più utilizzati in città dalle famiglie. [...] [10:03] la Panda, la 500, la Clio, la Yaris, la Polo, che è la stragrande\n[10:11] maggioranza del parco circolante che che c'è attualmente in Italia.\n[10:17] Ministro Giorgetti, diciamo, era un desiderata\n[10:23] questa liinazione del bollo auto, ovviamente per le fasce che sono state richiamate.\n[10:29] Eh, ci siamo arrivati in modo, diciamo, sofferto, valutando tante opzioni, come ha detto la presidente del Consiglio."
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "casella": "SRT-evento",
+  "claim_id": "clm_8021d25efd7884c3c14d",
+  "il": "2026-11-28T20:31:15+01:00",
+  "richiesta": {
+   "query": "menche meno nei paesi dell'Europa dell'Est, come l'Acecoslovacchia, dove il tetativo di Dukecek di creare un socialismo dal volto umano, provocò una sanguinosa restaurazione del domino soggetico",
+   "max_results": 5,
+   "search_depth": "basic",
+   "include_answer": false,
+   "include_raw_content": false
+  },
+  "esito": "risposta",
+  "risultati": [
+   {
+    "titolo": "Nexo (NEXO) prezzo, grafici, capitalizzazione di mercato e altre metriche | CoinMarketCap",
+    "url": "https://coinmarketcap.com/it/currencies/nexo",
+    "snippet": "Trenchev, che ha agito come volto pubblico della leadership di Nexo, ha un record di sostegno per una più ampia adozione della blockchain e della criptovaluta, in particolare come membro del parlamento dell'Assemblea Nazionale della Bulgaria dal 2015 al 2017, dove ha organizzato l 'implementazione di soluzioni blockchain per servizi di e-government, nonché spesso commenti sugli eventi attuali alla criptovaluta e alla finanza digitale ai media mainstream, tra cui Bloomberg, The Independent e [...] 28 Jul 2026\n\n🔹 Nexo lancia la sua carta in Argentina, offrendo un interesse del 13% e un cashback del 10%, migliorando la flessibilità finanziaria in America Latina.\n\n📈 Nelle ultime 24 ore, il prezzo di Nexo è variato del +2.52% a $0.74 e il volume degli scambi è variato del +11.01% a $7.01m.\n\n09 Jul 2026\n\nGuarda tutto\n\n## Nexo Community\n\nCommunity Trade\n\nApprofondimenti Sociali\n\nVedi di più\n\nAttenzione 24h\n\n72.40\n\n11.55%\n\nSentiment 24h\n\nNeutrale\n\n+\n\n+\n\nTop Influencer\n\nImage 62\n\nNexo\n\nNeutrale [...] 29 Apr 2025\n\n🔹 Nexo rientra nel mercato statunitense dopo l'accordo con la SEC, offrendo conti crypto ad alto rendimento e opzioni di trading con 11 miliardi di dollari in asset, risolvendo un'indagine in Bulgaria e procedendo con le registrazioni nel Regno Unito.\n\n📈 Nelle ultime 24 ore, il prezzo di Nexo è variato del +1.58% a $1.2 e il volume degli scambi è variato del +40.55% a $20.54m.\n\n28 Apr 2025"
+   },
+   {
+    "titolo": "Meno scartoffie, più cucina: l'AI di Ordinoo restituisce tempo ai ristoratori - Notizie sulla Ristorazione, Horeca e Foodservice HorecaNews.it",
+    "url": "https://horecanews.it/meno-scartoffie-piu-cucina-lai-di-ordinoo-restituisce-tempo-ai-ristoratori",
+    "snippet": "RISTORAZIONE - Una startup italiana ha sviluppato una piattaforma basata sull'intelligenza artificiale che automatizza gli adempimenti amministrativi di ristoranti, bar e strutture ricettive: ordini ai fornitori, controllo costi, gestione del magazzino e registri HACCP. Si tratta di Ordinoo, realtà lanciata a gennaio 2026 e specializzata in soluzioni tecnologiche per il settore Horeca, che con la sua piattaforma SaaS digitalizza e centralizza i flussi operativi e amministrativi di ristoranti, [...] di ristoranti, hotel e attività food & beverage, contando già oltre 200 clienti. L'obiettivo è restituire tempo ai ristoratori, che secondo il report FIPE 2026 dedicano circa il 55% della giornata a incombenze operative invece che a cucina e servizio. Lo stesso report segnala che quasi la metà dei locali chiude entro i primi cinque anni di attività. [...] # Meno scartoffie, più cucina: l'AI di Ordinoo restituisce tempo ai ristoratori\n\n## Ordinoo, startup Horeca lanciata nel 2026, automatizza ordini, costi, magazzino e HACCP per ridurre la burocrazia dei ristoratori.\n\nMeno scartoffie, più cucina: l'AI di Ordinoo restituisce tempo ai ristoratori"
+   },
+   {
+    "titolo": "Marsh | Leader nei servizi di gestione del rischio, strategia, capitale umano e investimenti",
+    "url": "https://www.marsh.com/it-it/home.html",
+    "snippet": "Marsh Logo\n\n United States(English)\n China(Chinese)\n Taiwan(Chinese)\n United Kingdom(English)\n Czechia(Czech)\n Denmark(Danish)\n Netherlands(Dutch)\n France(Français)\n Canada(Français)\n Italia(Italiano)\n 日本(日本語)\n Deutschland(Deutsch)\n Hungary(Hungarian)\n Kazakhstan(Kazakh)\n Poland(Polish)\n Portugal(Portuguese)\n Romania(Romanian)\n Russia(Russian)\n Slovakia(Slovak)\n Brazil(Portuguese)\n (Español)\n España(Español)\n Turkey(Turkish)\n Ukraine(Ukrainian) [...] Le crescenti tensioni in Medio Oriente stanno alimentando l'incertezza a livello globale. Scoprite che cosa significa per le vostre operations, per la vostra supply chain e per il modo in cui gestite il rischio.\n Businesswoman staring out the window thinking \n\n  ### People Risk Report 2026 [...] Per Marsh è motivo di orgoglio essere Official Risk Partner, Official Insurance Brokering Partner e Official Reinsurance Partner di Formula 1®.\n\nScoprite la partnership\n\n#### Prospettive sulle sfide dei leader di oggi\n\nRicerche e analisi da tutte le aree di Marsh sui temi che plasmano il vostro business.\n\n A cargo ship sailing through rough seas. \n\n  ### Rischio geopolitico"
+   },
+   {
+    "titolo": "Apri una Dutch BV da 3 a 5 giorni | Intercompany Solutions",
+    "url": "https://it.intercompanysolutions.com/start-horticulture-business",
+    "snippet": "Sophie Laurent\n\n20 / 07 / 2026\n\nSlight delay due to a missing apostille on my side, but the team helped me fix it quickly.\n\nMexico\n\nAvviare un'attività nei Paesi Bassi richiede in genere da 3 a 5 giorni lavorativi e può essere fatto completamente a distanza. La struttura più comune è la Dutch BV (società a responsabilità limitata).\n\nCostituzione societaria completamente a distanza per imprenditori internazionali. [...] Scelto da oltre 2000 imprenditori internazionali, offriamo un modo rapido, completamente a distanza e conforme per costituire la tua società nei Paesi Bassi.\n\nApri la tua società olandese con serenità, gestita dall'inizio alla fine da un unico team specializzato.\n\nValutazione media di 4.7 basata su 200 recensioni verificate.\n\nIntercompany Solutions\n\nBased on 200reviews [...] Supporto completo per contabilità, dichiarazioni IVA, imposta sulle società e bilancio annuale per la tua società olandese.\n\nAssistenza continuativa per la conformità aziendale, la richiesta della partita IVA e la gestione amministrativa nei Paesi Bassi.\n\nNon sei ancora pronto a parlare? Scarica la nostra guida gratuita sulla costituzione di società nei Paesi Bassi, sui costi, sulle tempistiche e sulla conformità normativa.\n\nScarica la brochure\n\nPerché scegliere Intercompany Solutions"
+   },
+   {
+    "titolo": "Marsh | Leader nei servizi di gestione del rischio, strategia, capitale umano e investimenti",
+    "url": "https://www.marsh.com/it/it/home.html",
+    "snippet": "Le crescenti tensioni in Medio Oriente stanno alimentando l'incertezza a livello globale. Scoprite che cosa significa per le vostre operations, per la vostra supply chain e per il modo in cui gestite il rischio.\n\nBusinesswoman staring out the window thinking\n\n### People Risk Report 2026 [...] Per Marsh è motivo di orgoglio essere Official Risk Partner, Official Insurance Brokering Partner e Official Reinsurance Partner di Formula 1®.\n\n#### Prospettive sulle sfide dei leader di oggi\n\nRicerche e analisi da tutte le aree di Marsh sui temi che plasmano il vostro business.\n\nRicerche e analisi da tutte le aree di Marsh sui temi che plasmano il vostro business.\n\nA cargo ship sailing through rough seas.\n\n### Rischio geopolitico [...] Marsh McLennan ha cambiato il proprio brand in Marsh a partire da gennaio 2026. Si tratta di un cambiamento della nostra strategia di brand, non della nostra struttura di business. Continueremo ad assistere i clienti come facciamo oggi in ambito risk, strategy, people e investments; gli attuali team dedicati ai clienti e i contratti restano in essere. Un unico brand ci aiuta a offrire ancora più valore ai nostri clienti e un’esperienza più integrata."
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "casella": "PDF-numero",
+  "claim_id": "clm_810eb39c3c1e0f4cfd7e",
+  "il": "2026-11-28T20:31:39+01:00",
+  "richiesta": {
+   "query": "8,2 miliardi e poi un miliardo per un piano sociale per il clima, per un pacchetto complessivo di circa 15 miliardi — Alleanza Verdi e Sinistra propone la bolletta sociale. Buona idea",
+   "max_results": 5,
+   "search_depth": "basic",
+   "include_answer": false,
+   "include_raw_content": false
+  },
+  "esito": "risposta",
+  "risultati": [
+   {
+    "titolo": "Cosa c’è nel Piano sociale per il clima varato dal Governo - ASviS",
+    "url": "https://asvis.it/cosa-ce-nel-piano-sociale-per-il-clima-varato-dal-governo",
+    "snippet": "È in questo quadro che, all’inizio di agosto, il Consiglio dei ministri ha approvato il Piano sociale per il clima (Psc), lo strumento con cui il governo punta ad attenuare gli effetti economici e sociali dell’Ets2. La dotazione complessiva ammonta a 9,346 miliardi di euro, di cui 7,01 miliardi provenienti dal Fondo europeo e 2,33 miliardi di cofinanziamento nazionale, pari al 25% del totale. Le risorse sono distribuite in quattro categorie: riqualificazione energetica degli edifici, mobilità [...] Sul fronte edilizio, il Piano concentra 1,95 miliardi di euro sull’edilizia residenziale pubblica tra il 2027 e il 2032. Il finanziamento copre fino al 65% degli interventi sugli alloggi di proprietà pubblica, con priorità per quelli nelle classi energetiche più basse (F e G). L’obiettivo è riqualificare circa 15,6 milioni di metri quadrati, raggiungendo così oltre 220mila famiglie vulnerabili, con un risparmio stimato in più di 82mila tonnellate equivalenti di petrolio all’anno. [...] La componente di sostegno diretto al reddito si concentra in un’unica misura: il Bonus sociale energia plus. Il Bonus è pari a 1,34 miliardi di euro per il periodo 2028-2031 e riguarda le famiglie con Isee fino a 25mila euro. Il contributo è stabilito sia in base alla zona climatica di appartenenza (per tenere conto delle diverse esigenze di riscaldamento e raffrescamento) e viene concesso direttamente nella bolletta elettrica sotto forma di componente tariffaria negativa. Si stima che la"
+   },
+   {
+    "titolo": "Gruppo consiliare Alleanza Verdi e Sinistra Regione Toscana",
+    "url": "https://tavily.com/knowledge/company/wqlGi3CYfjrM",
+    "snippet": "# Gruppo consiliare Alleanza Verdi e Sinistra Regione Toscana\nID: wqlGi3CYfjrM\nLinkedIn: www.linkedin.com/company/gruppo-avs-toscana · 2 followers\nIndustry: Public Policy Offices\nCompany type: Government Agency\n\n## Headcount\n- Now: 0 · 0 quarterly · 0 monthly\n\n## Reputation\n- Open roles: 0"
+   },
+   {
+    "titolo": "STAGE (STAGE) prezzo, grafici, capitalizzazione di mercato e altre metriche | CoinMarketCap",
+    "url": "https://coinmarketcap.com/it/currencies/stage",
+    "snippet": "Sostanzialmente è esattamente ciò che è successo. Tesla ha informato gli investitori nel terzo trimestre che i perni personalizzati erano un collo di bottiglia per la affidabilità del suo robot umanoide. Alcune settimane dopo, è apparsa in registro tedesco una società chiamata Tesla Machining Technologies Management SE, registrata all'indirizzo di EMAG, un produttore di macchine utensili a Salach. Il 27 novembre 2026 Tesla ha ufficialmente presentato domanda all'ufficio antitrust tedesco per [...] © 2026 CoinMarketCap. Tutti i diritti riservati [...] Sono già bloccati in un deposito. Bruciarli ridurrebbe l’offerta futura, non eliminerebbe immediatamente 31,1 miliardi di XRP dagli scambi.\n\n  \n\n3⃣ Una minore offerta non garantisce necessariamente prezzi più alti. 📈\n\n  \n\nRipple ha restituito 700 milioni di XRP al deposito dopo il rilascio programmato di novembre. Non ogni token svincolato viene venduto.\n\n  \n\nA differenza di Image 80: Bitcoin$BTC , XRP ha un grande deposito aziendale che gli investitori monitorano regolarmente."
+   },
+   {
+    "titolo": "KEK AI (KEKAI) prezzo, grafici, capitalizzazione di mercato e altre metriche | CoinMarketCap",
+    "url": "https://coinmarketcap.com/it/currencies/kek-ai",
+    "snippet": "...Leggi tutto\n\nMostra originale\n\nAI\n\nImage 62: RENDERRENDER 2.68%\n\n57 2\n\n26.7K\n\n0\n\n0\n\n59\n\nImage 63\n\nCrypto.Andy\n\n· Nov 21\n\n123.86 Punteggio di influenza\n\nSegui\n\n🟠 Image 64: Bitcoin$BTC è inferiore alla base di costo della Strategia ma Saylor dice che questo mercato ribassista non assomiglia per niente al 2022 👀\n\n  \n\nI dati, per Bitcoin Treasuries:\n\n🔹 850.849 BTC, pari a ~$49,2 miliardi\n\n🔹 Costo totale: ~$64,2 miliardi, media di $75.454 per moneta\n\n🔹 Perdita carta: ~$15 miliardi [...] 🔹 mNAV (sulla base del valore di mercato): 0,98x, quindi il mercato valuta la Strategia leggermente al di sotto del suo Bitcoin\n\n  \n\nMatematica veloce: $49,2 miliardi ÷ 850.849 BTC significa che Image 65: Bitcoin$BTC è quotato vicino a $57.800, circa il 23% sotto il prezzo medio d'acquisto della Strategia 📉\n\n  \n\nCosa dice l'azienda sia cambiato rispetto al 2022:\n\n🔹 Riserve nette: negative allora, ~$35 miliardi adesso\n\n🔹 Collateral: 1/3 di BTC impegnati allora, zero adesso [...] → Strategy attualmente detiene 850.849 #BTC , acquistati per un totale di circa 64,2 miliardi di dollari.\n\n→ Il prezzo medio di acquisto risulta essere di 75.452 dollari per BTC.\n\n→ L'ultimo acquisto ufficialmente dichiarato dall'azienda è stato di 485 BTC per 33,4 milioni di dollari.\n\n→ Il BTC è recentemente sceso verso i 55.000 dollari prima di riprendersi sopra i 60.000 dollari."
+   },
+   {
+    "titolo": "Helmet.insure (HELMET) prezzo, grafici, capitalizzazione di mercato e altre metriche | CoinMarketCap",
+    "url": "https://coinmarketcap.com/it/currencies/helmet-insure",
+    "snippet": "È tornata a 0,94 da allora, ma è comunque sotto 1. Ciò significa che il mercato non pagherà il prezzo pieno per il Bitcoin di Saylor, anche se scontato.\n\nI numeri dietro sono duri. La strategia detiene 851.305 BTC, acquistati in media a circa 75.450 dollari cada uno. Questo rappresenta oltre 64 miliardi di dollari spesi, con un valore di circa 51 miliardi di dollari al prezzo attuale. Più di 12 miliardi di dollari di perdite su carta. [...] Holders Analysis\n\n| # | Indirizzo del wallet | Importo (HELMET) | Valore (EUR) | Percentuale |\n ---  --- \n\n|  |  |  |  |  |\n ---  --- \n| 1 | Image 87: Mdex: BSC PoolMdex: BSC Pool [...] Vendi\n\n0.001415\n\nWe are using the coin’s open price in the selected time frame to display ups (green) and downs (red) of the coin’s trend.\n\n2022 2023 2024 2025 2026\n\nAnalizza il grafico\n\n11\n\nEUR\n\n   PrezzoPrezzo   \n   Cap. di mercatoCap. di mercato  \n\n       \n   TradingViewTradingView    \n\nConfronta\n\n## Helmet.insure mercati\n\n   ##### Tutti\n##### Tutti  \n   ##### CEX\n##### CEX  \n   ##### DEX\n##### DEX"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "casella": "SRT-numero",
+  "claim_id": "clm_cf31d6d8d99eb807c532",
+  "il": "2026-11-28T20:31:45+01:00",
+  "richiesta": {
+   "query": "Sono milioni gli italiani che fuggono la delle campagne, scompare un intero strato sociale, il più antico ceto della storia, quello dei contadini — ancora il settore tre inante nella nostra economia. Dieci anni dopo, invece, l'industria in testa, seguita dal settore terziario",
+   "max_results": 5,
+   "search_depth": "basic",
+   "include_answer": false,
+   "include_raw_content": false
+  },
+  "esito": "risposta",
+  "risultati": [
+   {
+    "titolo": "L'Esodo Rurale che Cambiò l'Italia: Quello che la Campagna Insegnò alle Città (1950-1980)",
+    "url": "https://www.youtube.com/watch?v=aIm4tJDXrnc",
+    "snippet": "Tra il 1950 e il 1980 milioni di contadini lasciarono le campagne per inseguire il sogno del lavoro in fabbrica."
+   },
+   {
+    "titolo": "https://www.diesse.org/cm-files/2008/02/05/p-vignaroli-aspetti-dello-sviluppo-economico-e-sociale-nell.pdf",
+    "url": "https://www.diesse.org/cm-files/2008/02/05/p-vignaroli-aspetti-dello-sviluppo-economico-e-sociale-nell.pdf",
+    "snippet": "i contadini c'è, ovviamente, minore possibilità di lavoro nelle grandi città del nord. La diminuzione della percentuale degli agricoltori emigranti nel tempo è facilmente spiegabile poiché è un settore che non recupera dagli altri rami d'attività occupati, i quali vanno nel tempo solo riducendosi non solo in percentuale, ma anche numericamente. ASPETTI SOCIALI E CULTURALI DELLO SVILUPPO Trasformazioni sociali La cause del massiccio abbandono delle campagne si possono sostanzialmente riassumere [...] In sostanza il settore agricolo in Italia fungeva da contenitore per la manodopera non produttiva, grazie anche ad una politica governativa di sostegno alla piccola proprietà contadina tramite la concessione di crediti e assistenza. L'industria italiana era ancora in maggioranza orientata verso la produzione di beni \"primari\" (alimentare, abbigliamento e materiali edili) per il mercato nazionale ed assorbiva il 32,1% della popolazione lavorativa3. Le industrie erano concentrate nelle tre [...] politico. Capitalismo e cattolici Italiani dagli anni '30 alla società dei consumi A questo punto riflettiamo più sistematicamente sul rapporto tra sviluppo del capitalismo in Italia e ruolo dei cattolici nel Paese. L'atteggiamento della DC riguardo l'esodo dalle campagne non è frutto di una politica occasionale, ma affonda le sue radici almeno agli anni '30. Gli anni tra il 1918 e il 1939 segnano, dopo il massacro umano e psicologico della prima guerra mondiale, la definitiva perdita dei"
+   },
+   {
+    "titolo": "Fuga in campagna, in stile hippy:la sfida dei nuovi contadini anarchici",
+    "url": "https://www.corriere.it/cronache/15_febbraio_27/fuga-campagna-stile-hippy-sfida-nuovi-contadini-anarchici-96e7b160-be5c-11e4-abd1-822f1e0f1ed7.shtml",
+    "snippet": "Centinaia di giovani dell'area dei centri sociali lasciano le città per dedicarsi all'agricoltura: «Genuino clandestino» racconta la battaglia"
+   },
+   {
+    "titolo": "Scappo dalla campagna e torno in città",
+    "url": "https://confprofessioni.eu/scappo-dalla-campagna-e-torno-in-citta",
+    "snippet": "Nel trentennio 1951-81 la popolazione in Italia raggiunge quasi i 57 milioni di abitanti rispetto ai 47 milioni del secondo dopoguerra. Nei"
+   },
+   {
+    "titolo": "Una scomoda eredità per i territori italiani *",
+    "url": "https://lavoce.info/archives/114655/una-scomoda-eredita-per-i-territori-italiani",
+    "snippet": "I territori italiani che prima dell'Unità hanno vissuto frequenti cambi di sovranità registrano oggi una produttività del lavoro più bassa."
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "casella": "PDF-decisione",
+  "claim_id": "clm_f1318727213f1e89e2ed",
+  "il": "2026-11-28T20:32:11+01:00",
+  "richiesta": {
+   "query": "Senato votazione emendamento 2.9 identico a 2.10 non approvato DDL Senato n. 2045 XIX legislatura Delega al Governo per la riforma della disciplina dell'ordinamento della professione seduta n. 475 11 novembre 2026",
+   "max_results": 5,
+   "search_depth": "basic",
+   "include_answer": false,
+   "include_raw_content": false
+  },
+  "esito": "risposta",
+  "risultati": [
+   {
+    "titolo": "XIX Legislatura: progetti di legge attualmente in discussione - Avviso Pubblico",
+    "url": "https://www.avvisopubblico.it/home/home/cosa-facciamo/informare/osservatorio-parlamentare/attivita-legislativa/attivita-legislativa-nella-xix-legislatura/xix-legislatura-progetti-di-legge-attualmente-in-discussione",
+    "snippet": "L’Aula della Camera, nella seduta del 28 Maggio, ha approvato in prima lettura il testo che prevede la delega al Governo per la riforma della disciplina in tema di conflitto di interessi. Tra gli emendamenti respinti dalla Camera, si segnalano quelli che puntavano ad introdurre la nuova disciplina a livello parlamentare, con conseguente eliminazione della delega al Governo. Il testo passa dunque ora all’esame del Senato.\n\nEDILIZIA [...] Nella seduta del 7 Maggio, l’Aula ha preso atto dell’assenza di alcuni pareri e dopo breve discussione ha rinviato l’esame alla settimana entrante.\n\nL’Aula della Camera, nella seduta del 14 Maggio, ha proseguito la discussione della proposta di legge relativa alla delega al Governo per l’adeguamento della disciplina in tema di conflitto d’interessi. Il seguito della discussione è stato rinviato alla seduta del 21 Maggio. [...] La II Commissione Giustizia della Camera, nella seduta dell’11 Novembre, ha proseguito l’esame degli emendamenti presentati al testo che interviene sulla modifica della disciplina sul sequestro di dispositivi, sistemi informatici e telematici e memorie digitali: qui è disponibile il Dossier parlamentare."
+   },
+   {
+    "titolo": "Legislatura 19ª - 9ª Commissione permanente - Resoconto sommario n. 131 del 15/05/2024 | Senato della Repubblica",
+    "url": "https://www.senato.it/japp/bgt/showdoc/19/SommComm/0/1418507/index.html?part=doc_dc-sedetit_isr-ddlbl_dagimdf",
+    "snippet": "In esito a successive votazioni, la Commissione respinge gli emendamenti 2.5, 2.6, 2.7, 2.8, 2.9, 2.10, 2.11, 2.12, 2.13, 2.14, 2.15, 2.16, 2.17 e 2.18, mentre l'emendamento 2.19 decade.\n\nDopo che la Commissione ha respinto l'emendamento 2.20, il senatore POGLIESE (FdI) ritira l'emendamento 2.21.\n\nL'emendamento 2.22 risulta decaduto.\n\nPosti distintamente ai voti, gli emendamenti 2.23, 2.24, 2.25, 2.26, 2.27, 2.28, 2.29, 2.30, 2.31, 2.32, 2.33 e 2.34 sono respinti. [...] In esito a successive votazioni, la Commissione respinge gli emendamenti 2.5, 2.6, 2.7, 2.8, 2.9, 2.10, 2.11, 2.12, 2.13, 2.14, 2.15, 2.16, 2.17 e 2.18, mentre l'emendamento 2.19 decade.\n\nDopo che la Commissione ha respinto l'emendamento 2.20, il senatore POGLIESE (FdI) ritira l'emendamento 2.21.\n\nL'emendamento 2.22 risulta decaduto.\n\nPosti distintamente ai voti, gli emendamenti 2.23, 2.24, 2.25, 2.26, 2.27, 2.28, 2.29, 2.30, 2.31, 2.32, 2.33 e 2.34 sono respinti. [...] Pur ritenendo inaccettabile la scelta di comprimere i tempi dell'esame parlamentare a fronte di un periodo temporale di due anni concesso al Governo per l'attuazione della delega, reputa, infatti, che sia indifferibile l'avvio del processo di riforma del settore, anche alla luce degli approfondimenti compiuti nella scorsa legislatura."
+   },
+   {
+    "titolo": "XIX Legislatura - Lavori - Progetti di legge - Scheda del progetto di legge",
+    "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=2700",
+    "snippet": "- Per la disciplina della seduta, sull'uso del richiamo verbale per chi interrompe l'intervento di un deputato, per l'uso di un linguaggio consono alla discussione, per rivolgere la parola solo al Presidente d'Aula e per dei richiami all'ordine, nell'ambito della discussione dell'A.C. 2700-A., pag. [...] \"Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale degli esercenti le professioni sanitarie\" (2700)\n\nFase Iter: Approvato il 28 ottobre 2026. Trasmesso al Senato\n\nNatura: Disegno di legge ordinario\n\nTipologia: Collegato alla manovra di finanza pubblica\n\nPresentazione: Presentato il 13 novembre 2025\n\nRelatori in Commissione:\n\nRelatori in Assemblea:\n\nAssegnazione alla Commissione XII Affari sociali in sede Referente il 2 dicembre 2025 [...] di legge C. 2700, recante «Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale degli esercenti le professioni sanitarie»Audizioni informali, pag. 102"
+   },
+   {
+    "titolo": "I lavori parlamentari della settimana dall' 11 al 15 maggio",
+    "url": "https://www.anaao.it/content.php?cont=45374",
+    "snippet": "La Affari Sociali esaminerà il ddl Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale degli esercenti le professioni sanitarie (seguito esame C. 2700​ Governo – rel. Schifone) (Sono previste votazioni)  \nEsaminerà altresì i ddl sul servizio civile universale, la pdl sui medici di medicina generale e la pdl sul Registro nazionale degli orfani per crimini domestici. [...] L’Assemblea della Camera nell’arco di questa settimana esaminerà il decreto-legge sui prezzi dei carburanti, il ddl per la riforma dell'ordinamento forense e il ddl sulle terapie digitali. A seguire, si confronterà sul ddl costituzionale sulla tutela delle vittime di reato e sulla pdl sulla pubblicità delle sentenze di assoluzione o proscioglimento. Dibatterà sul DL sul salario giusto, sulla mozione sul rilancio della strategia nazionale delle aree interne, sul ddl sulla riforma [...] ddl sulla riforma dell'ordinamento della polizia locale e sulla pdl sulla programmazione dell'edilizia residenziale pubblica."
+   },
+   {
+    "titolo": "Progetti di legge approvati non promulgati o pubblicati",
+    "url": "https://www.parlamento.it/leg/ldl_new/v3/sldlelencoddlappnonpub.htm",
+    "snippet": "- Conversione in legge, con modificazioni, del decreto-legge 29 settembre 2026, n. 168, recante misure urgenti in materia di giustizia, di funzionalità del Ministero dell'interno e di impianti di interesse strategico nazionale\n  \n  Testo definitivamente approvato dal Senato il 24 novembre 2026\n- Disposizioni per l'istituzione di spazi adibiti all'allattamento e alla cura dei neonati presso istituti e luoghi della cultura\n  \n  Testo definitivamente approvato dal Senato il 11 novembre 2026 [...] - Misure di consolidamento e sviluppo del settore agricolo\n  \n  Testo definitivamente approvato dal Senato il 4 novembre 2026\n- Norme in materia di ordinamento giurisdizionale e di istituzione della Corte disciplinare\n  \n  Testo definitivamente approvato dal Senato il 30 ottobre 2025 [...] Testo definitivamente approvato dalla Camera il 26 novembre 2026\n- Conversione in legge, con modificazioni, del decreto-legge 8 ottobre 2026, n. 177, recante disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l'economia circolare e le bonifiche\n  \n  Testo definitivamente approvato dal Senato il 25 novembre 2026"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "casella": "PDF-evento",
+  "claim_id": "clm_cfa7da3aa92e497f00d3",
+  "il": "2026-11-28T20:32:39+01:00",
+  "richiesta": {
+   "query": "Questo è il primo Governo, nella storia della nostra Repubblica, che effettivamente l'ha fatto, quindi è sicuramente un'iniziativa utile — quanti Governi in passato, in campagna elettorale, hanno promesso di eliminare il bollo auto?",
+   "max_results": 5,
+   "search_depth": "basic",
+   "include_answer": false,
+   "include_raw_content": false,
+   "include_domains": [
+    "gov.it"
+   ]
+  },
+  "esito": "risposta",
+  "risultati": []
+ },
+ {
+  "n": 7,
+  "casella": "SRT-evento",
+  "claim_id": "clm_8021d25efd7884c3c14d",
+  "il": "2026-11-28T20:32:43+01:00",
+  "richiesta": {
+   "query": "menche meno nei paesi dell'Europa dell'Est, come l'Acecoslovacchia, dove il tetativo di Dukecek di creare un socialismo dal volto umano, provocò una sanguinosa restaurazione del domino soggetico",
+   "max_results": 5,
+   "search_depth": "basic",
+   "include_answer": false,
+   "include_raw_content": false,
+   "include_domains": [
+    "gov.it"
+   ]
+  },
+  "esito": "risposta",
+  "risultati": []
+ },
+ {
+  "n": 8,
+  "casella": "PDF-numero",
+  "claim_id": "clm_810eb39c3c1e0f4cfd7e",
+  "il": "2026-11-28T20:33:09+01:00",
+  "richiesta": {
+   "query": "8,2 miliardi e poi un miliardo per un piano sociale per il clima, per un pacchetto complessivo di circa 15 miliardi — Alleanza Verdi e Sinistra propone la bolletta sociale. Buona idea",
+   "max_results": 5,
+   "search_depth": "basic",
+   "include_answer": false,
+   "include_raw_content": false,
+   "include_domains": [
+    "gov.it"
+   ]
+  },
+  "esito": "risposta",
+  "risultati": [
+   {
+    "titolo": "Il CDM ha esaminato il Piano Sociale per il Clima: 9,3 miliardi per ...",
+    "url": "https://www.mase.gov.it/portale/-/il-cdm-ha-esaminato-il-piano-sociale-per-il-clima-9-3-miliardi-per-famiglie-microimprese-e-mobilita",
+    "snippet": "Il Piano prevede, per il periodo 2026-2032, sette miliardi finanziati dal Fondo sociale per il clima e 2,3 miliardi di cofinanziamento nazionale."
+   },
+   {
+    "titolo": "Il CDM ha esaminato il Piano Sociale per il Clima: 9,3 miliardi per famiglie, microimprese e mobilità - Ministero dell'Ambiente e della Sicurezza energetica",
+    "url": "https://www.mase.gov.it/portale/web/guest/-/il-cdm-ha-esaminato-il-piano-sociale-per-il-clima-9-3-miliardi-per-famiglie-microimprese-e-mobilita",
+    "snippet": "Title: Il CDM ha esaminato il Piano Sociale per il Clima: 9,3 miliardi per famiglie, microimprese e mobilità - Ministero dell'Ambiente e della Sicurezza energetica\n# Ministero dell'Ambiente e della Sicurezza Energetica. Cerca  Vai alla pagina di ricerca Vai alla pagina di ricerca. ## Il CDM ha esaminato il Piano Sociale per il Clima: 9,3 miliardi per famiglie, microimprese e mobilità. *Ora la trasmissione formale alla Commissione Europea. Il ministro Pichetto: “Coniuga impegno ambientale e tutela delle fasce più vulnerabili”*. Roma, 5 agosto - Il Consiglio dei ministri di martedì 4 agosto ha esaminato il Piano Sociale per il Clima, predisposto dal Ministero dell’Ambiente e della Sicurezza Energetica (MASE): si tratta dello strumento, dal valore complessivo di 9,3 miliardi di euro, costruito per accompagnare la transizione energetica e mitigare gli effetti economici e sociali derivanti dall’ETS2, il nuovo sistema europeo di scambio delle quote di emissione per l’edilizia e il trasporto stradale, operativo dal 2028. Il Piano prevede, per il periodo 2026-2032, sette miliardi finanziati dal Fondo sociale per il clima e 2,3 miliardi di cofinanziamento nazionale. Le risorse sono destinate a famiglie vulnerabili, microimprese e utenti vulnerabili dei trasporti. “Il Piano Sociale per il Clima – afferma il Ministro Gilberto Pichetto - accompagna la transizione energetica con misure concrete, coniugando gli impegni ambientali con la tutela delle fasce più vulnerabili, dunque nella direzione di una decarbonizzazione sostenibile a tutti i livelli”. Gli interventi si concentrano su quattro priorità: la riqualificazione energetica dell’edilizia residenziale pubblica e degli immobili delle microimprese; il sostegno all’elettrificazione dei consumi domestici; il potenziamento e la maggiore accessibilità del trasporto pubblico; un sostegno temporaneo al reddito attraverso il Bonus Sociale Energia Plus, che interesserà circa 4 milioni di famiglie ogni anno tra il 2028 e il 2031 con l’erogazione automatica del contributo in bolletta. A seguito dell’esame del Consiglio dei ministri, il MASE procederà alla trasmissione del Piano alla Commissione europea per la fase di negoziato formale per la successiva approvazione. Ultimo aggiornamento 05.08.2026. Torna in cima alla pagina."
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "casella": "SRT-numero",
+  "claim_id": "clm_cf31d6d8d99eb807c532",
+  "il": "2026-11-28T20:33:17+01:00",
+  "richiesta": {
+   "query": "Sono milioni gli italiani che fuggono la delle campagne, scompare un intero strato sociale, il più antico ceto della storia, quello dei contadini — ancora il settore tre inante nella nostra economia. Dieci anni dopo, invece, l'industria in testa, seguita dal settore terziario",
+   "max_results": 5,
+   "search_depth": "basic",
+   "include_answer": false,
+   "include_raw_content": false,
+   "include_domains": [
+    "governo.it",
+    "mef.gov.it",
+    "ragioneria.gov.it"
+   ]
+  },
+  "esito": "risposta",
+  "risultati": [
+   {
+    "titolo": "Assemblea nazionale 2026 della Croce Rossa Italiana, il messaggio del Presidente Meloni | www.governo.it",
+    "url": "https://www.governo.it/en/node/31579",
+    "snippet": "Enti svolgono nella costruzione del bene comune. È una scelta, quest’ultima, particolarmente importante, perché garantisce la stabilità del Terzo Settore e aiuta a preservarne il ruolo essenziale nel tessuto sociale della Nazione. [...] Siete uno dei volti più belli dell’Italia del Volontariato. È l’Italia di cui andiamo più orgogliosi, che ha scritto pagine indimenticabili e ha contributo a rendere grande la nostra Nazione. È un patrimonio unico, che questo Governo ha scelto di sostenere e rafforzare, con misure concrete. Abbiamo rilanciato l’attuazione della riforma del Terzo Settore e abbiamo prorogato al 2036 le norme sull’IVA per il Terzo Settore, riconoscendo la specificità delle attività che gli Enti svolgono nella [...] attendeva da oltre dieci anni e che permetterà di riconoscere la dignità, la responsabilità e la forza trasformativa dell’impegno gratuito di milioni di volontari."
+   },
+   {
+    "titolo": "Assemblea nazionale 2026 della Croce Rossa Italiana, il messaggio del Presidente Meloni | www.governo.it",
+    "url": "https://www.governo.it/it/articolo/assemblea-nazionale-2026-della-croce-rossa-italiana-il-messaggio-del-presidente-meloni",
+    "snippet": "Title: Assemblea nazionale 2026 della Croce Rossa Italiana, il messaggio del Presidente Meloni | www.governo.it\nCaro Presidente Valastro, carissimi volontari,  mi spiace davvero non aver potuto partecipare all’Assemblea nazionale 2026 della Croce Rossa Italiana e all’inaugurazione del nuovo Auditorium nella sede del Comitato nazionale a Roma, ma ci tenevo a farvi arrivare il mio saluto e il mio contributo. Con il vostro impegno, la vostra passione e la vostra dedizione, voi testimoniate quotidianamente che esiste un’alternativa all’indifferenza, al disinteresse, alla “cultura dello scarto”. In Italia e nel mondo, la Croce Rossa rappresenta una luce che illumina il cammino, la mano che sostiene, il cuore che ascolta e comprende. Lo dimostrate ogni giorno sul territorio nazionale con le Officine della Salute, gli sportelli sociali, le Farmacie solidali, le unità di strada, il numero di pubblica utilità, i progetti di inclusione sociale e lavorativa, l’aiuto nelle emergenze e nei disastri naturali, la tele-compagnia e il supporto psicologico da remoto, la distribuzione di beni alimentari e di prima necessità, gli interventi per l’accoglienza e l’assistenza dei migranti, i programmi di supporto e integrazione sociale. È l’Italia di cui andiamo più orgogliosi, che ha scritto pagine indimenticabili e ha contributo a rendere grande la nostra Nazione. Abbiamo rilanciato l’attuazione della riforma del Terzo Settore e abbiamo prorogato al 2036 le norme sull’IVA per il Terzo Settore, riconoscendo la specificità delle attività che gli Enti svolgono nella costruzione del bene comune. È una scelta, quest’ultima, particolarmente importante, perché garantisce la stabilità del Terzo Settore e aiuta a preservarne il ruolo essenziale nel tessuto sociale della Nazione. Mi riferisco alla decisione di alzare il tetto del 5x1000 da 510 a 625 milioni di euro e alla firma del decreto interministeriale che permette la certificazione - spendibile in ambito scolastico, lavorativo e nei concorsi pubblici - delle competenze acquisite nello svolgimento di attività o percorsi di volontariato. Un provvedimento, quest’ultimo, che il mondo associativo e del volontariato attendeva da oltre dieci anni e che permetterà di riconoscere la dignità, la responsabilità e la forza trasformativa dell’impegno gratuito di milioni di volontari. Rimanete fedeli alla vostra identità e ai vostri princìpi fondativi, perché sono il motore e la linfa della buona opera che svolgete ogni giorno."
+   },
+   {
+    "titolo": "Assemblea nazionale 2026 della Croce Rossa Italiana, il messaggio del Presidente Meloni | www.governo.it",
+    "url": "https://governo.it/it/articolo/assemblea-nazionale-2026-della-croce-rossa-italiana-il-messaggio-del-presidente-meloni",
+    "snippet": "Title: Assemblea nazionale 2026 della Croce Rossa Italiana, il messaggio del Presidente Meloni | www.governo.it\nCaro Presidente Valastro, carissimi volontari,  mi spiace davvero non aver potuto partecipare all’Assemblea nazionale 2026 della Croce Rossa Italiana e all’inaugurazione del nuovo Auditorium nella sede del Comitato nazionale a Roma, ma ci tenevo a farvi arrivare il mio saluto e il mio contributo. Con il vostro impegno, la vostra passione e la vostra dedizione, voi testimoniate quotidianamente che esiste un’alternativa all’indifferenza, al disinteresse, alla “cultura dello scarto”. In Italia e nel mondo, la Croce Rossa rappresenta una luce che illumina il cammino, la mano che sostiene, il cuore che ascolta e comprende. Lo dimostrate ogni giorno sul territorio nazionale con le Officine della Salute, gli sportelli sociali, le Farmacie solidali, le unità di strada, il numero di pubblica utilità, i progetti di inclusione sociale e lavorativa, l’aiuto nelle emergenze e nei disastri naturali, la tele-compagnia e il supporto psicologico da remoto, la distribuzione di beni alimentari e di prima necessità, gli interventi per l’accoglienza e l’assistenza dei migranti, i programmi di supporto e integrazione sociale. È l’Italia di cui andiamo più orgogliosi, che ha scritto pagine indimenticabili e ha contributo a rendere grande la nostra Nazione. Abbiamo rilanciato l’attuazione della riforma del Terzo Settore e abbiamo prorogato al 2036 le norme sull’IVA per il Terzo Settore, riconoscendo la specificità delle attività che gli Enti svolgono nella costruzione del bene comune. È una scelta, quest’ultima, particolarmente importante, perché garantisce la stabilità del Terzo Settore e aiuta a preservarne il ruolo essenziale nel tessuto sociale della Nazione. Mi riferisco alla decisione di alzare il tetto del 5x1000 da 510 a 625 milioni di euro e alla firma del decreto interministeriale che permette la certificazione - spendibile in ambito scolastico, lavorativo e nei concorsi pubblici - delle competenze acquisite nello svolgimento di attività o percorsi di volontariato. Un provvedimento, quest’ultimo, che il mondo associativo e del volontariato attendeva da oltre dieci anni e che permetterà di riconoscere la dignità, la responsabilità e la forza trasformativa dell’impegno gratuito di milioni di volontari. Rimanete fedeli alla vostra identità e ai vostri princìpi fondativi, perché sono il motore e la linfa della buona opera che svolgete ogni giorno."
+   },
+   {
+    "titolo": "Il Sottosegretario Mantovano partecipa al 3° Festival dell'«Umano Tutto Intero» | www.governo.it",
+    "url": "https://www.governo.it/it/articolo/il-sottosegretario-mantovano-partecipa-al-3-festival-dell-umano-tutto-intero/32094",
+    "snippet": "quel mattone. I mattoni valgono più delle persone. L’impresa prende il sopravvento e diventa l’idolo sul cui altare sacrificare anche l’essere umano. [...] Da qualche ora l’apologeta di “questa nostra amata patria” è al cospetto di quel Cristo, Signore del tempo e della storia, che per quasi un secolo egli ha servito con la testa e con il cuore. Una persona che mi è particolarmente cara qualche giorno fa mi diceva che le case di famiglia non si vendono, perché sono il luogo della memoria. Potremmo dire, sulla scia del card Ruini, che l’eredità di un popolo non si vende né si svalorizza, perché è passata dal sacrificio della carne e del sangue dei [...] Perché richiamo quella cerimonia e quanto detto in quell’occasione? Perché un quarto di secolo dopo sono incredibilmente attuali. Un’Italia coriandolizzata, oggi più di allora, si mostra, nonostante tutto, capace di momenti di autentica unità nazionale che le fanno recuperare consapevolezza del suo destino."
+   },
+   {
+    "titolo": "Il Sottosegretario Mantovano partecipa al 3° Festival dell'«Umano Tutto Intero» | www.governo.it",
+    "url": "https://www.governo.it/en/node/32094",
+    "snippet": "quel mattone. I mattoni valgono più delle persone. L’impresa prende il sopravvento e diventa l’idolo sul cui altare sacrificare anche l’essere umano. [...] Da qualche ora l’apologeta di “questa nostra amata patria” è al cospetto di quel Cristo, Signore del tempo e della storia, che per quasi un secolo egli ha servito con la testa e con il cuore. Una persona che mi è particolarmente cara qualche giorno fa mi diceva che le case di famiglia non si vendono, perché sono il luogo della memoria. Potremmo dire, sulla scia del card Ruini, che l’eredità di un popolo non si vende né si svalorizza, perché è passata dal sacrificio della carne e del sangue dei [...] Perché richiamo quella cerimonia e quanto detto in quell’occasione? Perché un quarto di secolo dopo sono incredibilmente attuali. Un’Italia coriandolizzata, oggi più di allora, si mostra, nonostante tutto, capace di momenti di autentica unità nazionale che le fanno recuperare consapevolezza del suo destino."
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "casella": "PDF-decisione",
+  "claim_id": "clm_f1318727213f1e89e2ed",
+  "il": "2026-11-28T20:33:42+01:00",
+  "richiesta": {
+   "query": "Senato votazione emendamento 2.9 identico a 2.10 non approvato DDL Senato n. 2045 XIX legislatura Delega al Governo per la riforma della disciplina dell'ordinamento della professione seduta n. 475 11 novembre 2026",
+   "max_results": 5,
+   "search_depth": "basic",
+   "include_answer": false,
+   "include_raw_content": false,
+   "include_domains": [
+    "senato.it"
+   ]
+  },
+  "esito": "risposta",
+  "risultati": [
+   {
+    "titolo": "Parlamento Italiano - Disegno di legge S. 2045 - 19ª Legislatura",
+    "url": "https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?tab=trattazioni_consultiva&did=60481",
+    "snippet": "Votazioni. Delega al Governo per la riforma della disciplina dell'ordinamento della professione di dottore commercialista e di esperto contabile. Titolo breve"
+   },
+   {
+    "titolo": "Atto Senato n. 2045",
+    "url": "https://www.senato.it/export/ddl/full/60481",
+    "snippet": "Atto Senato n. 2045. XIX Legislatura. Delega al Governo per la riforma della disciplina dell'ordinamento della professione di dottore commercialista e"
+   },
+   {
+    "titolo": "Disegni di legge e documenti maggiormente richiesti",
+    "url": "https://www.senato.it/leggi-e-documenti/disegni-di-legge/i-ddl-piu-richiesti",
+    "snippet": "| S.1663 | Delega al Governo per la riforma della disciplina degli ordinamenti professionali |  |\n| S.1623 | Delega al Governo per la determinazione dei livelli essenziali delle prestazioni |  |\n| S.1299 | Modifiche agli articoli 3 e 38 della Costituzione in materia di diritti delle persone con disabilità | Modifiche della Costituzione sui diritti delle persone con disabilità |\n| S.1295 | Disposizioni in materia di contrasto dei delitti informatici e del trattamento illecito di dati |  | [...] | S.1825 | Delega al Governo per l'adozione di misure in materia di riorganizzazione e potenziamento dell'assistenza territoriale e ospedaliera e revisione del modello organizzativo del Servizio sanitario nazionale | Riorganizzazione e potenziamento assistenza sanitaria |\n| S.1779 | Disposizioni in materia di protezione civile |  |\n| S.1715 _e connessi_ | Modifica dell'articolo 609-bis del codice penale in materia di violenza sessuale e di libera manifestazione del consenso |  | [...] | S.935 _e connessi_ | Modifiche alla parte seconda della Costituzione per l'elezione diretta del Presidente del Consiglio dei ministri, il rafforzamento della stabilità del Governo e l'abolizione della nomina dei senatori a vita da parte del Presidente della Repubblica | Modifiche costituzionali per l'introduzione dell'elezione diretta del Presidente del Consiglio dei ministri |"
+   },
+   {
+    "titolo": "Atti in calendario | Senato della Repubblica",
+    "url": "https://www.senato.it/leggi-e-documenti/ultimi-atti-pubblicati/calendario",
+    "snippet": "_\"Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale degli esercenti le professioni sanitarie\"_\n\n29/10/2026 [...] _\"Delega al Governo per la determinazione dei livelli essenziali delle prestazioni\"_\n\n11/08/2025 [...] _\"Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti dell'Unione europea - Legge di delegazione europea 2026\"_\n\n02/09/2026"
+   },
+   {
+    "titolo": "Notizie | Senato della Repubblica",
+    "url": "https://www.senato.it/attualita/in-copertina",
+    "snippet": "In apertura di seduta, l'Assemblea ha osservato qualche momento di raccoglimento in memoria dei caduti sul lavoro riportati dagli organi di stampa la scorsa settimana.\n\nNel calendario dei lavori della settimana, oltre all'eventuale seguito di argomenti non conclusi, anche la discussione del ddl n. 1623 di delega al Governo per la determinazione dei livelli essenziali delle prestazioni, collegato alla manovra di finanza pubblica.  \nSintesi dei lavori » [...] »_Disciplina dell'attività di acconciatore ed estetista:_ seguito discussione congiunta in sede redigente ddl nn. 1619 e 1807  \nSintesi dei lavori » [...] Nella seduta di martedì 24 novembre, con 76 voti favorevoli, nessun contrario e 59 astensioni, il Senato ha approvato definitivamente il ddl n. 2098 di conversione in legge, con modificazioni, del decreto-legge n. 168/2026, recante misure urgenti in materia di giustizia, di funzionalità del Ministero dell'interno e di impianti di interesse strategico nazionale, illustrato all'Assemblea dal senatore Rastrelli.  \nSintesi dei lavori »"
+   }
+  ]
+ }
+]

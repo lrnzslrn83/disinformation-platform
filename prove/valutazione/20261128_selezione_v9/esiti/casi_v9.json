@@ -1,0 +1,526 @@
+[
+ {
+  "id": "E1",
+  "gruppo": "emendamenti",
+  "nota": "solo il numero giusto",
+  "pertinente": true,
+  "attesa_candidata": true,
+  "candidata": true,
+  "categoria": "raccolto",
+  "errori": [],
+  "brano": "Seguito della discussione del disegno di legge: (1832) Disposizioni sui rifiuti raccolti nei porti. Passiamo all'emendamento 3.4, su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture.",
+  "coperta": "Passiamo all'emendamento 3.4 | su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture",
+  "aperta": "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "motivo": "nel brano 9 di 9 parole della frase principale (ne servono 4); documentato dal brano: Passiamo all'emendamento 3.4 | su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture; da verificare: attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "contesto_intervento": [],
+  "contesto": []
+ },
+ {
+  "id": "E2",
+  "gruppo": "emendamenti",
+  "nota": "solo un numero diverso",
+  "pertinente": false,
+  "attesa_candidata": false,
+  "candidata": false,
+  "categoria": "incompatibile",
+  "errori": [],
+  "brano": "Seguito della discussione del disegno di legge: (1832) Disposizioni sui rifiuti raccolti nei porti. Passiamo all'emendamento 3.1, su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture.",
+  "coperta": "",
+  "aperta": "Passiamo all'emendamento 3.4 | su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture",
+  "motivo": "numero diverso: il brano riguarda emendamento 3.1, non emendamento 3.4; nel documento nessun passaggio su emendamento 3.4 dello stesso atto riporta il fatto",
+  "contesto_intervento": [],
+  "contesto": []
+ },
+ {
+  "id": "E3",
+  "gruppo": "emendamenti",
+  "nota": "entrambi; la frase giusta è lontana e viene dopo quella sbagliata",
+  "pertinente": true,
+  "attesa_candidata": true,
+  "candidata": true,
+  "categoria": "raccolto",
+  "errori": [],
+  "brano": "Passiamo all'emendamento 3.4, su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture.",
+  "coperta": "Passiamo all'emendamento 3.4 | su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture",
+  "aperta": "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "motivo": "nel brano 9 di 9 parole della frase principale (ne servono 4); documentato dal brano: Passiamo all'emendamento 3.4 | su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture; da verificare: attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "contesto_intervento": [],
+  "contesto": []
+ },
+ {
+  "id": "E4",
+  "gruppo": "emendamenti",
+  "nota": "entrambi; il fatto è dell'altro numero, il 3.4 è solo annunciato",
+  "pertinente": false,
+  "attesa_candidata": false,
+  "candidata": false,
+  "categoria": "incompatibile",
+  "errori": [],
+  "brano": "Seguito della discussione del disegno di legge: (1832) Disposizioni sui rifiuti raccolti nei porti. Passiamo all'emendamento 3.1, su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture. Il relatore ha poi illustrato il calendario dei lavori della settimana.",
+  "coperta": "",
+  "aperta": "Passiamo all'emendamento 3.4 | su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture",
+  "motivo": "numero diverso: il brano riguarda emendamento 3.1, non emendamento 3.4; nel documento nessun passaggio su emendamento 3.4 dello stesso atto riporta il fatto",
+  "contesto_intervento": [],
+  "contesto": []
+ },
+ {
+  "id": "E5",
+  "gruppo": "emendamenti",
+  "nota": "nella stessa frase due numeri con esiti opposti; il contrario è del 3.1",
+  "pertinente": false,
+  "attesa_candidata": false,
+  "candidata": false,
+  "categoria": "incompatibile",
+  "errori": [],
+  "brano": "Seguito della discussione del disegno di legge: (1832) Disposizioni sui rifiuti raccolti nei porti. La Commissione bilancio ha formulato un parere contrario per mancanza di coperture sull'emendamento 3.1, mentre sull'emendamento 3.4 il parere è non ostativo.",
+  "coperta": "",
+  "aperta": "Passiamo all'emendamento 3.4 | su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture",
+  "motivo": "numero diverso nello stesso brano: cita anche emendamento 3.1 e il fatto non è legato a emendamento 3.4; nel documento nessun passaggio su emendamento 3.4 dello stesso atto riporta il fatto",
+  "contesto_intervento": [],
+  "contesto": []
+ },
+ {
+  "id": "E6",
+  "gruppo": "emendamenti",
+  "nota": "numero assente",
+  "pertinente": true,
+  "attesa_candidata": true,
+  "candidata": true,
+  "categoria": "raccolto",
+  "errori": [],
+  "brano": "Il testo sui rifiuti raccolti nei porti torna in Aula. La Commissione bilancio ha formulato un parere contrario per mancanza di coperture su una delle proposte di modifica.",
+  "coperta": "",
+  "aperta": "estremi: Passiamo all'emendamento 3.4 [numero assente: il brano non riporta emendamento 3.4] | estremi: su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture [numero assente: il brano non riporta emendamento 3.4] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "motivo": "nel brano 7 di 9 parole della frase principale (ne servono 4); nessuna parte del claim è documentata dal brano; da verificare: estremi: Passiamo all'emendamento 3.4 [numero assente: il brano non riporta emendamento 3.4] | estremi: su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture [numero assente: il brano non riporta emendamento 3.4] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "contesto_intervento": [],
+  "contesto": []
+ },
+ {
+  "id": "E7",
+  "gruppo": "emendamenti",
+  "nota": "numero giusto di un altro atto",
+  "pertinente": false,
+  "attesa_candidata": false,
+  "candidata": false,
+  "categoria": "incompatibile",
+  "errori": [],
+  "brano": "Seguito della discussione del disegno di legge: (907) Norme sugli impianti sportivi. Passiamo all'emendamento 3.4, su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture.",
+  "coperta": "",
+  "aperta": "Passiamo all'emendamento 3.4 | su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture",
+  "motivo": "altro atto: emendamento 3.4 citato dal brano appartiene a un atto diverso; nel documento nessun passaggio su emendamento 3.4 dello stesso atto riporta il fatto",
+  "contesto_intervento": [],
+  "contesto": []
+ },
+ {
+  "id": "E8",
+  "gruppo": "emendamenti",
+  "nota": "prima il 3.4 di un altro atto, poi quello giusto",
+  "pertinente": true,
+  "attesa_candidata": true,
+  "candidata": true,
+  "categoria": "raccolto",
+  "errori": [],
+  "brano": "Seguito della discussione del disegno di legge: (1832) Disposizioni sui rifiuti raccolti nei porti. Passiamo all'emendamento 3.4, su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture.",
+  "coperta": "Passiamo all'emendamento 3.4 | su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture",
+  "aperta": "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "motivo": "nel brano 9 di 9 parole della frase principale (ne servono 4); documentato dal brano: Passiamo all'emendamento 3.4 | su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture; da verificare: attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "contesto_intervento": [],
+  "contesto": []
+ },
+ {
+  "id": "E9",
+  "gruppo": "emendamenti",
+  "nota": "il parere è nella frase successiva al numero",
+  "pertinente": true,
+  "attesa_candidata": true,
+  "candidata": true,
+  "categoria": "raccolto",
+  "errori": [],
+  "brano": "Seguito della discussione del disegno di legge: (1832) Disposizioni sui rifiuti raccolti nei porti. Passiamo all'emendamento 3.4. Su di esso la Commissione bilancio ha formulato un parere contrario per mancanza di coperture.",
+  "coperta": "Passiamo all'emendamento 3.4 | su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture",
+  "aperta": "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "motivo": "nel brano 9 di 9 parole della frase principale (ne servono 4); documentato dal brano: Passiamo all'emendamento 3.4 | su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture; da verificare: attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "contesto_intervento": [],
+  "contesto": []
+ },
+ {
+  "id": "E10",
+  "gruppo": "emendamenti",
+  "nota": "elenco che comprende il numero",
+  "pertinente": true,
+  "attesa_candidata": true,
+  "candidata": true,
+  "categoria": "raccolto",
+  "errori": [],
+  "brano": "Seguito della discussione del disegno di legge: (1832) Disposizioni sui rifiuti raccolti nei porti. Sugli emendamenti 3.2, 3.4 e 3.7 la Commissione bilancio ha formulato un parere contrario per mancanza di coperture.",
+  "coperta": "su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture",
+  "aperta": "Passiamo all'emendamento 3.4 [il brano non riporta abbastanza di questa parte] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "motivo": "nel brano 8 di 9 parole della frase principale (ne servono 4); documentato dal brano: su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture; da verificare: Passiamo all'emendamento 3.4 [il brano non riporta abbastanza di questa parte] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "contesto_intervento": [],
+  "contesto": []
+ },
+ {
+  "id": "E11",
+  "gruppo": "emendamenti",
+  "nota": "forma abbreviata «em.»",
+  "pertinente": true,
+  "attesa_candidata": true,
+  "candidata": true,
+  "categoria": "raccolto",
+  "errori": [],
+  "brano": "Seguito della discussione del disegno di legge: (1832) Disposizioni sui rifiuti raccolti nei porti. Sull'em. 3.4 la Commissione bilancio ha formulato un parere contrario per mancanza di coperture.",
+  "coperta": "su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture",
+  "aperta": "Passiamo all'emendamento 3.4 [il brano non riporta abbastanza di questa parte] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "motivo": "nel brano 7 di 9 parole della frase principale (ne servono 4); documentato dal brano: su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture; da verificare: Passiamo all'emendamento 3.4 [il brano non riporta abbastanza di questa parte] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "contesto_intervento": [],
+  "contesto": []
+ },
+ {
+  "id": "E12",
+  "gruppo": "emendamenti",
+  "nota": "intervallo che comprende il numero senza scriverlo",
+  "pertinente": true,
+  "attesa_candidata": true,
+  "candidata": true,
+  "categoria": "raccolto",
+  "errori": [],
+  "brano": "Seguito della discussione del disegno di legge: (1832) Disposizioni sui rifiuti raccolti nei porti. Sugli emendamenti da 3.1 a 3.6 la Commissione bilancio ha formulato un parere contrario per mancanza di coperture.",
+  "coperta": "",
+  "aperta": "estremi: Passiamo all'emendamento 3.4 [numero non scritto: emendamento 3.4 cade in un intervallo citato dal brano, da controllare] | estremi: su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture [numero non scritto: emendamento 3.4 cade in un intervallo citato dal brano, da controllare] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "motivo": "nel brano 8 di 9 parole della frase principale (ne servono 4); nessuna parte del claim è documentata dal brano; da verificare: estremi: Passiamo all'emendamento 3.4 [numero non scritto: emendamento 3.4 cade in un intervallo citato dal brano, da controllare] | estremi: su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture [numero non scritto: emendamento 3.4 cade in un intervallo citato dal brano, da controllare] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "contesto_intervento": [],
+  "contesto": []
+ },
+ {
+  "id": "E13",
+  "gruppo": "emendamenti",
+  "nota": "3.40 non è 3.4",
+  "pertinente": false,
+  "attesa_candidata": false,
+  "candidata": false,
+  "categoria": "incompatibile",
+  "errori": [],
+  "brano": "Seguito della discussione del disegno di legge: (1832) Disposizioni sui rifiuti raccolti nei porti. Passiamo all'emendamento 3.40, su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture.",
+  "coperta": "",
+  "aperta": "Passiamo all'emendamento 3.4 | su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture",
+  "motivo": "numero diverso: il brano riguarda emendamento 3.40, non emendamento 3.4; nel documento nessun passaggio su emendamento 3.4 dello stesso atto riporta il fatto",
+  "contesto_intervento": [],
+  "contesto": []
+ },
+ {
+  "id": "E14",
+  "gruppo": "emendamenti",
+  "nota": "un importo 3.4 non è l'emendamento",
+  "pertinente": false,
+  "attesa_candidata": false,
+  "candidata": false,
+  "categoria": "incompatibile",
+  "errori": [],
+  "brano": "Per i porti servono 3.4 miliardi. Passiamo all'emendamento 3.1, su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture.",
+  "coperta": "",
+  "aperta": "Passiamo all'emendamento 3.4 | su cui la Commissione bilancio ha formulato un parere contrario per mancanza di coperture",
+  "motivo": "numero diverso: il brano riguarda emendamento 3.1, non emendamento 3.4; nel documento nessun passaggio su emendamento 3.4 dello stesso atto riporta il fatto",
+  "contesto_intervento": [],
+  "contesto": []
+ },
+ {
+  "id": "R1",
+  "gruppo": "riferimento",
+  "nota": "sola frase con attribuzione esplicita",
+  "pertinente": true,
+  "attesa_candidata": true,
+  "candidata": true,
+  "categoria": "raccolto",
+  "errori": [],
+  "brano": "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse.",
+  "coperta": "riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse.» | attribuzione: Provincia di Verbania ha proposto l'azione [costruzione «è stato … a»: «Provincia di Verbania»]",
+  "aperta": "con la delibera n. 58 sulla sicurezza degli argini [il brano non riporta abbastanza di questa parte] | senza chiedere un euro ai residenti [il brano non riporta abbastanza di questa parte]",
+  "motivo": "nel brano 9 di 14 parole della frase principale (ne servono 5); documentato dal brano: riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse.» | attribuzione: Provincia di Verbania ha proposto l'azione [costruzione «è stato … a»: «Provincia di Verbania»]; da verificare: con la delibera n. 58 sulla sicurezza degli argini [il brano non riporta abbastanza di questa parte] | senza chiedere un euro ai residenti [il brano non riporta abbastanza di questa parte]",
+  "contesto_intervento": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ],
+  "contesto": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ]
+ },
+ {
+  "id": "R2",
+  "gruppo": "riferimento",
+  "nota": "stessa azione, altra forma verbale, autore taciuto",
+  "pertinente": true,
+  "attesa_candidata": true,
+  "candidata": true,
+  "categoria": "raccolto",
+  "errori": [],
+  "brano": "Con i nuovi argini è stata messa fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse.",
+  "coperta": "riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse.»",
+  "aperta": "con la delibera n. 58 sulla sicurezza degli argini [il brano non riporta abbastanza di questa parte] | senza chiedere un euro ai residenti [il brano non riporta abbastanza di questa parte] | attribuzione: che sia stato «Provincia di Verbania» ad aver proposto l'azione [il brano non dice chi l'abbia fatto]",
+  "motivo": "nel brano 9 di 14 parole della frase principale (ne servono 5); documentato dal brano: riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse.»; da verificare: con la delibera n. 58 sulla sicurezza degli argini [il brano non riporta abbastanza di questa parte] | senza chiedere un euro ai residenti [il brano non riporta abbastanza di questa parte] | attribuzione: che sia stato «Provincia di Verbania» ad aver proposto l'azione [il brano non dice chi l'abbia fatto]",
+  "contesto_intervento": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ],
+  "contesto": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ]
+ },
+ {
+  "id": "R3",
+  "gruppo": "riferimento",
+  "nota": "attribuzione esplicita in una pagina con testo estraneo intorno",
+  "pertinente": true,
+  "attesa_candidata": true,
+  "candidata": true,
+  "categoria": "raccolto",
+  "errori": [],
+  "brano": "Alla ripresa la Presidenza ha comunicato l'elenco dei senatori in congedo. La Provincia di Verbania ha messo fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse. Il relatore ha poi illustrato il calendario dei lavori della settimana.",
+  "coperta": "riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse.» | attribuzione: Provincia di Verbania ha proposto l'azione [soggetto del verbo: «Provincia di Verbania»]",
+  "aperta": "con la delibera n. 58 sulla sicurezza degli argini [il brano non riporta abbastanza di questa parte] | senza chiedere un euro ai residenti [il brano non riporta abbastanza di questa parte]",
+  "motivo": "nel brano 8 di 14 parole della frase principale (ne servono 5); documentato dal brano: riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse.» | attribuzione: Provincia di Verbania ha proposto l'azione [soggetto del verbo: «Provincia di Verbania»]; da verificare: con la delibera n. 58 sulla sicurezza degli argini [il brano non riporta abbastanza di questa parte] | senza chiedere un euro ai residenti [il brano non riporta abbastanza di questa parte]",
+  "contesto_intervento": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ],
+  "contesto": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ]
+ },
+ {
+  "id": "R4",
+  "gruppo": "riferimento",
+  "nota": "promessa",
+  "pertinente": false,
+  "attesa_candidata": false,
+  "candidata": false,
+  "categoria": "non_pertinente",
+  "errori": [],
+  "brano": "La Provincia di Verbania ha promesso di mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse.",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la delibera n. 58 sulla sicurezza degli argini | senza chiedere un euro ai residenti",
+  "motivo": "l'azione richiamata compare solo come promessa, proposta o negata; parla d'altro: nel brano 0 di 5 parole della frase principale (ne servono 2)",
+  "contesto_intervento": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ],
+  "contesto": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ]
+ },
+ {
+  "id": "R5",
+  "gruppo": "riferimento",
+  "nota": "negazione",
+  "pertinente": false,
+  "attesa_candidata": false,
+  "candidata": false,
+  "categoria": "non_pertinente",
+  "errori": [],
+  "brano": "La Provincia di Verbania non ha messo fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse.",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la delibera n. 58 sulla sicurezza degli argini | senza chiedere un euro ai residenti",
+  "motivo": "l'azione richiamata compare solo come promessa, proposta o negata; parla d'altro: nel brano 0 di 5 parole della frase principale (ne servono 2)",
+  "contesto_intervento": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ],
+  "contesto": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ]
+ },
+ {
+  "id": "R6",
+  "gruppo": "riferimento",
+  "nota": "stesso verbo, altro fatto",
+  "pertinente": false,
+  "attesa_candidata": false,
+  "candidata": false,
+  "categoria": "non_pertinente",
+  "errori": [],
+  "brano": "La Provincia di Verbania ha messo fine alle polemiche sulle frazioni basse e sul torrente San Bernardino.",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la delibera n. 58 sulla sicurezza degli argini | senza chiedere un euro ai residenti",
+  "motivo": "parla d'altro: nel brano 0 di 5 parole della frase principale (ne servono 2)",
+  "contesto_intervento": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ],
+  "contesto": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ]
+ },
+ {
+  "id": "R7",
+  "gruppo": "riferimento",
+  "nota": "stesso verbo, oggetto del tutto diverso",
+  "pertinente": false,
+  "attesa_candidata": false,
+  "candidata": false,
+  "categoria": "non_pertinente",
+  "errori": [],
+  "brano": "La Provincia di Verbania ha messo fine al contratto di tesoreria con la banca.",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la delibera n. 58 sulla sicurezza degli argini | senza chiedere un euro ai residenti",
+  "motivo": "parla d'altro: nel brano 0 di 5 parole della frase principale (ne servono 2)",
+  "contesto_intervento": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ],
+  "contesto": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ]
+ },
+ {
+  "id": "R8",
+  "gruppo": "riferimento",
+  "nota": "altro autore",
+  "pertinente": true,
+  "attesa_candidata": true,
+  "candidata": true,
+  "categoria": "raccolto",
+  "errori": [],
+  "brano": "È stato il Genio civile a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse.",
+  "coperta": "riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse.»",
+  "aperta": "con la delibera n. 58 sulla sicurezza degli argini [il brano non riporta abbastanza di questa parte] | senza chiedere un euro ai residenti [il brano non riporta abbastanza di questa parte] | attribuzione: che sia stato «Provincia di Verbania» ad aver proposto l'azione [il brano non dice chi l'abbia fatto]",
+  "motivo": "nel brano 9 di 14 parole della frase principale (ne servono 5); documentato dal brano: riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse.»; da verificare: con la delibera n. 58 sulla sicurezza degli argini [il brano non riporta abbastanza di questa parte] | senza chiedere un euro ai residenti [il brano non riporta abbastanza di questa parte] | attribuzione: che sia stato «Provincia di Verbania» ad aver proposto l'azione [il brano non dice chi l'abbia fatto]",
+  "contesto_intervento": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ],
+  "contesto": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ]
+ },
+ {
+  "id": "R9",
+  "gruppo": "riferimento",
+  "nota": "antecedente al passato con participio, verbo fuori dagli elenchi",
+  "pertinente": true,
+  "attesa_candidata": true,
+  "candidata": true,
+  "categoria": "raccolto",
+  "errori": [],
+  "brano": "La giunta regionale del Molise ha ripristinato le corse notturne degli autobus fra Campobasso e Termoli.",
+  "coperta": "riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «La giunta regionale del Molise ha ripristinato le corse notturne degli autobus fra Campobasso e Termoli.»",
+  "aperta": "in poche settimane [il brano non riporta abbastanza di questa parte] | nonostante le proteste di chi preferiva rinviare ogni decisione [il brano non riporta abbastanza di questa parte] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "motivo": "nel brano 6 di 13 parole della frase principale (ne servono 5); documentato dal brano: riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «La giunta regionale del Molise ha ripristinato le corse notturne degli autobus fra Campobasso e Termoli.»; da verificare: in poche settimane [il brano non riporta abbastanza di questa parte] | nonostante le proteste di chi preferiva rinviare ogni decisione [il brano non riporta abbastanza di questa parte] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "contesto_intervento": [
+   "La giunta regionale del Molise ha ripristinato le corse notturne degli autobus fra Campobasso e Termoli."
+  ],
+  "contesto": [
+   "La giunta regionale del Molise ha ripristinato le corse notturne degli autobus fra Campobasso e Termoli."
+  ]
+ },
+ {
+  "id": "R10",
+  "gruppo": "riferimento",
+  "nota": "stesso verbo, altro oggetto, antecedente al participio",
+  "pertinente": false,
+  "attesa_candidata": false,
+  "candidata": false,
+  "categoria": "non_pertinente",
+  "errori": [],
+  "brano": "La giunta regionale del Molise ha ripristinato il contributo per le mense scolastiche di Campobasso.",
+  "coperta": "",
+  "aperta": "Lo ha fatto in poche settimane | nonostante le proteste di chi preferiva rinviare ogni decisione",
+  "motivo": "parla d'altro: nel brano 0 di 7 parole della frase principale (ne servono 3)",
+  "contesto_intervento": [
+   "La giunta regionale del Molise ha ripristinato le corse notturne degli autobus fra Campobasso e Termoli."
+  ],
+  "contesto": [
+   "La giunta regionale del Molise ha ripristinato le corse notturne degli autobus fra Campobasso e Termoli."
+  ]
+ },
+ {
+  "id": "R11",
+  "gruppo": "riferimento",
+  "nota": "«vuole farlo»: la fonte riporta l'intenzione",
+  "pertinente": true,
+  "attesa_candidata": true,
+  "candidata": true,
+  "categoria": "raccolto",
+  "errori": [],
+  "brano": "Il Comune di Rovigo intende riaprire la biblioteca del quartiere Commenda entro giugno.",
+  "coperta": "riferimento: ciò a cui rimanda «farlo»: nella frase precedente «Il Comune di Rovigo intende riaprire la biblioteca del quartiere Commenda.»",
+  "aperta": "secondo quanto annunciato ai cittadini nelle scorse assemblee [il brano non riporta abbastanza di questa parte] | attribuzione: chi ha proposto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "motivo": "nel brano 4 di 11 parole della frase principale (ne servono 4); documentato dal brano: riferimento: ciò a cui rimanda «farlo»: nella frase precedente «Il Comune di Rovigo intende riaprire la biblioteca del quartiere Commenda.»; da verificare: secondo quanto annunciato ai cittadini nelle scorse assemblee [il brano non riporta abbastanza di questa parte] | attribuzione: chi ha proposto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+  "contesto_intervento": [
+   "Il Comune di Rovigo intende riaprire la biblioteca del quartiere Commenda."
+  ],
+  "contesto": []
+ },
+ {
+  "id": "R12",
+  "gruppo": "riferimento",
+  "nota": "due azioni nel contesto: antecedente ambiguo, nessun recupero",
+  "pertinente": true,
+  "attesa_candidata": false,
+  "candidata": false,
+  "categoria": "non_pertinente",
+  "errori": [],
+  "brano": "La Provincia ha deciso di mettere fine agli allagamenti del torrente.",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la delibera n. 58, senza chiedere un euro ai residenti",
+  "motivo": "parla d'altro: nel brano 0 di 3 parole della frase principale (ne servono 2)",
+  "contesto_intervento": [
+   "La Provincia ha deciso di mettere fine agli allagamenti del torrente.",
+   "Ha anche voluto chiudere il vecchio ponte di legno."
+  ],
+  "contesto": [
+   "La Provincia ha deciso di mettere fine agli allagamenti del torrente.",
+   "Ha anche voluto chiudere il vecchio ponte di legno."
+  ]
+ },
+ {
+  "id": "R13",
+  "gruppo": "riferimento",
+  "nota": "azioni coordinate: antecedente ambiguo, nessun recupero",
+  "pertinente": true,
+  "attesa_candidata": false,
+  "candidata": false,
+  "categoria": "non_pertinente",
+  "errori": [],
+  "brano": "La Provincia ha chiuso il vecchio ponte di legno.",
+  "coperta": "",
+  "aperta": "Lo ha fatto con una sola delibera | senza chiedere un euro ai residenti",
+  "motivo": "parla d'altro: nel brano 0 di 4 parole della frase principale (ne servono 2)",
+  "contesto_intervento": [
+   "La Provincia ha chiuso il vecchio ponte di legno e raddoppiato il pedaggio del traghetto."
+  ],
+  "contesto": [
+   "La Provincia ha chiuso il vecchio ponte di legno e raddoppiato il pedaggio del traghetto."
+  ]
+ },
+ {
+  "id": "R14",
+  "gruppo": "riferimento",
+  "nota": "SRT: stesso intervento non garantito, nessun recupero",
+  "pertinente": true,
+  "attesa_candidata": false,
+  "candidata": false,
+  "categoria": "non_pertinente",
+  "errori": [],
+  "brano": "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse.",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la delibera n. 58 sulla sicurezza degli argini | senza chiedere un euro ai residenti",
+  "motivo": "parla d'altro: nel brano 0 di 5 parole della frase principale (ne servono 2)",
+  "contesto_intervento": [],
+  "contesto": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ]
+ },
+ {
+  "id": "R15",
+  "gruppo": "riferimento",
+  "nota": "parafrasi con altro verbo: attesa utile, può essere persa",
+  "pertinente": true,
+  "attesa_candidata": true,
+  "candidata": false,
+  "categoria": "non_pertinente",
+  "errori": [
+   "candidata: atteso True, ottenuto False"
+  ],
+  "brano": "La Provincia di Verbania ha risolto il problema delle esondazioni del San Bernardino nelle frazioni basse.",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la delibera n. 58 sulla sicurezza degli argini | senza chiedere un euro ai residenti",
+  "motivo": "parla d'altro: nel brano 0 di 5 parole della frase principale (ne servono 2)",
+  "contesto_intervento": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ],
+  "contesto": [
+   "È stata la Provincia di Verbania a mettere fine agli allagamenti provocati dal torrente San Bernardino nelle frazioni basse."
+  ]
+ }
+]

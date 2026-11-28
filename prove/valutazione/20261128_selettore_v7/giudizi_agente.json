@@ -1,0 +1,106 @@
+{
+ "A1.1": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Resoconto del Senato del 2016 sull'editoria: equo compenso dei giornalisti, XVII legislatura. Altro disegno di legge; nulla sul testo S. 2045 né sul passaggio alla Camera."
+ },
+ "A1.3": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Pagina su una criptovaluta: nessun legame con il claim."
+ },
+ "A1.4": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Pagina su una criptovaluta: nessun legame con il claim."
+ },
+ "A1.5": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Pagina su una criptovaluta: nessun legame con il claim."
+ },
+ "A2.2": {
+  "utile": "parziale",
+  "brano_giusto": [
+   "dopo la liberalizzazione delle tariffe nel 2006",
+   "legge 21 aprile 2023, n. 49 sull’equo compenso in vigore"
+  ],
+  "annotazione": "Descrive la L. 49/2023 (compenso conforme ai parametri) e ricorda la liberalizzazione delle tariffe del 2006. Copre esistenza e contenuto della legge. Non nomina Governo né Bersani, e non dice che la legge ha posto fine agli effetti."
+ },
+ "A2.4": {
+  "utile": "parziale",
+  "brano_giusto": [
+   "sono abrogati",
+   "Art. 12 Abrogazioni"
+  ],
+  "annotazione": "Testo della L. 49/2023. L'art. 12 abroga la lettera a) dell'art. 2 del DL 223/2006. Copre approvazione della legge e abrogazione; non nomina Bersani, tariffe abolite o Governo."
+ },
+ "A2.5": {
+  "utile": "parziale",
+  "brano_giusto": [
+   "aveva abrogato le tariffe obbligatorie",
+   "reviviscenza delle tariffe"
+  ],
+  "annotazione": "Circolare del Consiglio nazionale ingegneri: l'art. 12 abroga la norma del DL 223/2006 che aveva abrogato le tariffe obbligatorie, con reviviscenza (oggi parametri). È il documento più utile. Non attribuisce la legge al Governo; la collega al lavoro della categoria."
+ },
+ "B1.2": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Video sul ritiro NATO dall'Afghanistan: nulla su Gaza o sull'appello."
+ },
+ "B1.3": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Scheda generica sul Ministero della Difesa: nulla sull'appello."
+ },
+ "B1.4": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Pagina su una criptovaluta: nessun legame con il claim."
+ },
+ "B1.5": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Pagina su una criptovaluta: nessun legame con il claim."
+ },
+ "B2.1": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Pagina su una criptovaluta: nessun legame con il claim."
+ },
+ "B2.2": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Guida a una piattaforma di criptovalute."
+ },
+ "B2.3": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Pagina su una criptovaluta: nessun legame con il claim."
+ },
+ "B2.4": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Pagina su una criptovaluta: nessun legame con il claim."
+ },
+ "C1.2": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Corteo per la remigrazione e contro-corteo a Roma, 13 giugno 2026: altra città e altra data. Riporta «oltre 10mila» per il corteo e «diverse centinaia» per il contro-corteo. Non documenta Parma, il sindaco né 22.000."
+ },
+ "C1.5": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Resoconto del Senato del 26/11/2026 sulla fiducia per l'Ilva: nulla su Parma o sulla remigrazione."
+ },
+ "C2.1": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Scheda di un centro estetico."
+ },
+ "C2.3": {
+  "utile": "nessuno",
+  "brano_giusto": [],
+  "annotazione": "Pagina su una criptovaluta: nessun legame con il claim."
+ }
+}

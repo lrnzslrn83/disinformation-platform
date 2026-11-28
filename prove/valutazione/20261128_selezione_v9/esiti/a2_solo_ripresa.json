@@ -1,0 +1,90 @@
+[
+ {
+  "controllo": "attribuzione esplicita",
+  "fonte_costruita": "È stato il Governo Meloni a mettere fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.",
+  "attesa_candidata": true,
+  "candidata": true,
+  "riferimento_documentato": true,
+  "attribuzione_documentata": true,
+  "motivo": "nel brano 13 di 24 parole della frase principale (ne servono 5); documentato dal brano: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [identifica ciò che la frase nomina, non chi agisce né l'effetto] | riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati ",
+  "coperta": "con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [identifica ciò che la frase nomina, non chi agisce né l'effetto] | riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.» | attribuzione: Governo ha compiuto l'azione [costruzione «è stato … a»: «Governo Meloni»]",
+  "aperta": "nella convinzione che un professionista non debba inseguire il compenso come un favore [il brano non riporta abbastanza di questa parte] | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli [il brano non riporta abbastanza di questa parte] | attribuzione: identità: il claim dice «questo Governo», il brano «Governo Meloni» [controllare con la data che sia lo stesso]"
+ },
+ {
+  "controllo": "attribuzione esplicita, senza citare la legge",
+  "fonte_costruita": "È stato il Governo Meloni a mettere fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali.",
+  "attesa_candidata": true,
+  "candidata": true,
+  "riferimento_documentato": true,
+  "attribuzione_documentata": true,
+  "motivo": "nel brano 9 di 24 parole della frase principale (ne servono 5); non dimostrato: periodo: 2023; mese: aprile; documentato dal brano: riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.» | attribuzione: Governo ha comp",
+  "coperta": "riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.» | attribuzione: Governo ha compiuto l'azione [costruzione «è stato … a»: «Governo Meloni»]",
+  "aperta": "con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [il brano non riporta abbastanza di questa parte] | nella convinzione che un professionista non debba inseguire il compenso come un favore [il brano non riporta abbastanza di questa parte] | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli [il brano non riporta abbastanza di questa parte] | attribuzione: identità: il claim dice «questo Governo», il brano «Governo Meloni» [controllare con la data che sia lo stesso]"
+ },
+ {
+  "controllo": "autore taciuto",
+  "fonte_costruita": "Si è così messo fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.",
+  "attesa_candidata": true,
+  "candidata": true,
+  "riferimento_documentato": true,
+  "attribuzione_documentata": false,
+  "motivo": "nel brano 12 di 24 parole della frase principale (ne servono 5); documentato dal brano: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [identifica ciò che la frase nomina, non chi agisce né l'effetto] | riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati ",
+  "coperta": "con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [identifica ciò che la frase nomina, non chi agisce né l'effetto] | riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.»",
+  "aperta": "nella convinzione che un professionista non debba inseguire il compenso come un favore [il brano non riporta abbastanza di questa parte] | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli [il brano non riporta abbastanza di questa parte] | attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano non dice chi l'abbia fatto]"
+ },
+ {
+  "controllo": "altro autore",
+  "fonte_costruita": "È stato il Parlamento a mettere fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.",
+  "attesa_candidata": true,
+  "candidata": true,
+  "riferimento_documentato": true,
+  "attribuzione_documentata": false,
+  "motivo": "nel brano 13 di 24 parole della frase principale (ne servono 5); documentato dal brano: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [identifica ciò che la frase nomina, non chi agisce né l'effetto] | riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati ",
+  "coperta": "con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [identifica ciò che la frase nomina, non chi agisce né l'effetto] | riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.»",
+  "aperta": "nella convinzione che un professionista non debba inseguire il compenso come un favore [il brano non riporta abbastanza di questa parte] | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli [il brano non riporta abbastanza di questa parte] | attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano attribuisce l'azione a «Parlamento»: da controllare]"
+ },
+ {
+  "controllo": "promessa",
+  "fonte_costruita": "Il Governo ha promesso di mettere fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.",
+  "attesa_candidata": false,
+  "candidata": false,
+  "riferimento_documentato": false,
+  "attribuzione_documentata": false,
+  "motivo": "l'azione richiamata compare solo come promessa, proposta o negata; parla d'altro: nel brano 4 di 15 parole della frase principale (ne servono 5)",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso | nella convinzione che un professionista non debba inseguire il compenso come un favore | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli"
+ },
+ {
+  "controllo": "negazione",
+  "fonte_costruita": "Il Governo non ha messo fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.",
+  "attesa_candidata": false,
+  "candidata": false,
+  "riferimento_documentato": false,
+  "attribuzione_documentata": false,
+  "motivo": "l'azione richiamata compare solo come promessa, proposta o negata; parla d'altro: nel brano 4 di 15 parole della frase principale (ne servono 5)",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso | nella convinzione che un professionista non debba inseguire il compenso come un favore | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli"
+ },
+ {
+  "controllo": "stesso verbo, altro fatto",
+  "fonte_costruita": "Il Governo ha messo fine alle polemiche sulle tariffe professionali.",
+  "attesa_candidata": false,
+  "candidata": false,
+  "riferimento_documentato": false,
+  "attribuzione_documentata": false,
+  "motivo": "parla d'altro: nel brano 0 di 15 parole della frase principale (ne servono 5)",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso | nella convinzione che un professionista non debba inseguire il compenso come un favore | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli"
+ },
+ {
+  "controllo": "stesso verbo, fatto simile: altri decreti",
+  "fonte_costruita": "Il Governo ha messo fine ai disastri causati dai decreti Salvini sulla sicurezza.",
+  "attesa_candidata": false,
+  "candidata": false,
+  "riferimento_documentato": false,
+  "attribuzione_documentata": false,
+  "motivo": "parla d'altro: nel brano 0 di 15 parole della frase principale (ne servono 5)",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso | nella convinzione che un professionista non debba inseguire il compenso come un favore | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli"
+ }
+]

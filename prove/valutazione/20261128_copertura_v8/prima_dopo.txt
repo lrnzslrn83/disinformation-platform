@@ -1,0 +1,101 @@
+| Insieme | Abbinamenti | Accettati v7 → v8 | Differenze in accettazione, categoria, brano, posizione, relazione | Candidati con copertura cambiata | «completa» → «parziale» |
+|---|---|---|---|---|---|
+| 19 documenti dei sei claim | 19 | 3 → 3 | 0 | 3 | 0 |
+| 15 documenti della prova di qualità | 15 | 2 → 2 | 0 | 1 | 0 |
+| cache delle sedute 475 e 476 | 454 | 80 → 80 | 0 | 59 | 11 |
+- candidati da affermazioni: 78
+- con attribuzione documentata: 0
+- con attribuzione aperta: 11
+- senza alcuna parte documentata: 25
+
+CLAIM A2: Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso, nella convinzione che un professionista non debba inseguire il compenso come un favore; il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli. 
+CONTESTO: ["Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali."]
+
+===== A2.2 https://biblus.acca.it/come-si-calcola-equo-compenso
+BRANO (invariato: True): Equo compenso: cosa prevede la legge 49/2023 Il professionista deve pretendere un compenso conforme ai parametri: questo in partica quanto previsto dalla legge n. 49/2023 recante “ Disposizioni in materia di equo compenso delle prestazioni professionali “. Le disposizioni a breve in vigore garantiscono un equo compenso per:
+  PRIMA raccolto / parziale
+    coperto: Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso
+    aperto:  nella convinzione che un professionista non debba inseguire il compenso come un favore
+    aperto:  il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli
+  DOPO raccolto / parziale
+    coperto: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [identifica ciò che la frase nomina, non chi agisce né l'effetto]
+    aperto:  estremi: 21 aprile [non riportati nel brano]
+    aperto:  nella convinzione che un professionista non debba inseguire il compenso come un favore [il brano non riporta abbastanza di questa parte]
+    aperto:  il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli [il brano non riporta abbastanza di questa parte]
+    aperto:  riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.» [nessuna frase del brano mostra quell'azione su quell'oggetto (parole in comune, che non bastano: professionali)]
+    aperto:  attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano non dice chi l'abbia fatto]
+    documentato — contenuto: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso ← «Equo compenso: cosa prevede la legge 49/2023»
+
+===== A2.4 https://www.bosettiegatti.eu/info/norme/statali/2023_0049.htm
+BRANO (invariato: True): Gli ordini e i collegi professionali adottano disposizioni deontologiche volte a sanzionare la violazione, da parte del professionista, dell'obbligo di convenire o di preventivare un compenso che sia giusto, equo e proporzionato alla prestazione professionale richiesta e determinato in applicazione dei parametri previsti dai pertinenti decreti ministeriali, nonch� a sanzionare la violazione dell'obbligo di avvertire il cliente, nei soli rapporti in cui la convenzione, il contratto o comunque qualsiasi accordo con il cliente siano predisposti esclusivamente dal professionista, che il compenso per la prestazione professionale deve rispettare in ogni caso, pena la nullita' della pattuizione, i criteri stabiliti dalle disposizioni della presente legge. Art.
+  PRIMA raccolto / parziale
+    coperto: Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso
+    aperto:  nella convinzione che un professionista non debba inseguire il compenso come un favore
+    aperto:  il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli
+  DOPO raccolto / parziale
+    coperto: (nulla)
+    aperto:  estremi: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [il brano ha parole simili ma non riporta n. 49, 21 aprile (n. 49 compare altrove nel documento, non nel brano)]
+    aperto:  nella convinzione che un professionista non debba inseguire il compenso come un favore [il brano non riporta abbastanza di questa parte]
+    aperto:  il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli [il brano non riporta abbastanza di questa parte]
+    aperto:  riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.» [nessuna frase del brano mostra quell'azione su quell'oggetto (parole in comune, che non bastano: professionali)]
+    aperto:  attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano non dice chi l'abbia fatto]
+
+===== A2.5 http://cni-online.it/Home/Details/17611
+BRANO (invariato: True): La legge si applica a tutti i professionisti, sia quelli iscritti a un Ordine, sia quelli appartenenti alle professioni non regolamentate. I primi, e dunque anche gli Ingegneri, per determinare un compenso equo dovranno fare riferimento ai parametri indicati nei decreti ministeriali per ogni singola categoria o classe di lavori. Si segnala – tra le molte novità – che la nuova normativa contiene una previsione apposita (art.7) sull’efficacia del parere di congruità rilasciato dal Consiglio dell’Ordine territoriale, nonché l’intervenuta abrogazione (per effetto dell’art.12 della legge) della lettera a) del comma 1 dell’art.2 del decreto-legge 4 luglio 2006 n.223, che aveva abrogato le tariffe obbligatorie, con un effetto di reviviscenza delle tariffe professionali (4)(oggi denominate parametri).
+  PRIMA raccolto / parziale
+    coperto: Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso
+    aperto:  nella convinzione che un professionista non debba inseguire il compenso come un favore
+    aperto:  il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli
+  DOPO raccolto / parziale
+    coperto: (nulla)
+    aperto:  estremi: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [il brano ha parole simili ma non riporta n. 49, 21 aprile (n. 49 compare altrove nel documento, non nel brano)]
+    aperto:  nella convinzione che un professionista non debba inseguire il compenso come un favore [il brano non riporta abbastanza di questa parte]
+    aperto:  il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli [il brano non riporta abbastanza di questa parte]
+    aperto:  riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.» [nessuna frase del brano mostra quell'azione su quell'oggetto (parole in comune, che non bastano: tariffe, professionali)]
+    aperto:  attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano non dice chi l'abbia fatto]
+
+--- controllo: tace sull'autore | raccolto | attribuzione documentata: False
+    fonte: La legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso, nasce dalla convinzione che un professionista non debba inseguire il compenso come un favore. Si è così messo fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.
+    attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano non dice chi l'abbia fatto]
+    giustificazione: (nessuna)
+    motivo del selettore: nel brano 9 di 15 parole della frase principale (ne servono 5); documentato dal brano: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [identifica ciò che la frase nomina, non chi agisce né l'effetto] | 
+
+--- controllo: attribuzione esplicita al soggetto corretto | raccolto | attribuzione documentata: True
+    fonte: La legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso, nasce dalla convinzione che un professionista non debba inseguire il compenso come un favore. È stato il Governo Meloni a mettere fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.
+    attribuzione: Governo ha compiuto l'azione [costruzione «è stato … a»: «Governo Meloni»]
+    attribuzione: identità: il claim dice «questo Governo», il brano «Governo Meloni» [controllare con la data che sia lo stesso]
+    giustificazione: documentato — attribuzione: Governo ha compiuto l'azione ← «È stato il Governo Meloni a mettere fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.»
+    motivo del selettore: nel brano 9 di 15 parole della frase principale (ne servono 5); documentato dal brano: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [identifica ciò che la frase nomina, non chi agisce né l'effetto] | 
+
+--- controllo: attribuzione a un altro soggetto | raccolto | attribuzione documentata: False
+    fonte: La legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso, nasce dalla convinzione che un professionista non debba inseguire il compenso come un favore. È stato il Parlamento a mettere fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.
+    attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano attribuisce l'azione a «Parlamento»: da controllare]
+    giustificazione: (nessuna)
+    motivo del selettore: nel brano 9 di 15 parole della frase principale (ne servono 5); documentato dal brano: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [identifica ciò che la frase nomina, non chi agisce né l'effetto] | 
+
+--- controllo: solo nominato nella frase vicina | raccolto | attribuzione documentata: False
+    fonte: La legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso, nasce dalla convinzione che un professionista non debba inseguire il compenso come un favore. Si è così messo fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso. Il Governo ha commentato in conferenza stampa.
+    attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano non dice chi l'abbia fatto]
+    giustificazione: (nessuna)
+    motivo del selettore: nel brano 9 di 15 parole della frase principale (ne servono 5); documentato dal brano: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [identifica ciò che la frase nomina, non chi agisce né l'effetto] | 
+
+--- controllo: promessa, non azione compiuta | raccolto | attribuzione documentata: False
+    fonte: La legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso, nasce dalla convinzione che un professionista non debba inseguire il compenso come un favore. Il Governo ha promesso di mettere fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.
+    attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano nomina il soggetto ma nessuna frase gli attribuisce questa azione]
+    giustificazione: (nessuna)
+    motivo del selettore: nel brano 9 di 15 parole della frase principale (ne servono 5); documentato dal brano: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [identifica ciò che la frase nomina, non chi agisce né l'effetto] | 
+
+--- controllo: breve: tace sull'autore | non_pertinente | attribuzione documentata: False
+    fonte: Si è così messo fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.
+    giustificazione: (nessuna)
+    motivo del selettore: parla d'altro: nel brano 4 di 15 parole della frase principale (ne servono 5)
+
+--- controllo: breve: attribuzione esplicita al soggetto corretto | non_pertinente | attribuzione documentata: False
+    fonte: È stato il Governo Meloni a mettere fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.
+    giustificazione: (nessuna)
+    motivo del selettore: parla d'altro: nel brano 4 di 15 parole della frase principale (ne servono 5)
+tace sull'autore: riferimento documentato True | attribuzione documentata False
+attribuzione esplicita al soggetto corretto: riferimento documentato True | attribuzione documentata True
+attribuzione a un altro soggetto: riferimento documentato True | attribuzione documentata False
+solo nominato nella frase vicina: riferimento documentato True | attribuzione documentata False
+promessa, non azione compiuta: riferimento documentato False | attribuzione documentata False

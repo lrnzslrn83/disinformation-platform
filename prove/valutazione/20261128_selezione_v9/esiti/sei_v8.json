@@ -1,0 +1,515 @@
+[
+ {
+  "chiave": "A1.1",
+  "sigla": "A1",
+  "url": "https://www.astrid-online.it/static/upload/as-2/as-2271_aula_resoconti-sed_ago_sett_2016.pdf",
+  "posizione": 1,
+  "testo_sha": "ce2d95c0e861f86094e6b618ebfc76ba335c81edca37ffafb6ee7b418367e579",
+  "relazione": "",
+  "tipo": "testuale",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "parla d'altro: nel brano 4 di 20 parole della frase principale (ne servono 5)",
+  "brano": "Propongo dunque di mantenere il calendario che è stato approvato non solo con il voto formale della Conferenza dei Capigruppo, ma anche con un duplice voto dell'Assemblea, a larga maggioranza, e da intese raggiunte tra i Gruppi, sulla base delle quali i lavori in Commissione sono stati condotti in un certo modo. Come è noto e come si è ben visto nel corso nelle numerose operazioni di voto svolte nella giornata di ieri, il provvedimento sull'editoria non ci entusiasma; abbiamo in gran parte votato contro gli aspetti più importanti, ma riteniamo che si debba comunque procedere nell'esame del provvedimento. Non abbiamo fatto neanche l'ombra di ostruzionismo.",
+  "frase_pertinente": "Come è noto e come si è ben visto nel corso nelle numerose operazioni di voto svolte nella giornata di ieri, il provvedimento sull'editoria non ci entusiasma; abbiamo in gran parte votato contro gli aspetti più importanti, ma riteniamo che si debba comunque procedere nell'esame del provvedimento.",
+  "elementi_trovati": [
+   "argomento: corso, esame, riteniamo, debba"
+  ],
+  "elementi_mancanti": [],
+  "elementi_incompatibili": [],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "Nel corso dell'esame alla Camera questa previsione è stata indebolita e noi riteniamo che sia un errore | perché la libertà professionale non può significare che il professionista più debole debba accettare qualsiasi condizione pur di lavorare",
+  "inizio": 214924,
+  "fine": 215594
+ },
+ {
+  "chiave": "A1.3",
+  "sigla": "A1",
+  "url": "https://coinmarketcap.com/it/currencies/stellar",
+  "posizione": 3,
+  "testo_sha": "5248fd6d67f949284f0e6e1a93582005bc89d30c72670d8cd6a6338b8d43c68d",
+  "relazione": "",
+  "tipo": "testuale",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "parla d'altro: nel brano 1 di 20 parole della frase principale (ne servono 5)",
+  "brano": "Disclaimer: Questa pagina può contenere link di affiliazione. CoinMarketCap può ricevere un compenso se visiti i link di affiliazione ed esegui determinate azioni, tra cui l'iscrizione e l'esecuzione di transazioni, tramite queste piattaforme di affiliazione. Consulta l' Informativa sugli affiliati.",
+  "frase_pertinente": "CoinMarketCap può ricevere un compenso se visiti i link di affiliazione ed esegui determinate azioni, tra cui l'iscrizione e l'esecuzione di transazioni, tramite queste piattaforme di affiliazione.",
+  "elementi_trovati": [
+   "argomento: può"
+  ],
+  "elementi_mancanti": [
+   "riferimento «questa»: ciò a cui rimanda non compare nel brano"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "Nel corso dell'esame alla Camera questa previsione è stata indebolita e noi riteniamo che sia un errore | perché la libertà professionale non può significare che il professionista più debole debba accettare qualsiasi condizione pur di lavorare",
+  "inizio": 2396,
+  "fine": 2697
+ },
+ {
+  "chiave": "A1.4",
+  "sigla": "A1",
+  "url": "https://coinmarketcap.com/it/currencies/ethereum",
+  "posizione": 4,
+  "testo_sha": "83e75dfde419e8626b62dd71953791ffd33e94491eff76328f5361c98c7ae74e",
+  "relazione": "",
+  "tipo": "testuale",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "parla d'altro: nel brano 1 di 20 parole della frase principale (ne servono 5)",
+  "brano": "Disclaimer: Questa pagina può contenere link di affiliazione. CoinMarketCap può ricevere un compenso se visiti i link di affiliazione ed esegui determinate azioni, tra cui l'iscrizione e l'esecuzione di transazioni, tramite queste piattaforme di affiliazione. Consulta l' Informativa sugli affiliati.",
+  "frase_pertinente": "CoinMarketCap può ricevere un compenso se visiti i link di affiliazione ed esegui determinate azioni, tra cui l'iscrizione e l'esecuzione di transazioni, tramite queste piattaforme di affiliazione.",
+  "elementi_trovati": [
+   "argomento: può"
+  ],
+  "elementi_mancanti": [
+   "riferimento «questa»: ciò a cui rimanda non compare nel brano"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "Nel corso dell'esame alla Camera questa previsione è stata indebolita e noi riteniamo che sia un errore | perché la libertà professionale non può significare che il professionista più debole debba accettare qualsiasi condizione pur di lavorare",
+  "inizio": 2352,
+  "fine": 2653
+ },
+ {
+  "chiave": "A1.5",
+  "sigla": "A1",
+  "url": "https://coinmarketcap.com/it/currencies/tether-gold",
+  "posizione": 5,
+  "testo_sha": "7b34b381954bf34a6a06b088bee4c6a860c9b185aa6a33b70e424fcc641abb93",
+  "relazione": "",
+  "tipo": "testuale",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "parla d'altro: nel brano 2 di 20 parole della frase principale (ne servono 5)",
+  "brano": "Tether Gold facilita anche il trading 24/7. A differenza dell'oro fisico, che può essere scambiato solo durante ore specifiche e in determinati luoghi, i token XAUt possono essere scambiati a qualsiasi ora su varie piattaforme di criptovalute. Questo offre maggiore liquidità e accessibilità per gli investitori.",
+  "frase_pertinente": "A differenza dell'oro fisico, che può essere scambiato solo durante ore specifiche e in determinati luoghi, i token XAUt possono essere scambiati a qualsiasi ora su varie piattaforme di criptovalute.",
+  "elementi_trovati": [
+   "argomento: può, qualsiasi"
+  ],
+  "elementi_mancanti": [
+   "riferimento «questa»: ciò a cui rimanda non compare nel brano"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "Nel corso dell'esame alla Camera questa previsione è stata indebolita e noi riteniamo che sia un errore | perché la libertà professionale non può significare che il professionista più debole debba accettare qualsiasi condizione pur di lavorare",
+  "inizio": 10157,
+  "fine": 10469
+ },
+ {
+  "chiave": "A2.2",
+  "sigla": "A2",
+  "url": "https://biblus.acca.it/come-si-calcola-equo-compenso",
+  "posizione": 2,
+  "testo_sha": "ec1346b4d57118955a24694e51afaddcbbfe24fe3e5fd65553649c544b7942d2",
+  "relazione": "candidata",
+  "tipo": "testuale",
+  "accettato": true,
+  "categoria": "raccolto",
+  "motivo": "nel brano 5 di 15 parole della frase principale (ne servono 5); non dimostrato: periodo: 2023; mese: aprile; riferimento «Lo»: ciò a cui rimanda non compare nel brano; documentato dal brano: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [identifica ciò che la frase nomina, non chi agisce né l'effetto]; da verificare: estremi: 21 aprile [non riportati nel brano] | nella convinzione che un professionista non debba inseguire il compenso come un favore [il brano non riporta abbastanza di questa parte] | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli [il brano non riporta abbastanza di questa parte] | riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.» [nessuna frase del brano mostra quell'azione su quell'oggetto (parole in comune, che non bastano: professionali)] | attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano non dice chi l'abbia fatto]",
+  "brano": "Equo compenso: cosa prevede la legge 49/2023\nIl professionista deve pretendere un compenso conforme ai parametri: questo in partica quanto previsto dalla legge n. 49/2023 recante “ Disposizioni in materia di equo compenso delle prestazioni professionali “.\nLe disposizioni a breve in vigore garantiscono un equo compenso per:",
+  "frase_pertinente": "Il professionista deve pretendere un compenso conforme ai parametri: questo in partica quanto previsto dalla legge n. 49/2023 recante “ Disposizioni in materia di equo compenso delle prestazioni professionali “.",
+  "elementi_trovati": [
+   "argomento: legge, equo, compenso, professionista, deve",
+   "documentato — contenuto: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso ← «Equo compenso: cosa prevede la legge 49/2023»"
+  ],
+  "elementi_mancanti": [
+   "periodo: 2023",
+   "mese: aprile",
+   "riferimento «Lo»: ciò a cui rimanda non compare nel brano",
+   "estremi: 21 aprile [non riportati nel brano]",
+   "riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.» [nessuna frase del brano mostra quell'azione su quell'oggetto (parole in comune, che non bastano: professionali)]",
+   "attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano non dice chi l'abbia fatto]"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "parziale",
+  "parte_coperta": "con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [identifica ciò che la frase nomina, non chi agisce né l'effetto]",
+  "parte_non_coperta": "estremi: 21 aprile [non riportati nel brano] | nella convinzione che un professionista non debba inseguire il compenso come un favore [il brano non riporta abbastanza di questa parte] | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli [il brano non riporta abbastanza di questa parte] | riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.» [nessuna frase del brano mostra quell'azione su quell'oggetto (parole in comune, che non bastano: professionali)] | attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano non dice chi l'abbia fatto]",
+  "inizio": 5040,
+  "fine": 5367
+ },
+ {
+  "chiave": "A2.4",
+  "sigla": "A2",
+  "url": "https://www.bosettiegatti.eu/info/norme/statali/2023_0049.htm",
+  "posizione": 4,
+  "testo_sha": "e29d002b238dac147f07fdc18904e76b00a6d4271010aaad5176766f9bb930d8",
+  "relazione": "candidata",
+  "tipo": "testuale",
+  "accettato": true,
+  "categoria": "raccolto",
+  "motivo": "nel brano 5 di 15 parole della frase principale (ne servono 5); non dimostrato: periodo: 2023; mese: aprile; nessuna parte del claim è documentata dal brano; da verificare: estremi: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [il brano ha parole simili ma non riporta n. 49, 21 aprile (n. 49 compare altrove nel documento, non nel brano)] | nella convinzione che un professionista non debba inseguire il compenso come un favore [il brano non riporta abbastanza di questa parte] | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli [il brano non riporta abbastanza di questa parte] | riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.» [nessuna frase del brano mostra quell'azione su quell'oggetto (parole in comune, che non bastano: professionali)] | attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano non dice chi l'abbia fatto]",
+  "brano": "Gli ordini e i collegi professionali adottano disposizioni deontologiche volte a sanzionare la violazione, da parte del professionista, dell'obbligo di convenire o di preventivare un compenso che sia giusto, equo e proporzionato alla prestazione professionale richiesta e determinato in applicazione dei parametri previsti dai pertinenti decreti ministeriali, nonch� a sanzionare la violazione dell'obbligo di avvertire il cliente, nei soli rapporti in cui la convenzione, il contratto o comunque qualsiasi accordo con il cliente siano predisposti esclusivamente dal professionista, che il compenso per la prestazione professionale deve rispettare in ogni caso, pena la nullita' della pattuizione, i criteri stabiliti dalle disposizioni della presente legge.\nArt.",
+  "frase_pertinente": "qualsiasi accordo con il cliente siano predisposti esclusivamente dal professionista, che il compenso per la prestazione professionale deve rispettare in ogni caso, pena la nullita' della pattuizione, i criteri stabiliti dalle disposizioni della presente legge.",
+  "elementi_trovati": [
+   "argomento: legge, equo, compenso, professionista, deve"
+  ],
+  "elementi_mancanti": [
+   "periodo: 2023",
+   "mese: aprile",
+   "estremi: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [il brano ha parole simili ma non riporta n. 49, 21 aprile (n. 49 compare altrove nel documento, non nel brano)]",
+   "riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.» [nessuna frase del brano mostra quell'azione su quell'oggetto (parole in comune, che non bastano: professionali)]",
+   "attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano non dice chi l'abbia fatto]"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "parziale",
+  "parte_coperta": "",
+  "parte_non_coperta": "estremi: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [il brano ha parole simili ma non riporta n. 49, 21 aprile (n. 49 compare altrove nel documento, non nel brano)] | nella convinzione che un professionista non debba inseguire il compenso come un favore [il brano non riporta abbastanza di questa parte] | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli [il brano non riporta abbastanza di questa parte] | riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.» [nessuna frase del brano mostra quell'azione su quell'oggetto (parole in comune, che non bastano: professionali)] | attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano non dice chi l'abbia fatto]",
+  "inizio": 10409,
+  "fine": 11215
+ },
+ {
+  "chiave": "A2.5",
+  "sigla": "A2",
+  "url": "http://cni-online.it/Home/Details/17611",
+  "posizione": 5,
+  "testo_sha": "45f8cc7ede1e187659169ed1da8cbb0703cc89cca00c45afd6f6fb7db1bad4eb",
+  "relazione": "candidata",
+  "tipo": "testuale",
+  "accettato": true,
+  "categoria": "raccolto",
+  "motivo": "nel brano 5 di 15 parole della frase principale (ne servono 5); non dimostrato: periodo: 2023; mese: aprile; nessuna parte del claim è documentata dal brano; da verificare: estremi: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [il brano ha parole simili ma non riporta n. 49, 21 aprile (n. 49 compare altrove nel documento, non nel brano)] | nella convinzione che un professionista non debba inseguire il compenso come un favore [il brano non riporta abbastanza di questa parte] | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli [il brano non riporta abbastanza di questa parte] | riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.» [nessuna frase del brano mostra quell'azione su quell'oggetto (parole in comune, che non bastano: tariffe, professionali)] | attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano non dice chi l'abbia fatto]",
+  "brano": "La legge si applica a tutti i professionisti, sia quelli iscritti a un Ordine, sia quelli appartenenti alle professioni non regolamentate. I primi, e dunque anche gli Ingegneri, per determinare un compenso equo dovranno fare riferimento ai parametri indicati nei decreti ministeriali per ogni singola categoria o classe di lavori.\nSi segnala – tra le molte novità – che la nuova normativa contiene una previsione apposita (art.7) sull’efficacia del parere di congruità rilasciato dal Consiglio dell’Ordine territoriale, nonché l’intervenuta abrogazione (per effetto dell’art.12 della legge) della lettera a) del comma 1 dell’art.2 del decreto-legge 4 luglio 2006 n.223, che aveva abrogato le tariffe obbligatorie, con un effetto di reviviscenza delle tariffe professionali (4)(oggi denominate parametri).",
+  "frase_pertinente": "I primi, e dunque anche gli Ingegneri, per determinare un compenso equo dovranno fare riferimento ai parametri indicati nei decreti ministeriali per ogni singola categoria o classe di lavori.",
+  "elementi_trovati": [
+   "argomento: legge, equo, compenso, professionista, lavoro"
+  ],
+  "elementi_mancanti": [
+   "periodo: 2023",
+   "mese: aprile",
+   "estremi: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [il brano ha parole simili ma non riporta n. 49, 21 aprile (n. 49 compare altrove nel documento, non nel brano)]",
+   "riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.» [nessuna frase del brano mostra quell'azione su quell'oggetto (parole in comune, che non bastano: tariffe, professionali)]",
+   "attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano non dice chi l'abbia fatto]"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "parziale",
+  "parte_coperta": "",
+  "parte_non_coperta": "estremi: con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso [il brano ha parole simili ma non riporta n. 49, 21 aprile (n. 49 compare altrove nel documento, non nel brano)] | nella convinzione che un professionista non debba inseguire il compenso come un favore [il brano non riporta abbastanza di questa parte] | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli [il brano non riporta abbastanza di questa parte] | riferimento: ciò a cui rimanda «Lo ha fatto»: nella frase precedente «Ricordo, prima di tutto a me stesso, che è stato questo Governo a mettere fine ai disastri causati dai decreti Bersani, con l'abolizione delle tariffe professionali.» [nessuna frase del brano mostra quell'azione su quell'oggetto (parole in comune, che non bastano: tariffe, professionali)] | attribuzione: che sia stato «Governo» ad aver compiuto l'azione [il brano non dice chi l'abbia fatto]",
+  "inizio": 2080,
+  "fine": 2885
+ },
+ {
+  "chiave": "B1.2",
+  "sigla": "B1",
+  "url": "https://finance.yahoo.com/video/fine-della-missione-nato-afghanistan-150403850.html",
+  "posizione": 2,
+  "testo_sha": "ff446b19895c9fa70717d27a144e76b7afff5819fc6b5bd4752184e572de1167",
+  "relazione": "",
+  "tipo": "testuale",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "parla d'altro: nel brano 2 di 21 parole della frase principale (ne servono 5)",
+  "brano": "December 8, 2014\nNato e Stati Uniti che ammainano le loro bandiere e fanno armi e bagagli gettano nel panico l'Afghanistan. #ISAF Joint Command ends mission, makes history #Afghanistan NATO http://t.co/RzJPdwFTSs— ISAF (ISAFmedia) 8 Dicembre 2014 Alla cerimonia che a Kabul ha formalizzato la conclusione della missione di combattimento di Washington e Alleanza Atlantica ha risposto indirettamente il primo ministro Abdullah Abdullah, che in un'intervista ha parlato di \"ritiro troppo improvviso\". Dal Regno Unito, tra i primi paesi ad aderire alla missione ISAF inviando i propri uomini già nel dicembre 2001, il premier David Cameron prova a rassicurare, dicendo che intercederà perché a Kabul non manchi nulla, nella sua battaglia per la sicurezza.",
+  "frase_pertinente": "Nato e Stati Uniti che ammainano le loro bandiere e fanno armi e bagagli gettano nel panico l'Afghanistan. #ISAF Joint Command ends mission, makes history #Afghanistan NATO http://t.co/RzJPdwFTSs— ISAF (ISAFmedia) 8 Dicembre 2014 Alla cerimonia che a Kabul ha formalizzato la conclusione della missione di combattimento di Washington e Alleanza Atlantica ha risposto indirettamente il primo ministro Abdullah Abdullah, che in un'intervista ha parlato di \"ritiro troppo improvviso\".",
+  "elementi_trovati": [
+   "argomento: unità, missione"
+  ],
+  "elementi_mancanti": [
+   "nomi: Gaza, Marina, Albania, Pellicano"
+  ],
+  "elementi_incompatibili": [
+   "periodo: la frase riguarda 2014, il claim 1997",
+   "territorio: la frase riguarda Stati Uniti, il claim Italia"
+  ],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "L'intervento umanitario che propongono – cito dal loro documento – dovrebbe | «compiersi con l'invio a Gaza di unità della Marina militare disarmate | come avvenne nel 1997 con la missione italiana di soccorso in Albania | significativamente chiamata operazione Pellicano",
+  "inizio": 3896,
+  "fine": 4649
+ },
+ {
+  "chiave": "B1.3",
+  "sigla": "B1",
+  "url": "https://tavily.com/knowledge/company/XzC0XB1VS50m",
+  "posizione": 3,
+  "testo_sha": "0c98d408563df7c0c123c78d42a98cf853639fde48228922ee3be45a4c1a3714",
+  "relazione": "",
+  "tipo": "testuale",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "nessuna frase del documento contiene parole o cifre del fatto cercato",
+  "brano": "",
+  "frase_pertinente": "",
+  "elementi_trovati": [],
+  "elementi_mancanti": [],
+  "elementi_incompatibili": [],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "L'intervento umanitario che propongono – cito dal loro documento – dovrebbe | «compiersi con l'invio a Gaza di unità della Marina militare disarmate | come avvenne nel 1997 con la missione italiana di soccorso in Albania | significativamente chiamata operazione Pellicano",
+  "inizio": 0,
+  "fine": 0
+ },
+ {
+  "chiave": "B1.4",
+  "sigla": "B1",
+  "url": "https://coinmarketcap.com/it/currencies/gravity-token",
+  "posizione": 4,
+  "testo_sha": "d5bda8f21fc5f30dfc533c9ac5fdcd7749bff4d5ab10603534234803993fe82b",
+  "relazione": "",
+  "tipo": "testuale",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "parla d'altro: nel brano 1 di 21 parole della frase principale (ne servono 5)",
+  "brano": "Sei il proprietario di questo progetto?\nAggiorna le informazioni sul token Invia sblocchi token Richiedi il badge della community\nCaricamento dati",
+  "frase_pertinente": "Aggiorna le informazioni sul token Invia sblocchi token Richiedi il badge della community",
+  "elementi_trovati": [
+   "argomento: invio"
+  ],
+  "elementi_mancanti": [
+   "periodo: 1997",
+   "territorio: Italia",
+   "nomi: Gaza, Marina, Albania, Pellicano"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "L'intervento umanitario che propongono – cito dal loro documento – dovrebbe | «compiersi con l'invio a Gaza di unità della Marina militare disarmate | come avvenne nel 1997 con la missione italiana di soccorso in Albania | significativamente chiamata operazione Pellicano",
+  "inizio": 2029,
+  "fine": 2177
+ },
+ {
+  "chiave": "B1.5",
+  "sigla": "B1",
+  "url": "https://coinmarketcap.com/it/currencies/sogni-ai",
+  "posizione": 5,
+  "testo_sha": "d21b9856d176c58def36c272082d9b233faa1e58e58a32c66dce4557100f2f06",
+  "relazione": "",
+  "tipo": "testuale",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "parla d'altro: nel brano 1 di 21 parole della frase principale (ne servono 5)",
+  "brano": "Sei il proprietario di questo progetto?\nAggiorna le informazioni sul token Invia sblocchi token Richiedi il badge della community\nCaricamento dati",
+  "frase_pertinente": "Aggiorna le informazioni sul token Invia sblocchi token Richiedi il badge della community",
+  "elementi_trovati": [
+   "argomento: invio"
+  ],
+  "elementi_mancanti": [
+   "periodo: 1997",
+   "territorio: Italia",
+   "nomi: Gaza, Marina, Albania, Pellicano"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "L'intervento umanitario che propongono – cito dal loro documento – dovrebbe | «compiersi con l'invio a Gaza di unità della Marina militare disarmate | come avvenne nel 1997 con la missione italiana di soccorso in Albania | significativamente chiamata operazione Pellicano",
+  "inizio": 2062,
+  "fine": 2210
+ },
+ {
+  "chiave": "B2.1",
+  "sigla": "B2",
+  "url": "https://coinmarketcap.com/it/currencies/monero",
+  "posizione": 1,
+  "testo_sha": "21af9e7982a2549b527955789de3f8c3a49300bf2178e68d84b66a4c836ee5c8",
+  "relazione": "",
+  "tipo": "testuale",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "parla d'altro: nel brano 1 di 22 parole della frase principale (ne servono 5)",
+  "brano": "Successivamente, i minatori saranno incentivati utilizzando le \"emissioni in coda\", con una piccola quantità di XMR somministrata nel sistema ogni 60 secondi come ricompensa. Si ritiene che questo approccio sia più efficace rispetto al fare affidamento sulle commissioni di transazione.\nCome viene protetta la rete Monero?",
+  "frase_pertinente": "Si ritiene che questo approccio sia più efficace rispetto al fare affidamento sulle commissioni di transazione.",
+  "elementi_trovati": [
+   "argomento: Commissione"
+  ],
+  "elementi_mancanti": [
+   "nomi: Antimafia, Erio"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "Voglio dirvi in questa aula che sono ben contento | che l'ufficio di presidenza della Commissione Antimafia | che sia in un'Ido Erio non è faccio parte | cioè non ho tutti i gruppi | ha deciso di andare avanti | sulla relazione mafia palti, che non sarà ritirata | e nessuno si luda che si faccia no scondi",
+  "inizio": 6665,
+  "fine": 6988
+ },
+ {
+  "chiave": "B2.2",
+  "sigla": "B2",
+  "url": "https://www.cripto-valuta.net/che-cose-bakkt",
+  "posizione": 2,
+  "testo_sha": "714ce8c3f034ea2faefa1b06736c300cb17ae45f4e86ea9cd84ca604feea8527",
+  "relazione": "",
+  "tipo": "testuale",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "parla d'altro: nel brano 1 di 22 parole della frase principale (ne servono 5)",
+  "brano": "Bakkt è una piattaforma di IFUS (ICE Futures US Group), di proprietà dell’ Intercontinental Exchange (ICE). Tra le altre partecipazioni di questo gruppo societario, c’è anche la rinomata e famosa Borsa di New York.\nL’obiettivo ambizioso di Bakkt è quello di rendere i futures di Bitcoin disponibili negli Stati Uniti.",
+  "frase_pertinente": "Tra le altre partecipazioni di questo gruppo societario, c’è anche la rinomata e famosa Borsa di New York.",
+  "elementi_trovati": [
+   "argomento: gruppi"
+  ],
+  "elementi_mancanti": [
+   "nomi: Antimafia, Erio"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "Voglio dirvi in questa aula che sono ben contento | che l'ufficio di presidenza della Commissione Antimafia | che sia in un'Ido Erio non è faccio parte | cioè non ho tutti i gruppi | ha deciso di andare avanti | sulla relazione mafia palti, che non sarà ritirata | e nessuno si luda che si faccia no scondi",
+  "inizio": 2338,
+  "fine": 2656
+ },
+ {
+  "chiave": "B2.3",
+  "sigla": "B2",
+  "url": "https://coinmarketcap.com/it/currencies/metalcore",
+  "posizione": 3,
+  "testo_sha": "c592e78edf2b1a819502a3c5e9ecad497b3aeec237578b32d0919bdceb16b6e7",
+  "relazione": "",
+  "tipo": "testuale",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "parla d'altro: nel brano 1 di 22 parole della frase principale (ne servono 5)",
+  "brano": "La tecnologia blockchain è fondamentale per prevenire attacchi da parte di attori malintenzionati. La natura decentralizzata di Ethereum significa che nessuna singola entità controlla la rete, rendendola altamente resistente alle manomissioni e alle frodi. Il rollup zkEVM, una soluzione di scalabilità di livello 2, migliora la sicurezza raggruppando più transazioni in un unico batch, che viene poi verificato sulla mainnet di Ethereum.",
+  "frase_pertinente": "La natura decentralizzata di Ethereum significa che nessuna singola entità controlla la rete, rendendola altamente resistente alle manomissioni e alle frodi.",
+  "elementi_trovati": [
+   "argomento: nessuno"
+  ],
+  "elementi_mancanti": [
+   "nomi: Antimafia, Erio"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "Voglio dirvi in questa aula che sono ben contento | che l'ufficio di presidenza della Commissione Antimafia | che sia in un'Ido Erio non è faccio parte | cioè non ho tutti i gruppi | ha deciso di andare avanti | sulla relazione mafia palti, che non sarà ritirata | e nessuno si luda che si faccia no scondi",
+  "inizio": 5380,
+  "fine": 5818
+ },
+ {
+  "chiave": "B2.4",
+  "sigla": "B2",
+  "url": "https://coinmarketcap.com/it/currencies/yearn-finance",
+  "posizione": 4,
+  "testo_sha": "e2cec6e5f2e70279f67f0f7a340c07f03d3b41a4dd4f772ea24928bb6c84c5bd",
+  "relazione": "",
+  "tipo": "testuale",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "parla d'altro: nel brano 1 di 22 parole della frase principale (ne servono 5)",
+  "brano": "Nuove funzionalità continuano a essere implementate, queste con l'obiettivo, tra le altre cose, di aiutare a preservare il valore della piattaforma a lungo termine.\nYearn.finance realizza un profitto addebitando commissioni di prelievo, attualmente dello 0,5% alla fine di settembre 2020, nonché commissioni di sovvenzione del gas del 5%. Grazie al suo modello di governance, questi possono essere tecnicamente modificati per il consenso in qualsiasi momento.",
+  "frase_pertinente": "Yearn.finance realizza un profitto addebitando commissioni di prelievo, attualmente dello 0,5% alla fine di settembre 2020, nonché commissioni di sovvenzione del gas del 5%.",
+  "elementi_trovati": [
+   "argomento: Commissione"
+  ],
+  "elementi_mancanti": [
+   "nomi: Antimafia, Erio"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "Voglio dirvi in questa aula che sono ben contento | che l'ufficio di presidenza della Commissione Antimafia | che sia in un'Ido Erio non è faccio parte | cioè non ho tutti i gruppi | ha deciso di andare avanti | sulla relazione mafia palti, che non sarà ritirata | e nessuno si luda che si faccia no scondi",
+  "inizio": 4537,
+  "fine": 4997
+ },
+ {
+  "chiave": "C1.2",
+  "sigla": "C1",
+  "url": "https://www.ilsole24ore.com/art/roma-corteo-remigrazione-e-riconquista-tensione-e-contro-manifestazione-antifascista-verano-AIJwAheD",
+  "posizione": 2,
+  "testo_sha": "26dfa05f78024434a46516b83e3c5787c95fc08e958c03b3b2ea901d1bb00496",
+  "relazione": "",
+  "tipo": "statistica",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "parla d'altro: nel brano 3 di 10 parole della frase principale (ne servono 4)",
+  "brano": "A Roma anche il contro-corteo antifascista: partenza da piazzale del Verano\nIn contemporanea, da piazzale del Verano è partita la manifestazione promossa da collettivi studenteschi, movimenti antifascisti e realtà sociali in risposta al corteo per la “remigrazione”.\nTra gli striscioni e gli slogan esposti dai manifestanti compaiono le scritte: «Unite e uniti respingiamo razzismo, guerre e sfruttamento», «Smascheriamo i mandanti di remigrazione e ProVita.",
+  "frase_pertinente": "In contemporanea, da piazzale del Verano è partita la manifestazione promossa da collettivi studenteschi, movimenti antifascisti e realtà sociali in risposta al corteo per la “remigrazione”.",
+  "elementi_trovati": [
+   "argomento: promosso, manifestazione, remigrazione"
+  ],
+  "elementi_mancanti": [
+   "valore con la stessa unità: 22.000 persone",
+   "periodo: il claim non lo indica, va controllato quello della fonte",
+   "riferimento «quella»: ciò a cui rimanda non compare nel brano"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "Dall'altra parte, invece, il sindaco della città | con gli amministratori locali | ha promosso una manifestazione per l'antifascismo e contro la remigrazione | quella manifestazione ha avuto la presenza di 22.000 persone",
+  "inizio": 6474,
+  "fine": 6934
+ },
+ {
+  "chiave": "C1.5",
+  "sigla": "C1",
+  "url": "https://www.parlamento.it/show-doc?id=0&idoggetto=0&leg=0&part=doc_dc-ressten_rs&parthttp=doc_dc-allegatob_ab-sezionetit_iplvsaitddd&tipodoc=hotresaula",
+  "posizione": 5,
+  "testo_sha": "5a4d81f12cf50a9d0e0cb0cf928c5af7f33428ecde4dc1f45accab7a95ec239f",
+  "relazione": "",
+  "tipo": "statistica",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "parla d'altro: nel brano 2 di 10 parole della frase principale (ne servono 4)",
+  "brano": "No, colleghi, non c'è stata incuria della politica, ma c'è stato di peggio. La politica, alcuna politica, e gli amministratori locali del territorio hanno tifato e continuano a tifare per la chiusura. Questa, purtroppo, è la realtà.",
+  "frase_pertinente": "La politica, alcuna politica, e gli amministratori locali del territorio hanno tifato e continuano a tifare per la chiusura.",
+  "elementi_trovati": [
+   "argomento: amministratori, locali"
+  ],
+  "elementi_mancanti": [
+   "valore con la stessa unità: 22.000 persone",
+   "periodo: il claim non lo indica, va controllato quello della fonte",
+   "riferimento «quella»: ciò a cui rimanda non compare nel brano"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "Dall'altra parte, invece, il sindaco della città | con gli amministratori locali | ha promosso una manifestazione per l'antifascismo e contro la remigrazione | quella manifestazione ha avuto la presenza di 22.000 persone",
+  "inizio": 59855,
+  "fine": 60087
+ },
+ {
+  "chiave": "C2.1",
+  "sigla": "C2",
+  "url": "https://sensorfog.it/smalto",
+  "posizione": 1,
+  "testo_sha": "6039046b3e9e4369158fd172b3e4e132c68363be301a1a3330b249faa7fcfed7",
+  "relazione": "",
+  "tipo": "testuale",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "parla d'altro: nel brano 1 di 21 parole della frase principale (ne servono 5)",
+  "brano": "Venerdì: 10–13, 15–19:30\nSabato: 10–13, 15–19:30\nDomenica: Chiuso",
+  "frase_pertinente": "Sabato: 10–13, 15–19:30",
+  "elementi_trovati": [
+   "argomento: sabato"
+  ],
+  "elementi_mancanti": [
+   "nomi: Parma"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "Mi piace ricordare una cosa che è avvenuta lo scorso sabato in una delle città che mi ha eletto, Parma | alla manifestazione per la “remigrazione” | tanto sbandierata da chi pensava di riempire le piazze | sono arrivate solo mille persone | che tra l'altro hanno avuto l'ardire di fare il saluto romano (ma un saluto romano non si nega a nessuno)",
+  "inizio": 589,
+  "fine": 656
+ },
+ {
+  "chiave": "C2.3",
+  "sigla": "C2",
+  "url": "https://coinmarketcap.com/it/currencies/bitcoin",
+  "posizione": 3,
+  "testo_sha": "7d0ee0d1bee455ba159f3f08b43bca554b9b361b65d1a8d69aa5453e5a4152fd",
+  "relazione": "",
+  "tipo": "testuale",
+  "accettato": false,
+  "categoria": "non_pertinente",
+  "motivo": "parla d'altro: nel brano 1 di 21 parole della frase principale (ne servono 5)",
+  "brano": "A partire dal 2020, la ricompensa del blocco è stata dimezzata tre volte e comprende 6,25 bitcoins.\nBitcoin non è stato premiato, il che significa che nessuna moneta è stata estratta e / o distribuita tra i fondatori prima che diventasse disponibile al pubblico. Tuttavia, durante i primi anni di esistenza di BTC, la concorrenza tra i minatori era relativamente bassa, consentendo ai primi partecipanti alla rete di accumulare quantità significative di monete tramite l'estrazione regolare: si ritiene che Satoshi Nakamoto da solo possieda oltre un milione di Bitcoin.",
+  "frase_pertinente": "Bitcoin non è stato premiato, il che significa che nessuna moneta è stata estratta e / o distribuita tra i fondatori prima che diventasse disponibile al pubblico.",
+  "elementi_trovati": [
+   "argomento: nessuno"
+  ],
+  "elementi_mancanti": [
+   "nomi: Parma"
+  ],
+  "elementi_incompatibili": [],
+  "copertura": "",
+  "parte_coperta": "",
+  "parte_non_coperta": "Mi piace ricordare una cosa che è avvenuta lo scorso sabato in una delle città che mi ha eletto, Parma | alla manifestazione per la “remigrazione” | tanto sbandierata da chi pensava di riempire le piazze | sono arrivate solo mille persone | che tra l'altro hanno avuto l'ardire di fare il saluto romano (ma un saluto romano non si nega a nessuno)",
+  "inizio": 7081,
+  "fine": 7651
+ }
+]

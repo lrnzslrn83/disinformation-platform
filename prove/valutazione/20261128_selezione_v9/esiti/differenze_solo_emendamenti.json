@@ -1,0 +1,889 @@
+[
+ {
+  "insieme": "cache 475/476",
+  "tipo": "accettazione",
+  "claim": "clm_795d5101f27d3fc90e6d",
+  "url": "https://www.parlamento.it/show-doc?leg=17&tipodoc=Resaula&id=802256&part=doc_dc-ressten_rs-ddltit_ddddl1613pmi-trattazione_eda",
+  "nucleo": "Passiamo all'emendamento 1.4, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+  "prima": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_795d5101f27d3fc90e6d",
+   "url": "https://www.parlamento.it/show-doc?leg=17&tipodoc=Resaula&id=802256&part=doc_dc-ressten_rs-ddltit_ddddl1613pmi-trattazione_eda",
+   "titolo": "Legislatura 17ª - Aula - Resoconto stenografico della seduta n. 318 del 25/09/2014 | Senato della Repubblica",
+   "citazione": "Passiamo all'emendamento 1.4, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "nucleo": "Passiamo all'emendamento 1.4, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "8",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 9 di 9 parole della frase principale (ne servono 4); nessuna parte del claim è documentata dal brano; da verificare: estremi: Passiamo all'emendamento 1.4 [il brano ha parole simili ma non riporta emendamento 1.4] | estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.4, a cui questa parte si riferisce] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+   "brano": "(La richiesta risulta appoggiata).\nPassiamo ora all'emendamento 1.1, su cui la 5 a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.\nGAETTI (M5S).",
+   "elementi_trovati": [
+    "argomento: Passiamo, emendamento, Commissione, espresso, parere, contrario, sensi, articolo, Costituzione"
+   ],
+   "elementi_mancanti": [
+    "estremi: Passiamo all'emendamento 1.4 [il brano ha parole simili ma non riporta emendamento 1.4]",
+    "estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.4, a cui questa parte si riferisce]",
+    "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]"
+   ],
+   "elementi_incompatibili": [],
+   "copertura": "parziale",
+   "parte_coperta": "",
+   "parte_non_coperta": "estremi: Passiamo all'emendamento 1.4 [il brano ha parole simili ma non riporta emendamento 1.4] | estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.4, a cui questa parte si riferisce] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+   "inizio": 8436,
+   "fine": 8623
+  },
+  "dopo": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_795d5101f27d3fc90e6d",
+   "url": "https://www.parlamento.it/show-doc?leg=17&tipodoc=Resaula&id=802256&part=doc_dc-ressten_rs-ddltit_ddddl1613pmi-trattazione_eda",
+   "titolo": "Legislatura 17ª - Aula - Resoconto stenografico della seduta n. 318 del 25/09/2014 | Senato della Repubblica",
+   "citazione": "Passiamo all'emendamento 1.4, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "nucleo": "Passiamo all'emendamento 1.4, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "9",
+   "relazione": "",
+   "accettato": false,
+   "categoria": "incompatibile",
+   "motivo": "numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.4; nel documento nessun passaggio su emendamento 1.4 dello stesso atto riporta il fatto",
+   "brano": "(La richiesta risulta appoggiata).\nPassiamo ora all'emendamento 1.1, su cui la 5 a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.\nGAETTI (M5S).",
+   "elementi_trovati": [
+    "argomento: Passiamo, emendamento, Commissione, espresso, parere, contrario, sensi, articolo, Costituzione"
+   ],
+   "elementi_mancanti": [
+    "estremi: Passiamo all'emendamento 1.4 [numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.4]",
+    "estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.4]",
+    "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]"
+   ],
+   "elementi_incompatibili": [
+    "numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.4"
+   ],
+   "copertura": "",
+   "parte_coperta": "",
+   "parte_non_coperta": "Passiamo all'emendamento 1.4 | su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione",
+   "inizio": 8436,
+   "fine": 8623
+  }
+ },
+ {
+  "insieme": "cache 475/476",
+  "tipo": "accettazione",
+  "claim": "clm_2c313c158e0727546278",
+  "url": "https://www.parlamento.it/show-doc?leg=17&tipodoc=Resaula&id=802256&part=doc_dc-ressten_rs-ddltit_ddddl1613pmi-trattazione_eda",
+  "nucleo": "Passiamo all'emendamento 1.6, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+  "prima": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_2c313c158e0727546278",
+   "url": "https://www.parlamento.it/show-doc?leg=17&tipodoc=Resaula&id=802256&part=doc_dc-ressten_rs-ddltit_ddddl1613pmi-trattazione_eda",
+   "titolo": "Legislatura 17ª - Aula - Resoconto stenografico della seduta n. 318 del 25/09/2014 | Senato della Repubblica",
+   "citazione": "Passiamo all'emendamento 1.6, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "nucleo": "Passiamo all'emendamento 1.6, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "8",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 9 di 9 parole della frase principale (ne servono 4); nessuna parte del claim è documentata dal brano; da verificare: estremi: Passiamo all'emendamento 1.6 [il brano ha parole simili ma non riporta emendamento 1.6] | estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.6, a cui questa parte si riferisce] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+   "brano": "(La richiesta risulta appoggiata).\nPassiamo ora all'emendamento 1.1, su cui la 5 a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.\nGAETTI (M5S).",
+   "elementi_trovati": [
+    "argomento: Passiamo, emendamento, Commissione, espresso, parere, contrario, sensi, articolo, Costituzione"
+   ],
+   "elementi_mancanti": [
+    "estremi: Passiamo all'emendamento 1.6 [il brano ha parole simili ma non riporta emendamento 1.6]",
+    "estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.6, a cui questa parte si riferisce]",
+    "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]"
+   ],
+   "elementi_incompatibili": [],
+   "copertura": "parziale",
+   "parte_coperta": "",
+   "parte_non_coperta": "estremi: Passiamo all'emendamento 1.6 [il brano ha parole simili ma non riporta emendamento 1.6] | estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.6, a cui questa parte si riferisce] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+   "inizio": 8436,
+   "fine": 8623
+  },
+  "dopo": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_2c313c158e0727546278",
+   "url": "https://www.parlamento.it/show-doc?leg=17&tipodoc=Resaula&id=802256&part=doc_dc-ressten_rs-ddltit_ddddl1613pmi-trattazione_eda",
+   "titolo": "Legislatura 17ª - Aula - Resoconto stenografico della seduta n. 318 del 25/09/2014 | Senato della Repubblica",
+   "citazione": "Passiamo all'emendamento 1.6, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "nucleo": "Passiamo all'emendamento 1.6, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "9",
+   "relazione": "",
+   "accettato": false,
+   "categoria": "incompatibile",
+   "motivo": "numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.6; nel documento nessun passaggio su emendamento 1.6 dello stesso atto riporta il fatto",
+   "brano": "(La richiesta risulta appoggiata).\nPassiamo ora all'emendamento 1.1, su cui la 5 a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.\nGAETTI (M5S).",
+   "elementi_trovati": [
+    "argomento: Passiamo, emendamento, Commissione, espresso, parere, contrario, sensi, articolo, Costituzione"
+   ],
+   "elementi_mancanti": [
+    "estremi: Passiamo all'emendamento 1.6 [numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.6]",
+    "estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.6]",
+    "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]"
+   ],
+   "elementi_incompatibili": [
+    "numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.6"
+   ],
+   "copertura": "",
+   "parte_coperta": "",
+   "parte_non_coperta": "Passiamo all'emendamento 1.6 | su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione",
+   "inizio": 8436,
+   "fine": 8623
+  }
+ },
+ {
+  "insieme": "cache 475/476",
+  "tipo": "accettazione",
+  "claim": "clm_3a0ea777b42631d595b8",
+  "url": "https://www.parlamento.it/show-doc?tipodoc=SommComm&leg=19&id=1493834&part=doc_dc-sedetit_isc-ddlbl_as1785cilcmddl27d2025n196rdu",
+  "nucleo": "Passiamo all'emendamento 1.19, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+  "prima": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_3a0ea777b42631d595b8",
+   "url": "https://www.parlamento.it/show-doc?tipodoc=SommComm&leg=19&id=1493834&part=doc_dc-sedetit_isc-ddlbl_as1785cilcmddl27d2025n196rdu",
+   "titolo": "Legislatura 19ª - 5ª Commissione permanente - Resoconto sommario n. 520 del 11/02/2026 | Senato della Repubblica",
+   "citazione": "Passiamo all'emendamento 1.19, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "nucleo": "Passiamo all'emendamento 1.19, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "8",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 7 di 9 parole della frase principale (ne servono 4); nessuna parte del claim è documentata dal brano; da verificare: Passiamo all'emendamento 1.19 [il brano non riporta abbastanza di questa parte] | estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.19, a cui questa parte si riferisce] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+   "brano": "Sui restanti emendamenti, conformemente alla Commissione, non ha osservazioni da formulare.\nAlla luce degli elementi forniti dal Governo, la relatrice AMBROGIO ( FdI ) illustra la seguente proposta di parere: \"La Commissione programmazione economica, bilancio, esaminati gli emendamenti relativi al disegno di legge in titolo, trasmessi dall'Assemblea, esprime, per quanto di competenza, parere contrario, ai sensi dell'articolo 81 della Costituzione, sulle proposte 1.3, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.0.11 e 1.0.12.\nIl parere è non ostativo su tutti i restanti emendamenti.\".",
+   "elementi_trovati": [
+    "argomento: emendamento, Commissione, parere, contrario, sensi, articolo, Costituzione"
+   ],
+   "elementi_mancanti": [
+    "estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.19, a cui questa parte si riferisce]",
+    "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]"
+   ],
+   "elementi_incompatibili": [],
+   "copertura": "parziale",
+   "parte_coperta": "",
+   "parte_non_coperta": "Passiamo all'emendamento 1.19 [il brano non riporta abbastanza di questa parte] | estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.19, a cui questa parte si riferisce] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+   "inizio": 2978,
+   "fine": 3599
+  },
+  "dopo": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_3a0ea777b42631d595b8",
+   "url": "https://www.parlamento.it/show-doc?tipodoc=SommComm&leg=19&id=1493834&part=doc_dc-sedetit_isc-ddlbl_as1785cilcmddl27d2025n196rdu",
+   "titolo": "Legislatura 19ª - 5ª Commissione permanente - Resoconto sommario n. 520 del 11/02/2026 | Senato della Repubblica",
+   "citazione": "Passiamo all'emendamento 1.19, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "nucleo": "Passiamo all'emendamento 1.19, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "9",
+   "relazione": "",
+   "accettato": false,
+   "categoria": "incompatibile",
+   "motivo": "numero diverso: il brano riguarda emendamento 1.3, 1.0.1, 1.0.2, 1.0.3, non emendamento 1.19; nel documento nessun passaggio su emendamento 1.19 dello stesso atto riporta il fatto",
+   "brano": "Sui restanti emendamenti, conformemente alla Commissione, non ha osservazioni da formulare.\nAlla luce degli elementi forniti dal Governo, la relatrice AMBROGIO ( FdI ) illustra la seguente proposta di parere: \"La Commissione programmazione economica, bilancio, esaminati gli emendamenti relativi al disegno di legge in titolo, trasmessi dall'Assemblea, esprime, per quanto di competenza, parere contrario, ai sensi dell'articolo 81 della Costituzione, sulle proposte 1.3, 1.0.1, 1.0.2, 1.0.3, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 1.0.10, 1.0.11 e 1.0.12.\nIl parere è non ostativo su tutti i restanti emendamenti.\".",
+   "elementi_trovati": [
+    "argomento: emendamento, Commissione, parere, contrario, sensi, articolo, Costituzione"
+   ],
+   "elementi_mancanti": [
+    "estremi: Passiamo all'emendamento 1.19 [numero diverso: il brano riguarda emendamento 1.3, 1.0.1, 1.0.2, 1.0.3, non emendamento 1.19]",
+    "estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [numero diverso: il brano riguarda emendamento 1.3, 1.0.1, 1.0.2, 1.0.3, non emendamento 1.19]",
+    "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]"
+   ],
+   "elementi_incompatibili": [
+    "numero diverso: il brano riguarda emendamento 1.3, 1.0.1, 1.0.2, 1.0.3, non emendamento 1.19"
+   ],
+   "copertura": "",
+   "parte_coperta": "",
+   "parte_non_coperta": "Passiamo all'emendamento 1.19 | su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione",
+   "inizio": 2978,
+   "fine": 3599
+  }
+ },
+ {
+  "insieme": "cache 475/476",
+  "tipo": "accettazione",
+  "claim": "clm_c47a16d5bea0ed14a7f8",
+  "url": "https://www.parlamento.it/show-doc?tipodoc=SommComm&leg=19&id=1388235&parthttp=doc_dc-sedetit_isr&part=doc_dc-sedetit_isr",
+  "nucleo": "Gli emendamenti 1.12 e 1.13 sono improponibili.",
+  "prima": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_c47a16d5bea0ed14a7f8",
+   "url": "https://www.parlamento.it/show-doc?tipodoc=SommComm&leg=19&id=1388235&parthttp=doc_dc-sedetit_isr&part=doc_dc-sedetit_isr",
+   "titolo": "Legislatura 19ª - 8ª e 9ª riunite - Resoconto sommario n. 12 del 20/09/2023 | Senato della Repubblica",
+   "citazione": "Gli emendamenti 1.12 e 1.13 sono improponibili.",
+   "nucleo": "Gli emendamenti 1.12 e 1.13 sono improponibili.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "8",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 2 di 2 parole della frase principale (ne servono 2); nessuna parte del claim è documentata dal brano; da verificare: estremi: Gli emendamenti 1.12 e 1.13 sono improponibili [il brano ha parole simili ma non riporta emendamenti 1.12, emendamenti 1.13]",
+   "brano": "Le Commissioni riunite convengono.\nIl presidente FAZZONE dichiara improponibili, ai sensi dell'articolo 97, comma 1, del Regolamento, gli emendamenti 01.1, 01.2, 01.3, 01.4, 01.5, 01.6, 2.0.4, 3.54, 4.0.12, 4.0.13, 4.0.14, 5.0.1, 5.0.2, 5.0.3, 6.0.1, 8.3, 9.2, 9.0.1, 9.0.2, 9.0.3, 9.0.4, 9.0.5, 10.0.6, 10.0.7, 11.12, 11.13, 11.14, 11.0.14, 11.0.15, 11.0.16, 11.0.17, 11.0.18, 11.0.19, 11.0.20, 11.0.21, 11.0.23, 11.0.24, 11.0.25, 11.0.26, 11.0.32, 12.0.1, 12.0.2, 12.0.3, 12.0.4, 12.0.5, 12.0.6, 12.0.7, 12.0.8, 12.0.9, 12.0.10, 12.0.12, 12.0.15, 13.15, 13.20, 13.0.1, 14.0.1, 14.0.2, 15.2, 17.14, 17.0.1, 17.0.2, 17.0.3, 17.0.4, 18.0.2, 18.0.3, 18.0.4, 18.0.5, 18.0.6, 18.0.7, 18.0.8, 18.0.9, 18.0.11, 18.0.12, 18.0.13, 18.0.14, 18.0.15, 18.0.16, 18.0.17, 18.0.18, 18.0.19, 18.0.20, 18.0.21, 19.13, 19.0.3, 20.0.1, 20.0.2, 21.0.3, 21.0.4, 21.0.5, 21.0.6, 21.0.7, 21.0.8, 21.0.9, 21.0.18, 21.0.25, 22.14, 22.16, 23.28, 23.0.12, 23.0.13, 25.3, 25.0.3, 25.0.4, 26.29, 26.0.1, 26.0.2, 26.0.5, 27.0.3, 27.0.4, 27.0.5, 27.0.6, 27.0.7",
+   "elementi_trovati": [
+    "argomento: emendamenti, improponibili"
+   ],
+   "elementi_mancanti": [
+    "estremi: Gli emendamenti 1.12 e 1.13 sono improponibili [il brano ha parole simili ma non riporta emendamenti 1.12, emendamenti 1.13]"
+   ],
+   "elementi_incompatibili": [],
+   "copertura": "parziale",
+   "parte_coperta": "",
+   "parte_non_coperta": "estremi: Gli emendamenti 1.12 e 1.13 sono improponibili [il brano ha parole simili ma non riporta emendamenti 1.12, emendamenti 1.13]",
+   "inizio": 1812,
+   "fine": 2843
+  },
+  "dopo": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_c47a16d5bea0ed14a7f8",
+   "url": "https://www.parlamento.it/show-doc?tipodoc=SommComm&leg=19&id=1388235&parthttp=doc_dc-sedetit_isr&part=doc_dc-sedetit_isr",
+   "titolo": "Legislatura 19ª - 8ª e 9ª riunite - Resoconto sommario n. 12 del 20/09/2023 | Senato della Repubblica",
+   "citazione": "Gli emendamenti 1.12 e 1.13 sono improponibili.",
+   "nucleo": "Gli emendamenti 1.12 e 1.13 sono improponibili.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "9",
+   "relazione": "",
+   "accettato": false,
+   "categoria": "incompatibile",
+   "motivo": "numero diverso: il brano riguarda emendamento 01.1, 01.2, 01.3, 01.4, non emendamento 1.12, 1.13; nel documento nessun passaggio su emendamento 1.12, 1.13 dello stesso atto riporta il fatto",
+   "brano": "Le Commissioni riunite convengono.\nIl presidente FAZZONE dichiara improponibili, ai sensi dell'articolo 97, comma 1, del Regolamento, gli emendamenti 01.1, 01.2, 01.3, 01.4, 01.5, 01.6, 2.0.4, 3.54, 4.0.12, 4.0.13, 4.0.14, 5.0.1, 5.0.2, 5.0.3, 6.0.1, 8.3, 9.2, 9.0.1, 9.0.2, 9.0.3, 9.0.4, 9.0.5, 10.0.6, 10.0.7, 11.12, 11.13, 11.14, 11.0.14, 11.0.15, 11.0.16, 11.0.17, 11.0.18, 11.0.19, 11.0.20, 11.0.21, 11.0.23, 11.0.24, 11.0.25, 11.0.26, 11.0.32, 12.0.1, 12.0.2, 12.0.3, 12.0.4, 12.0.5, 12.0.6, 12.0.7, 12.0.8, 12.0.9, 12.0.10, 12.0.12, 12.0.15, 13.15, 13.20, 13.0.1, 14.0.1, 14.0.2, 15.2, 17.14, 17.0.1, 17.0.2, 17.0.3, 17.0.4, 18.0.2, 18.0.3, 18.0.4, 18.0.5, 18.0.6, 18.0.7, 18.0.8, 18.0.9, 18.0.11, 18.0.12, 18.0.13, 18.0.14, 18.0.15, 18.0.16, 18.0.17, 18.0.18, 18.0.19, 18.0.20, 18.0.21, 19.13, 19.0.3, 20.0.1, 20.0.2, 21.0.3, 21.0.4, 21.0.5, 21.0.6, 21.0.7, 21.0.8, 21.0.9, 21.0.18, 21.0.25, 22.14, 22.16, 23.28, 23.0.12, 23.0.13, 25.3, 25.0.3, 25.0.4, 26.29, 26.0.1, 26.0.2, 26.0.5, 27.0.3, 27.0.4, 27.0.5, 27.0.6, 27.0.7",
+   "elementi_trovati": [
+    "argomento: emendamenti, improponibili"
+   ],
+   "elementi_mancanti": [
+    "estremi: Gli emendamenti 1.12 e 1.13 sono improponibili [numero diverso: il brano riguarda emendamento 01.1, 01.2, 01.3, 01.4, non emendamento 1.12, 1.13]"
+   ],
+   "elementi_incompatibili": [
+    "numero diverso: il brano riguarda emendamento 01.1, 01.2, 01.3, 01.4, non emendamento 1.12, 1.13"
+   ],
+   "copertura": "",
+   "parte_coperta": "",
+   "parte_non_coperta": "Gli emendamenti 1.12 e 1.13 sono improponibili",
+   "inizio": 1812,
+   "fine": 2843
+  }
+ },
+ {
+  "insieme": "cache 475/476",
+  "tipo": "accettazione",
+  "claim": "clm_c47a16d5bea0ed14a7f8",
+  "url": "https://www.astrid-online.it/static/upload/as-2/0000/as-2856_aula_sed_11_12_13_18_19_20lugl2017.pdf",
+  "nucleo": "Gli emendamenti 1.12 e 1.13 sono improponibili.",
+  "prima": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_c47a16d5bea0ed14a7f8",
+   "url": "https://www.astrid-online.it/static/upload/as-2/0000/as-2856_aula_sed_11_12_13_18_19_20lugl2017.pdf",
+   "titolo": "SENATO DELLA REPUBBLICA",
+   "citazione": "Gli emendamenti 1.12 e 1.13 sono improponibili.",
+   "nucleo": "Gli emendamenti 1.12 e 1.13 sono improponibili.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "8",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 2 di 2 parole della frase principale (ne servono 2); documentato dal brano: Gli emendamenti 1.12 e 1.13 sono improponibili",
+   "brano": "Il Senato non approva. (v. Allegato B). Onorevoli colleghi, la Presidenza dichiara improponibili, ai sensi dell'articolo 97, comma 1, del Regolamento, gli emendamenti 3.27, 3.28, 3.29, 3.30, 3.31, 3.32, 3.33, 3.34, 3.47 e 5.15 in quanto estranei al contenuto del decreto-legge, che reca disposizioni urgenti in materia di prevenzione vaccinale. Risultano altresì inammissibili gli emendamenti 1.12 e 1.13, che recano una delega legislativa in assenza dei requisiti prescritti dall'articolo 76 della Costituzione, nonché le proposte 1.16 e 1.17, in quanto delegano ad un decreto ministeriale l'individuazione delle vaccinazioni obbligatorie, in contrasto con la riserva di legge di cui all'articolo 32, secondo comma, della Costituzione.",
+   "elementi_trovati": [
+    "argomento: emendamenti, improponibili",
+    "documentato — contenuto: Gli emendamenti 1.12 e 1.13 sono improponibili ← «Onorevoli colleghi, la Presidenza dichiara improponibili, ai sensi dell'articolo 97, comma 1, del Regolamento, gli emendamenti 3.27, 3.28, 3.29, 3.30, 3.31, 3.32, 3.33, 3.34, 3.47 e 5.15 in quanto estranei al contenuto del decreto-legge, che reca disposizioni urgenti in materia di prevenzione vaccinale.»"
+   ],
+   "elementi_mancanti": [],
+   "elementi_incompatibili": [],
+   "copertura": "completa",
+   "parte_coperta": "Gli emendamenti 1.12 e 1.13 sono improponibili",
+   "parte_non_coperta": "",
+   "inizio": 496474,
+   "fine": 497218
+  },
+  "dopo": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_c47a16d5bea0ed14a7f8",
+   "url": "https://www.astrid-online.it/static/upload/as-2/0000/as-2856_aula_sed_11_12_13_18_19_20lugl2017.pdf",
+   "titolo": "SENATO DELLA REPUBBLICA",
+   "citazione": "Gli emendamenti 1.12 e 1.13 sono improponibili.",
+   "nucleo": "Gli emendamenti 1.12 e 1.13 sono improponibili.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "9",
+   "relazione": "",
+   "accettato": false,
+   "categoria": "incompatibile",
+   "motivo": "altro atto: emendamento 1.12, 1.13 citato dal brano appartiene a un atto diverso; nel documento nessun passaggio su emendamento 1.12, 1.13 dello stesso atto riporta il fatto",
+   "brano": "Il Senato non approva. (v. Allegato B). Onorevoli colleghi, la Presidenza dichiara improponibili, ai sensi dell'articolo 97, comma 1, del Regolamento, gli emendamenti 3.27, 3.28, 3.29, 3.30, 3.31, 3.32, 3.33, 3.34, 3.47 e 5.15 in quanto estranei al contenuto del decreto-legge, che reca disposizioni urgenti in materia di prevenzione vaccinale. Risultano altresì inammissibili gli emendamenti 1.12 e 1.13, che recano una delega legislativa in assenza dei requisiti prescritti dall'articolo 76 della Costituzione, nonché le proposte 1.16 e 1.17, in quanto delegano ad un decreto ministeriale l'individuazione delle vaccinazioni obbligatorie, in contrasto con la riserva di legge di cui all'articolo 32, secondo comma, della Costituzione.",
+   "elementi_trovati": [
+    "argomento: emendamenti, improponibili"
+   ],
+   "elementi_mancanti": [
+    "estremi: Gli emendamenti 1.12 e 1.13 sono improponibili [altro atto: emendamento 1.12, 1.13 citato dal brano appartiene a un atto diverso]"
+   ],
+   "elementi_incompatibili": [
+    "altro atto: emendamento 1.12, 1.13 citato dal brano appartiene a un atto diverso"
+   ],
+   "copertura": "",
+   "parte_coperta": "",
+   "parte_non_coperta": "Gli emendamenti 1.12 e 1.13 sono improponibili",
+   "inizio": 496474,
+   "fine": 497218
+  }
+ },
+ {
+  "insieme": "cache 475/476",
+  "tipo": "copertura",
+  "claim": "clm_06b44b1eeb33ffb09aa9",
+  "url": "https://www.camera.it/leg19/410?idSeduta=0581&tipo=stenografico",
+  "nucleo": "A nome del Presidente del Gruppo, chiediamo la votazione degli emendamenti 1.05 e 1.0.6. (Il Presidente del Gruppo è presente in Aula).",
+  "prima": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_06b44b1eeb33ffb09aa9",
+   "url": "https://www.camera.it/leg19/410?idSeduta=0581&tipo=stenografico",
+   "titolo": "XIX Legislatura -  Lavori - Resoconti Assemblea - Dettaglio sedute",
+   "citazione": "A nome del Presidente del Gruppo, chiediamo la votazione degli emendamenti 1.05 e 1.0.6. (Il Presidente del Gruppo è presente in Aula).",
+   "nucleo": "A nome del Presidente del Gruppo, chiediamo la votazione degli emendamenti 1.05 e 1.0.6. (Il Presidente del Gruppo è presente in Aula).",
+   "contesto": [],
+   "parlante": "GAUDIANO",
+   "tipo": "affermazione",
+   "versione": "8",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 3 di 7 parole della frase principale (ne servono 3); documentato dal brano: A nome del Presidente del Gruppo; da verificare: chiediamo la votazione degli emendamenti 1.05 e 1.0.6. (Il Presidente del Gruppo è presente in Aula) [il brano non riporta abbastanza di questa parte]",
+   "brano": "Grazie, Presidente. Intervengo per sottoscrivere l'emendamento, se ovviamente i colleghi sono d'accordo, a nome del gruppo di AVS e per sottolineare due questioni. La prima: la stazione di Afragola, senza la linea della metropolitana che collega Afragola con la stazione di Napoli, rimane un'incompiuta.",
+   "elementi_trovati": [
+    "argomento: nome, Gruppo, emendamenti",
+    "documentato — contenuto: A nome del Presidente del Gruppo ← «Intervengo per sottoscrivere l'emendamento, se ovviamente i colleghi sono d'accordo, a nome del gruppo di AVS e per sottolineare due questioni.»"
+   ],
+   "elementi_mancanti": [],
+   "elementi_incompatibili": [],
+   "copertura": "parziale",
+   "parte_coperta": "A nome del Presidente del Gruppo",
+   "parte_non_coperta": "chiediamo la votazione degli emendamenti 1.05 e 1.0.6. (Il Presidente del Gruppo è presente in Aula) [il brano non riporta abbastanza di questa parte]",
+   "inizio": 19815,
+   "fine": 20118
+  },
+  "dopo": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_06b44b1eeb33ffb09aa9",
+   "url": "https://www.camera.it/leg19/410?idSeduta=0581&tipo=stenografico",
+   "titolo": "XIX Legislatura -  Lavori - Resoconti Assemblea - Dettaglio sedute",
+   "citazione": "A nome del Presidente del Gruppo, chiediamo la votazione degli emendamenti 1.05 e 1.0.6. (Il Presidente del Gruppo è presente in Aula).",
+   "nucleo": "A nome del Presidente del Gruppo, chiediamo la votazione degli emendamenti 1.05 e 1.0.6. (Il Presidente del Gruppo è presente in Aula).",
+   "contesto": [],
+   "parlante": "GAUDIANO",
+   "tipo": "affermazione",
+   "versione": "9",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 3 di 7 parole della frase principale (ne servono 3); nessuna parte del claim è documentata dal brano; da verificare: estremi: A nome del Presidente del Gruppo [numero assente: il brano non riporta emendamento 1.05, 1.0.6] | estremi: chiediamo la votazione degli emendamenti 1.05 e 1.0.6. (Il Presidente del Gruppo è presente in Aula) [numero assente: il brano non riporta emendamento 1.05, 1.0.6]",
+   "brano": "Grazie, Presidente. Intervengo per sottoscrivere l'emendamento, se ovviamente i colleghi sono d'accordo, a nome del gruppo di AVS e per sottolineare due questioni. La prima: la stazione di Afragola, senza la linea della metropolitana che collega Afragola con la stazione di Napoli, rimane un'incompiuta.",
+   "elementi_trovati": [
+    "argomento: nome, Gruppo, emendamenti"
+   ],
+   "elementi_mancanti": [
+    "estremi: A nome del Presidente del Gruppo [numero assente: il brano non riporta emendamento 1.05, 1.0.6]",
+    "estremi: chiediamo la votazione degli emendamenti 1.05 e 1.0.6. (Il Presidente del Gruppo è presente in Aula) [numero assente: il brano non riporta emendamento 1.05, 1.0.6]"
+   ],
+   "elementi_incompatibili": [],
+   "copertura": "parziale",
+   "parte_coperta": "",
+   "parte_non_coperta": "estremi: A nome del Presidente del Gruppo [numero assente: il brano non riporta emendamento 1.05, 1.0.6] | estremi: chiediamo la votazione degli emendamenti 1.05 e 1.0.6. (Il Presidente del Gruppo è presente in Aula) [numero assente: il brano non riporta emendamento 1.05, 1.0.6]",
+   "inizio": 19815,
+   "fine": 20118
+  }
+ },
+ {
+  "insieme": "cache 475/476",
+  "tipo": "accettazione",
+  "claim": "clm_775f021833d9a5a6f4da",
+  "url": "https://www.camera.it/leg19/410?idSeduta=0743&tipo=stenografico",
+  "nucleo": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, l’emendamento 1.0.9 è improcedibile.",
+  "prima": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_775f021833d9a5a6f4da",
+   "url": "https://www.camera.it/leg19/410?idSeduta=0743&tipo=stenografico",
+   "titolo": "XIX Legislatura -  Lavori - Resoconti Assemblea - Dettaglio sedute",
+   "citazione": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, l’emendamento 1.0.9 è improcedibile.",
+   "nucleo": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, l’emendamento 1.0.9 è improcedibile.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "8",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 7 di 10 parole della frase principale (ne servono 4); documentato dal brano: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione; da verificare: l’emendamento 1.0.9 è improcedibile [il brano non riporta abbastanza di questa parte]",
+   "brano": "Se nessuno chiede di intervenire, lo pongo in votazione.\nIndìco la votazione nominale, mediante procedimento elettronico, sull'emendamento 1.1 Benzoni, con il parere contrario della Commissione, del Governo e della V Commissione (Bilancio) ai sensi dell'articolo 81 della Costituzione.\nDichiaro aperta la votazione.",
+   "elementi_trovati": [
+    "argomento: parere, contrario, Commissione, sensi, articolo, Costituzione, emendamento",
+    "documentato — contenuto: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione ← «Indìco la votazione nominale, mediante procedimento elettronico, sull'emendamento 1.1 Benzoni, con il parere contrario della Commissione, del Governo e della V Commissione (Bilancio) ai sensi dell'articolo 81 della Costituzione.»"
+   ],
+   "elementi_mancanti": [],
+   "elementi_incompatibili": [],
+   "copertura": "parziale",
+   "parte_coperta": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione",
+   "parte_non_coperta": "l’emendamento 1.0.9 è improcedibile [il brano non riporta abbastanza di questa parte]",
+   "inizio": 179230,
+   "fine": 179547
+  },
+  "dopo": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_775f021833d9a5a6f4da",
+   "url": "https://www.camera.it/leg19/410?idSeduta=0743&tipo=stenografico",
+   "titolo": "XIX Legislatura -  Lavori - Resoconti Assemblea - Dettaglio sedute",
+   "citazione": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, l’emendamento 1.0.9 è improcedibile.",
+   "nucleo": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, l’emendamento 1.0.9 è improcedibile.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "9",
+   "relazione": "",
+   "accettato": false,
+   "categoria": "incompatibile",
+   "motivo": "numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.0.9; nel documento nessun passaggio su emendamento 1.0.9 dello stesso atto riporta il fatto",
+   "brano": "Se nessuno chiede di intervenire, lo pongo in votazione.\nIndìco la votazione nominale, mediante procedimento elettronico, sull'emendamento 1.1 Benzoni, con il parere contrario della Commissione, del Governo e della V Commissione (Bilancio) ai sensi dell'articolo 81 della Costituzione.\nDichiaro aperta la votazione.",
+   "elementi_trovati": [
+    "argomento: parere, contrario, Commissione, sensi, articolo, Costituzione, emendamento"
+   ],
+   "elementi_mancanti": [
+    "estremi: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione [numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.0.9]",
+    "estremi: l’emendamento 1.0.9 è improcedibile [numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.0.9]"
+   ],
+   "elementi_incompatibili": [
+    "numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.0.9"
+   ],
+   "copertura": "",
+   "parte_coperta": "",
+   "parte_non_coperta": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione | l’emendamento 1.0.9 è improcedibile",
+   "inizio": 179230,
+   "fine": 179547
+  }
+ },
+ {
+  "insieme": "cache 475/476",
+  "tipo": "accettazione",
+  "claim": "clm_721b208f414e0a3c9593",
+  "url": "https://www.parlamento.it/show-doc?leg=17&tipodoc=Resaula&id=802256&part=doc_dc-ressten_rs-ddltit_ddddl1613pmi-trattazione_eda",
+  "nucleo": "Passiamo all'emendamento 1.0.10, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+  "prima": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_721b208f414e0a3c9593",
+   "url": "https://www.parlamento.it/show-doc?leg=17&tipodoc=Resaula&id=802256&part=doc_dc-ressten_rs-ddltit_ddddl1613pmi-trattazione_eda",
+   "titolo": "Legislatura 17ª - Aula - Resoconto stenografico della seduta n. 318 del 25/09/2014 | Senato della Repubblica",
+   "citazione": "Passiamo all'emendamento 1.0.10, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "nucleo": "Passiamo all'emendamento 1.0.10, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "8",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 9 di 9 parole della frase principale (ne servono 4); nessuna parte del claim è documentata dal brano; da verificare: estremi: Passiamo all'emendamento 1.0.10 [il brano ha parole simili ma non riporta emendamento 1.0.10] | estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.0.10, a cui questa parte si riferisce] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+   "brano": "(La richiesta risulta appoggiata).\nPassiamo ora all'emendamento 1.1, su cui la 5 a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.\nGAETTI (M5S).",
+   "elementi_trovati": [
+    "argomento: Passiamo, emendamento, Commissione, espresso, parere, contrario, sensi, articolo, Costituzione"
+   ],
+   "elementi_mancanti": [
+    "estremi: Passiamo all'emendamento 1.0.10 [il brano ha parole simili ma non riporta emendamento 1.0.10]",
+    "estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.0.10, a cui questa parte si riferisce]",
+    "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]"
+   ],
+   "elementi_incompatibili": [],
+   "copertura": "parziale",
+   "parte_coperta": "",
+   "parte_non_coperta": "estremi: Passiamo all'emendamento 1.0.10 [il brano ha parole simili ma non riporta emendamento 1.0.10] | estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.0.10, a cui questa parte si riferisce] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+   "inizio": 8436,
+   "fine": 8623
+  },
+  "dopo": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_721b208f414e0a3c9593",
+   "url": "https://www.parlamento.it/show-doc?leg=17&tipodoc=Resaula&id=802256&part=doc_dc-ressten_rs-ddltit_ddddl1613pmi-trattazione_eda",
+   "titolo": "Legislatura 17ª - Aula - Resoconto stenografico della seduta n. 318 del 25/09/2014 | Senato della Repubblica",
+   "citazione": "Passiamo all'emendamento 1.0.10, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "nucleo": "Passiamo all'emendamento 1.0.10, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "9",
+   "relazione": "",
+   "accettato": false,
+   "categoria": "incompatibile",
+   "motivo": "numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.0.10; nel documento nessun passaggio su emendamento 1.0.10 dello stesso atto riporta il fatto",
+   "brano": "(La richiesta risulta appoggiata).\nPassiamo ora all'emendamento 1.1, su cui la 5 a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.\nGAETTI (M5S).",
+   "elementi_trovati": [
+    "argomento: Passiamo, emendamento, Commissione, espresso, parere, contrario, sensi, articolo, Costituzione"
+   ],
+   "elementi_mancanti": [
+    "estremi: Passiamo all'emendamento 1.0.10 [numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.0.10]",
+    "estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.0.10]",
+    "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]"
+   ],
+   "elementi_incompatibili": [
+    "numero diverso: il brano riguarda emendamento 1.1, non emendamento 1.0.10"
+   ],
+   "copertura": "",
+   "parte_coperta": "",
+   "parte_non_coperta": "Passiamo all'emendamento 1.0.10 | su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione",
+   "inizio": 8436,
+   "fine": 8623
+  }
+ },
+ {
+  "insieme": "cache 475/476",
+  "tipo": "accettazione",
+  "claim": "clm_0e321c13902449133d73",
+  "url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0738/stenografico.pdf",
+  "nucleo": "Passiamo all'emendamento 1.0.13, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+  "prima": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_0e321c13902449133d73",
+   "url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0738/stenografico.pdf",
+   "titolo": "Resoconto Stenografico dell'Assemblea - Camera.it",
+   "citazione": "Passiamo all'emendamento 1.0.13, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "nucleo": "Passiamo all'emendamento 1.0.13, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "8",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 8 di 9 parole della frase principale (ne servono 4); nessuna parte del claim è documentata dal brano; da verificare: estremi: Passiamo all'emendamento 1.0.13 [il brano ha parole simili ma non riporta emendamento 1.0.13] | estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.0.13, a cui questa parte si riferisce] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+   "brano": "Se nessun altro chiede di intervenire, passiamo ai voti. Indìco la votazione nominale, mediante procedimento elettronico, sull’emendamento 1.06 Ziello, con il parere contrario delle Commissioni, del Governo e della V Commissione (Bilancio), ai sensi dell’articolo 81 della Costituzione. Dichiaro aperta la votazione.",
+   "elementi_trovati": [
+    "argomento: Passiamo, emendamento, Commissione, parere, contrario, sensi, articolo, Costituzione"
+   ],
+   "elementi_mancanti": [
+    "estremi: Passiamo all'emendamento 1.0.13 [il brano ha parole simili ma non riporta emendamento 1.0.13]",
+    "estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.0.13, a cui questa parte si riferisce]",
+    "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]"
+   ],
+   "elementi_incompatibili": [],
+   "copertura": "parziale",
+   "parte_coperta": "",
+   "parte_non_coperta": "estremi: Passiamo all'emendamento 1.0.13 [il brano ha parole simili ma non riporta emendamento 1.0.13] | estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.0.13, a cui questa parte si riferisce] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+   "inizio": 50696,
+   "fine": 51012
+  },
+  "dopo": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_0e321c13902449133d73",
+   "url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0738/stenografico.pdf",
+   "titolo": "Resoconto Stenografico dell'Assemblea - Camera.it",
+   "citazione": "Passiamo all'emendamento 1.0.13, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "nucleo": "Passiamo all'emendamento 1.0.13, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "9",
+   "relazione": "",
+   "accettato": false,
+   "categoria": "incompatibile",
+   "motivo": "numero diverso: il brano riguarda emendamento 1.06, non emendamento 1.0.13; nel documento nessun passaggio su emendamento 1.0.13 dello stesso atto riporta il fatto",
+   "brano": "Se nessun altro chiede di intervenire, passiamo ai voti. Indìco la votazione nominale, mediante procedimento elettronico, sull’emendamento 1.06 Ziello, con il parere contrario delle Commissioni, del Governo e della V Commissione (Bilancio), ai sensi dell’articolo 81 della Costituzione. Dichiaro aperta la votazione.",
+   "elementi_trovati": [
+    "argomento: Passiamo, emendamento, Commissione, parere, contrario, sensi, articolo, Costituzione"
+   ],
+   "elementi_mancanti": [
+    "estremi: Passiamo all'emendamento 1.0.13 [numero diverso: il brano riguarda emendamento 1.06, non emendamento 1.0.13]",
+    "estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [numero diverso: il brano riguarda emendamento 1.06, non emendamento 1.0.13]",
+    "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]"
+   ],
+   "elementi_incompatibili": [
+    "numero diverso: il brano riguarda emendamento 1.06, non emendamento 1.0.13"
+   ],
+   "copertura": "",
+   "parte_coperta": "",
+   "parte_non_coperta": "Passiamo all'emendamento 1.0.13 | su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione",
+   "inizio": 50696,
+   "fine": 51012
+  }
+ },
+ {
+  "insieme": "cache 475/476",
+  "tipo": "accettazione",
+  "claim": "clm_b3932734ea0ec18dad8b",
+  "url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0738/stenografico.pdf",
+  "nucleo": "Passiamo all'emendamento 1.0.30, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+  "prima": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_b3932734ea0ec18dad8b",
+   "url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0738/stenografico.pdf",
+   "titolo": "Resoconto Stenografico dell'Assemblea - Camera.it",
+   "citazione": "Passiamo all'emendamento 1.0.30, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "nucleo": "Passiamo all'emendamento 1.0.30, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "8",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 8 di 9 parole della frase principale (ne servono 4); nessuna parte del claim è documentata dal brano; da verificare: estremi: Passiamo all'emendamento 1.0.30 [il brano ha parole simili ma non riporta emendamento 1.0.30] | estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.0.30, a cui questa parte si riferisce] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+   "brano": "Se nessun altro chiede di intervenire, passiamo ai voti. Indìco la votazione nominale, mediante procedimento elettronico, sull’emendamento 1.06 Ziello, con il parere contrario delle Commissioni, del Governo e della V Commissione (Bilancio), ai sensi dell’articolo 81 della Costituzione. Dichiaro aperta la votazione.",
+   "elementi_trovati": [
+    "argomento: Passiamo, emendamento, Commissione, parere, contrario, sensi, articolo, Costituzione"
+   ],
+   "elementi_mancanti": [
+    "estremi: Passiamo all'emendamento 1.0.30 [il brano ha parole simili ma non riporta emendamento 1.0.30]",
+    "estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.0.30, a cui questa parte si riferisce]",
+    "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]"
+   ],
+   "elementi_incompatibili": [],
+   "copertura": "parziale",
+   "parte_coperta": "",
+   "parte_non_coperta": "estremi: Passiamo all'emendamento 1.0.30 [il brano ha parole simili ma non riporta emendamento 1.0.30] | estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [il brano ha parole simili ma non riporta emendamento 1.0.30, a cui questa parte si riferisce] | attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]",
+   "inizio": 50696,
+   "fine": 51012
+  },
+  "dopo": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_b3932734ea0ec18dad8b",
+   "url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0738/stenografico.pdf",
+   "titolo": "Resoconto Stenografico dell'Assemblea - Camera.it",
+   "citazione": "Passiamo all'emendamento 1.0.30, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "nucleo": "Passiamo all'emendamento 1.0.30, su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "9",
+   "relazione": "",
+   "accettato": false,
+   "categoria": "incompatibile",
+   "motivo": "numero diverso: il brano riguarda emendamento 1.06, non emendamento 1.0.30; nel documento nessun passaggio su emendamento 1.0.30 dello stesso atto riporta il fatto",
+   "brano": "Se nessun altro chiede di intervenire, passiamo ai voti. Indìco la votazione nominale, mediante procedimento elettronico, sull’emendamento 1.06 Ziello, con il parere contrario delle Commissioni, del Governo e della V Commissione (Bilancio), ai sensi dell’articolo 81 della Costituzione. Dichiaro aperta la votazione.",
+   "elementi_trovati": [
+    "argomento: Passiamo, emendamento, Commissione, parere, contrario, sensi, articolo, Costituzione"
+   ],
+   "elementi_mancanti": [
+    "estremi: Passiamo all'emendamento 1.0.30 [numero diverso: il brano riguarda emendamento 1.06, non emendamento 1.0.30]",
+    "estremi: su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione [numero diverso: il brano riguarda emendamento 1.06, non emendamento 1.0.30]",
+    "attribuzione: chi ha compiuto l'azione [il controllo non riesce a identificare il soggetto nel testo del claim]"
+   ],
+   "elementi_incompatibili": [
+    "numero diverso: il brano riguarda emendamento 1.06, non emendamento 1.0.30"
+   ],
+   "copertura": "",
+   "parte_coperta": "",
+   "parte_non_coperta": "Passiamo all'emendamento 1.0.30 | su cui la 5a Commissione ha espresso parere contrario ai sensi dell'articolo 81 della Costituzione",
+   "inizio": 50696,
+   "fine": 51012
+  }
+ },
+ {
+  "insieme": "cache 475/476",
+  "tipo": "copertura",
+  "claim": "clm_f491553326f17f11f0a0",
+  "url": "https://www.parlamento.it/show-doc?id=0&idoggetto=0&leg=0&part=doc_dc-allegatob_ab&parthttp=doc_dc-allegatob_ab-sezionetit_iplvsaitddd&tipodoc=hotresaula",
+  "nucleo": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, gli emendamenti da 2.3 a 2.7 sono improcedibili.",
+  "prima": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_f491553326f17f11f0a0",
+   "url": "https://www.parlamento.it/show-doc?id=0&idoggetto=0&leg=0&part=doc_dc-allegatob_ab&parthttp=doc_dc-allegatob_ab-sezionetit_iplvsaitddd&tipodoc=hotresaula",
+   "titolo": "Legislatura 19ª - Aula - Resoconto stenografico della seduta n. 481 del 26/11/2026 (Definitivo) | Senato della Repubblica",
+   "citazione": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, gli emendamenti da 2.3 a 2.7 sono improcedibili.",
+   "nucleo": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, gli emendamenti da 2.3 a 2.7 sono improcedibili.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "8",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 6 di 10 parole della frase principale (ne servono 4); documentato dal brano: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione; da verificare: gli emendamenti da 2.3 a 2.7 sono improcedibili [il brano non riporta abbastanza di questa parte]",
+   "brano": "Parere espresso dalla 5a Commissione permanente sul disegno di legge n. 2065\nLa Commissione programmazione economica, bilancio, esaminato il disegno di legge in titolo, esprime, per quanto di competenza, parere non ostativo condizionato, ai sensi dell'articolo 81 della Costituzione, alla soppressione, all'articolo 8, comma 1, della lettera b ).\nVOTAZIONI QUALIFICATE EFFETTUATE NEL CORSO DELLA SEDUTA",
+   "elementi_trovati": [
+    "argomento: parere, espresso, Commissione, sensi, articolo, Costituzione",
+    "documentato — contenuto: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione ← «La Commissione programmazione economica, bilancio, esaminato il disegno di legge in titolo, esprime, per quanto di competenza, parere non ostativo condizionato, ai sensi dell'articolo 81 della Costituzione, alla soppressione, all'articolo 8, comma 1, della lettera b ).»"
+   ],
+   "elementi_mancanti": [],
+   "elementi_incompatibili": [],
+   "copertura": "parziale",
+   "parte_coperta": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione",
+   "parte_non_coperta": "gli emendamenti da 2.3 a 2.7 sono improcedibili [il brano non riporta abbastanza di questa parte]",
+   "inizio": 7466,
+   "fine": 7870
+  },
+  "dopo": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_f491553326f17f11f0a0",
+   "url": "https://www.parlamento.it/show-doc?id=0&idoggetto=0&leg=0&part=doc_dc-allegatob_ab&parthttp=doc_dc-allegatob_ab-sezionetit_iplvsaitddd&tipodoc=hotresaula",
+   "titolo": "Legislatura 19ª - Aula - Resoconto stenografico della seduta n. 481 del 26/11/2026 (Definitivo) | Senato della Repubblica",
+   "citazione": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, gli emendamenti da 2.3 a 2.7 sono improcedibili.",
+   "nucleo": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, gli emendamenti da 2.3 a 2.7 sono improcedibili.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "9",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 6 di 10 parole della frase principale (ne servono 4); nessuna parte del claim è documentata dal brano; da verificare: estremi: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione [numero assente: il brano non riporta emendamento 2.3, 2.7] | estremi: gli emendamenti da 2.3 a 2.7 sono improcedibili [numero assente: il brano non riporta emendamento 2.3, 2.7]",
+   "brano": "Parere espresso dalla 5a Commissione permanente sul disegno di legge n. 2065\nLa Commissione programmazione economica, bilancio, esaminato il disegno di legge in titolo, esprime, per quanto di competenza, parere non ostativo condizionato, ai sensi dell'articolo 81 della Costituzione, alla soppressione, all'articolo 8, comma 1, della lettera b ).\nVOTAZIONI QUALIFICATE EFFETTUATE NEL CORSO DELLA SEDUTA",
+   "elementi_trovati": [
+    "argomento: parere, espresso, Commissione, sensi, articolo, Costituzione"
+   ],
+   "elementi_mancanti": [
+    "estremi: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione [numero assente: il brano non riporta emendamento 2.3, 2.7]",
+    "estremi: gli emendamenti da 2.3 a 2.7 sono improcedibili [numero assente: il brano non riporta emendamento 2.3, 2.7]"
+   ],
+   "elementi_incompatibili": [],
+   "copertura": "parziale",
+   "parte_coperta": "",
+   "parte_non_coperta": "estremi: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione [numero assente: il brano non riporta emendamento 2.3, 2.7] | estremi: gli emendamenti da 2.3 a 2.7 sono improcedibili [numero assente: il brano non riporta emendamento 2.3, 2.7]",
+   "inizio": 7466,
+   "fine": 7870
+  }
+ },
+ {
+  "insieme": "cache 475/476",
+  "tipo": "accettazione",
+  "claim": "clm_a6eee89bc571f831478d",
+  "url": "https://www.parlamento.it/show-doc?leg=17&tipodoc=Resaula&id=802256&part=doc_dc-ressten_rs-ddltit_ddddl1613pmi-trattazione_eda",
+  "nucleo": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, gli emendamenti da 5.1 a 5.0.1 sono improcedibili.",
+  "prima": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_a6eee89bc571f831478d",
+   "url": "https://www.parlamento.it/show-doc?leg=17&tipodoc=Resaula&id=802256&part=doc_dc-ressten_rs-ddltit_ddddl1613pmi-trattazione_eda",
+   "titolo": "Legislatura 17ª - Aula - Resoconto stenografico della seduta n. 318 del 25/09/2014 | Senato della Repubblica",
+   "citazione": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, gli emendamenti da 5.1 a 5.0.1 sono improcedibili.",
+   "nucleo": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, gli emendamenti da 5.1 a 5.0.1 sono improcedibili.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "8",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 8 di 10 parole della frase principale (ne servono 4); documentato dal brano: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione; da verificare: gli emendamenti da 5.1 a 5.0.1 sono improcedibili [il brano non riporta abbastanza di questa parte]",
+   "brano": "MARTON (M5S). Signora Presidente, vorrei chiedere una precisazione rispetto al parere contrario che la 5 a Commissione ha espresso, ai sensi dell'articolo 81 della Costituzione, sugli emendamenti dall'1.1 all'1.5. Vorrei sapere quale sia la motivazione, visto che nel precedente decreto di proroga delle missioni emendamenti dello stesso genere sono stati votati.",
+   "elementi_trovati": [
+    "argomento: parere, contrario, espresso, Commissione, sensi, articolo, Costituzione, emendamenti",
+    "documentato — contenuto: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione ← «Signora Presidente, vorrei chiedere una precisazione rispetto al parere contrario che la 5 a Commissione ha espresso, ai sensi dell'articolo 81 della Costituzione, sugli emendamenti dall'1.1 all'1.5.»"
+   ],
+   "elementi_mancanti": [],
+   "elementi_incompatibili": [],
+   "copertura": "parziale",
+   "parte_coperta": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione",
+   "parte_non_coperta": "gli emendamenti da 5.1 a 5.0.1 sono improcedibili [il brano non riporta abbastanza di questa parte]",
+   "inizio": 6611,
+   "fine": 6975
+  },
+  "dopo": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_a6eee89bc571f831478d",
+   "url": "https://www.parlamento.it/show-doc?leg=17&tipodoc=Resaula&id=802256&part=doc_dc-ressten_rs-ddltit_ddddl1613pmi-trattazione_eda",
+   "titolo": "Legislatura 17ª - Aula - Resoconto stenografico della seduta n. 318 del 25/09/2014 | Senato della Repubblica",
+   "citazione": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, gli emendamenti da 5.1 a 5.0.1 sono improcedibili.",
+   "nucleo": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, gli emendamenti da 5.1 a 5.0.1 sono improcedibili.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "9",
+   "relazione": "",
+   "accettato": false,
+   "categoria": "incompatibile",
+   "motivo": "numero diverso: il brano riguarda emendamento 1.1, 1.5, non emendamento 5.1, 5.0.1; nel documento nessun passaggio su emendamento 5.1, 5.0.1 dello stesso atto riporta il fatto",
+   "brano": "MARTON (M5S). Signora Presidente, vorrei chiedere una precisazione rispetto al parere contrario che la 5 a Commissione ha espresso, ai sensi dell'articolo 81 della Costituzione, sugli emendamenti dall'1.1 all'1.5. Vorrei sapere quale sia la motivazione, visto che nel precedente decreto di proroga delle missioni emendamenti dello stesso genere sono stati votati.",
+   "elementi_trovati": [
+    "argomento: parere, contrario, espresso, Commissione, sensi, articolo, Costituzione, emendamenti"
+   ],
+   "elementi_mancanti": [
+    "estremi: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione [numero diverso: il brano riguarda emendamento 1.1, 1.5, non emendamento 5.1, 5.0.1]",
+    "estremi: gli emendamenti da 5.1 a 5.0.1 sono improcedibili [numero diverso: il brano riguarda emendamento 1.1, 1.5, non emendamento 5.1, 5.0.1]"
+   ],
+   "elementi_incompatibili": [
+    "numero diverso: il brano riguarda emendamento 1.1, 1.5, non emendamento 5.1, 5.0.1"
+   ],
+   "copertura": "",
+   "parte_coperta": "",
+   "parte_non_coperta": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione | gli emendamenti da 5.1 a 5.0.1 sono improcedibili",
+   "inizio": 6611,
+   "fine": 6975
+  }
+ },
+ {
+  "insieme": "cache 475/476",
+  "tipo": "copertura",
+  "claim": "clm_caf76db70b84e41d1a5a",
+  "url": "https://www.parlamento.it/show-doc?id=0&idoggetto=0&leg=0&part=doc_dc&parthttp=doc_dc-allegatob_ab-sezionetit_icrdrs-atto_402177&tipodoc=hotresaula",
+  "nucleo": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, l'emendamento 7.4 è improcedibile.",
+  "prima": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_caf76db70b84e41d1a5a",
+   "url": "https://www.parlamento.it/show-doc?id=0&idoggetto=0&leg=0&part=doc_dc&parthttp=doc_dc-allegatob_ab-sezionetit_icrdrs-atto_402177&tipodoc=hotresaula",
+   "titolo": "Legislatura 19ª - Aula - Resoconto stenografico della seduta n. 481 del 26/11/2026 (Definitivo) | Senato della Repubblica",
+   "citazione": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, l'emendamento 7.4 è improcedibile.",
+   "nucleo": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, l'emendamento 7.4 è improcedibile.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "8",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 6 di 10 parole della frase principale (ne servono 4); documentato dal brano: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione; da verificare: l'emendamento 7.4 è improcedibile [il brano non riporta abbastanza di questa parte]",
+   "brano": "Parere espresso dalla 5a Commissione permanente sul disegno di legge n. 2065\nLa Commissione programmazione economica, bilancio, esaminato il disegno di legge in titolo, esprime, per quanto di competenza, parere non ostativo condizionato, ai sensi dell'articolo 81 della Costituzione, alla soppressione, all'articolo 8, comma 1, della lettera b ).\nVOTAZIONI QUALIFICATE EFFETTUATE NEL CORSO DELLA SEDUTA",
+   "elementi_trovati": [
+    "argomento: parere, espresso, Commissione, sensi, articolo, Costituzione",
+    "documentato — contenuto: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione ← «La Commissione programmazione economica, bilancio, esaminato il disegno di legge in titolo, esprime, per quanto di competenza, parere non ostativo condizionato, ai sensi dell'articolo 81 della Costituzione, alla soppressione, all'articolo 8, comma 1, della lettera b ).»"
+   ],
+   "elementi_mancanti": [],
+   "elementi_incompatibili": [],
+   "copertura": "parziale",
+   "parte_coperta": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione",
+   "parte_non_coperta": "l'emendamento 7.4 è improcedibile [il brano non riporta abbastanza di questa parte]",
+   "inizio": 514072,
+   "fine": 514476
+  },
+  "dopo": {
+   "cartella": "2026-11-11_seduta_475_verifica",
+   "claim_id": "clm_caf76db70b84e41d1a5a",
+   "url": "https://www.parlamento.it/show-doc?id=0&idoggetto=0&leg=0&part=doc_dc&parthttp=doc_dc-allegatob_ab-sezionetit_icrdrs-atto_402177&tipodoc=hotresaula",
+   "titolo": "Legislatura 19ª - Aula - Resoconto stenografico della seduta n. 481 del 26/11/2026 (Definitivo) | Senato della Repubblica",
+   "citazione": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, l'emendamento 7.4 è improcedibile.",
+   "nucleo": "Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione, l'emendamento 7.4 è improcedibile.",
+   "contesto": [],
+   "parlante": "PRESIDENTE",
+   "tipo": "affermazione",
+   "versione": "9",
+   "relazione": "solo_attribuzione",
+   "accettato": true,
+   "categoria": "raccolto",
+   "motivo": "nel brano 6 di 10 parole della frase principale (ne servono 4); nessuna parte del claim è documentata dal brano; da verificare: estremi: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione [numero assente: il brano non riporta emendamento 7.4] | estremi: l'emendamento 7.4 è improcedibile [numero assente: il brano non riporta emendamento 7.4]",
+   "brano": "Parere espresso dalla 5a Commissione permanente sul disegno di legge n. 2065\nLa Commissione programmazione economica, bilancio, esaminato il disegno di legge in titolo, esprime, per quanto di competenza, parere non ostativo condizionato, ai sensi dell'articolo 81 della Costituzione, alla soppressione, all'articolo 8, comma 1, della lettera b ).\nVOTAZIONI QUALIFICATE EFFETTUATE NEL CORSO DELLA SEDUTA",
+   "elementi_trovati": [
+    "argomento: parere, espresso, Commissione, sensi, articolo, Costituzione"
+   ],
+   "elementi_mancanti": [
+    "estremi: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione [numero assente: il brano non riporta emendamento 7.4]",
+    "estremi: l'emendamento 7.4 è improcedibile [numero assente: il brano non riporta emendamento 7.4]"
+   ],
+   "elementi_incompatibili": [],
+   "copertura": "parziale",
+   "parte_coperta": "",
+   "parte_non_coperta": "estremi: Stante il parere contrario espresso dalla 5a Commissione ai sensi dell'articolo 81 della Costituzione [numero assente: il brano non riporta emendamento 7.4] | estremi: l'emendamento 7.4 è improcedibile [numero assente: il brano non riporta emendamento 7.4]",
+   "inizio": 514072,
+   "fine": 514476
+  }
+ }
+]

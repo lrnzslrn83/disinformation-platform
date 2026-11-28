@@ -1,0 +1,2 @@
+# Il materiale delle prove si conserva byte per byte: gli hash di versioni congelate e casi devono restare validi.
+prove/** -text

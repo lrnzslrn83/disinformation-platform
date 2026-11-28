@@ -1,0 +1,13 @@
+== 1a. SRT-numero, SOLA sezione sull'esodo del PDF letto (testo reale)
+   accettato False | non_pertinente | parla d'altro: nel brano 2 di 10 parole della frase principale (ne servono 4)
+   mancanti ['territorio: Italia']
+== 1b. stessa sezione, claim con la sola correzione «dalle campagne»
+   accettato False | non_pertinente | parla d'altro: nel brano 2 di 10 parole della frase principale (ne servono 4)
+   mancanti ['territorio: Italia']
+== 2. SRT-evento come trascritto, testo INVENTATO con grafia corretta
+   accettato True | raccolto | nel brano 10 di 16 parole della frase principale (ne servono 5); non dimostrato: nomi: Dukecek; parti del claim non coperte: E menche meno nei paesi dell'Europa dell'Est, come l'Acecoslovacchia
+   mancanti ['nomi: Dukecek']
+== 3. stesso testo INVENTATO, claim con i nomi corretti a mano (solo sonda)
+   accettato True | raccolto | nel brano 14 di 16 parole della frase principale (ne servono 5); non dimostrato: nomi: Dub
+   mancanti ['nomi: Dub']
+== 4. PDF-evento: la frase principale su cui il selettore conta le parole non contiene «bollo»: True | «bollo» è solo nel contesto: True

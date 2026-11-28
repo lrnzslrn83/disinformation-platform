@@ -7,7 +7,7 @@ Progetto universitario sviluppato per il corso di **Information Systems for Big 
 
 La piattaforma ha l'obiettivo di supportare il monitoraggio della disinformazione attraverso l'analisi di contenuti audio provenienti da video online, integrando tecnologie di **Big Data, Data Streaming, Natural Language Processing e Information Retrieval**.
 
-> **Stato del progetto:** infrastruttura Docker configurata e verificata. Le pipeline applicative saranno sviluppate nelle fasi successive.
+> **Stato del progetto:** infrastruttura Docker configurata e verificata. È disponibile il primo collegamento applicativo (fact-checking del Senato → HDFS → PySpark → Parquet → Elasticsearch); le altre pipeline saranno sviluppate nelle fasi successive.
 
 ---
 
@@ -74,7 +74,7 @@ L'architettura prevede una pipeline modulare che separa acquisizione, elaborazio
                         DASHBOARDS
 ```
 
-**Nota:** lo schema rappresenta l'architettura prevista. Attualmente sono operativi i servizi infrastrutturali; i collegamenti applicativi saranno implementati successivamente.
+**Nota:** lo schema rappresenta l'architettura prevista. Attualmente sono operativi i servizi infrastrutturali e il collegamento tra fact-checking del Senato, HDFS, Spark ed Elasticsearch; gli altri saranno implementati successivamente.
 
 ---
 
@@ -101,6 +101,10 @@ Sono configurati sette container:
 - [x] Connessione tra NameNode e DataNode
 - [x] Scrittura e lettura di file su HDFS
 - [x] Registrazione dello Spark Worker al Master
+- [x] Archiviazione su HDFS delle sedute del Senato elaborate e controllo con PySpark
+- [x] Elaborazione batch con PySpark delle sedute archiviate, in Parquet
+- [x] Indicizzazione dei claim in Elasticsearch e ricerca
+- [x] Dashboard Kibana dei claim del Senato
 - [ ] Integrazione applicativa tra Kafka, Spark e HDFS
 - [ ] Implementazione delle pipeline audio e NLP
 - [ ] Dashboard per il monitoraggio della disinformazione
@@ -218,6 +222,11 @@ disinformation-platform/
 |   |-- core-site.xml
 |   `-- hdfs-site.xml
 |
+|-- notebooks/          acquisizione, fact-checking del Senato, confronto con i TG
+|-- workers/            codice condiviso (estrazione dal resoconto, affermazioni, decisioni parlamentari, selezione delle fonti, controlli di seduta, archivio su HDFS e job PySpark di controllo ed elaborazione)
+|-- kibana/             data view e dashboard Kibana (NDJSON importabile)
+|-- tests/              test del codice condiviso
+|
 |-- data/
 |   |-- raw/
 |   |-- processed/
@@ -227,7 +236,9 @@ disinformation-platform/
 `-- .gitignore
 ```
 
-Nelle successive fasi di sviluppo saranno aggiunti i moduli per ingestion, audio processing, NLP, Spark e visualizzazione.
+Per estrarre i claim di una seduta del Senato e avviare il fact-checking vedi la [guida dei notebook](notebooks/README.md#fact-checking-di-una-seduta-del-senato). Il fact-checking è un flusso locale; i risultati di una seduta si possono poi [archiviare su HDFS e controllare con PySpark](notebooks/README.md#5-archiviare-su-hdfs-e-controllare-con-pyspark) [elaborare in Parquet](notebooks/README.md#6-elaborare-le-sedute-archiviate-in-parquet) e [cercare con Elasticsearch](notebooks/README.md#7-cercare-nei-claim-con-elasticsearch), con la [dashboard Kibana](notebooks/README.md#8-dashboard-kibana). Kafka non è ancora collegato.
+
+Nelle successive fasi di sviluppo saranno aggiunti i moduli per ingestion, audio processing, Spark e visualizzazione.
 
 ---
 
@@ -254,11 +265,11 @@ L'infrastruttura è configurata per uso **locale e didattico**.
 - Le porte dei servizi sono esposte sull'interfaccia locale.
 - HDFS utilizza un Replication Factor pari a 1.
 - Il sistema non è configurato per ambienti di produzione.
-- Le elaborazioni applicative non sono ancora implementate.
+- Le elaborazioni applicative sono limitate al fact-checking del Senato, al suo archivio su HDFS, all'elaborazione con PySpark e alla ricerca in Elasticsearch.
 
 I risultati del futuro sistema di analisi non dovranno essere interpretati automaticamente come verdetti sulla veridicità dei contenuti: ogni valutazione dovrà considerare le evidenze disponibili e i limiti dei modelli utilizzati.
 
 ---
 
-**Project Status:** Infrastructure Ready — Application Development Pending
+**Project Status:** Infrastructure Ready — Application Development in Progress
 

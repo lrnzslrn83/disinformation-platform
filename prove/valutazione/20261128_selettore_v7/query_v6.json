@@ -1,0 +1,152 @@
+{
+ "A1": {
+  "claim_id": "clm_dfa398b40181fbcd880d",
+  "strategie": [
+   [
+    "precisa",
+    "Nel corso dell'esame alla Camera questa previsione è stata indebolita e noi riteniamo che sia un errore, perché la libertà professionale non può significare che il professionista più debole debba accettare qualsiasi condizione pur di lavorare — Nel testo originario, era previsto che la libera pattuizione del compenso",
+    "Il fatto della frase principale, con il contesto necessario a identificarlo. Avvisi sulla query: riferimento ambiguo: «questa» nella frase principale; controllare che il contesto lo identifichi."
+   ],
+   [
+    "fonte_ufficiale",
+    "site:gov.it Nel corso dell'esame alla Camera questa previsione è stata indebolita e noi riteniamo che sia un errore, perché la libertà professionale non può significare che il professionista più debole debba accettare qualsiasi condizione pur di lavorare — Nel testo originario, era previsto che la libera pattuizione del compenso",
+    "Ricerca nell'archivio dell'ente competente. Avvisi sulla query: riferimento ambiguo: «questa» nella frase principale; controllare che il contesto lo identifichi."
+   ],
+   [
+    "confutazione",
+    "Nel corso dell'esame alla Camera questa previsione è stata indebolita e noi riteniamo che sia un errore, perché la libertà professionale non può significare che il professionista più debole debba accettare qualsiasi condizione pur di lavorare — Nel testo originario, era previsto che la libera pattuizione del compenso verifica smentita dati ufficiali",
+    "Ricerca di dati o correzioni contrari. Avvisi sulla query: riferimento ambiguo: «questa» nella frase principale; controllare che il contesto lo identifichi."
+   ],
+   [
+    "archivio_contestuale",
+    "Nel corso dell'esame alla Camera questa previsione è stata indebolita e noi riteniamo che sia un errore, perché la libertà professionale non può significare che il professionista più debole debba accettare qualsiasi condizione pur di lavorare — Nel testo originario, era previsto che la libera pattuizione del compenso documento ufficiale tabella",
+    "Documento o tabella pertinente. Avvisi sulla query: riferimento ambiguo: «questa» nella frase principale; controllare che il contesto lo identifichi."
+   ]
+  ]
+ },
+ "A2": {
+  "claim_id": "clm_3061a198992b8a994c09",
+  "strategie": [
+   [
+    "precisa",
+    "Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso, nella convinzione che un professionista non debba inseguire il compenso come un favore; il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli — Ricordo, prima di tutto a me stesso, che è stato questo Governo",
+    "Il fatto della frase principale, con il contesto necessario a identificarlo. Avvisi sulla query: riferimento ambiguo: «Lo» nella frase principale; controllare che il contesto lo identifichi."
+   ],
+   [
+    "fonte_ufficiale",
+    "(site:senato.it OR site:camera.it OR site:gazzettaufficiale.it OR site:normattiva.it) Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso, nella convinzione che un professionista non debba inseguire il compenso come un favore; il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli — Ricordo, prima di tutto a me stesso, che è stato questo Governo",
+    "Ricerca nell'archivio dell'ente competente. Avvisi sulla query: riferimento ambiguo: «Lo» nella frase principale; controllare che il contesto lo identifichi."
+   ],
+   [
+    "confutazione",
+    "Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso, nella convinzione che un professionista non debba inseguire il compenso come un favore; il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli — Ricordo, prima di tutto a me stesso, che è stato questo Governo verifica smentita dati ufficiali",
+    "Ricerca di dati o correzioni contrari. Avvisi sulla query: riferimento ambiguo: «Lo» nella frase principale; controllare che il contesto lo identifichi."
+   ],
+   [
+    "archivio_contestuale",
+    "Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso, nella convinzione che un professionista non debba inseguire il compenso come un favore; il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli — Ricordo, prima di tutto a me stesso, che è stato questo Governo documento ufficiale tabella",
+    "Documento o tabella pertinente. Avvisi sulla query: riferimento ambiguo: «Lo» nella frase principale; controllare che il contesto lo identifichi."
+   ]
+  ]
+ },
+ "B1": {
+  "claim_id": "clm_58d5ce1c3f724f78455d",
+  "strategie": [
+   [
+    "precisa",
+    "L'intervento umanitario che propongono – cito dal loro documento – dovrebbe: compiersi con l'invio a Gaza di unità della Marina militare disarmate, come avvenne nel 1997 con la missione italiana di soccorso in Albania, significativamente chiamata operazione Pellicano",
+    "Il fatto della frase principale, con il contesto necessario a identificarlo."
+   ],
+   [
+    "fonte_ufficiale",
+    "site:gov.it L'intervento umanitario che propongono – cito dal loro documento – dovrebbe: compiersi con l'invio a Gaza di unità della Marina militare disarmate, come avvenne nel 1997 con la missione italiana di soccorso in Albania, significativamente chiamata operazione Pellicano",
+    "Ricerca nell'archivio dell'ente competente."
+   ],
+   [
+    "confutazione",
+    "L'intervento umanitario che propongono – cito dal loro documento – dovrebbe: compiersi con l'invio a Gaza di unità della Marina militare disarmate, come avvenne nel 1997 con la missione italiana di soccorso in Albania, significativamente chiamata operazione Pellicano verifica smentita dati ufficiali",
+    "Ricerca di dati o correzioni contrari."
+   ],
+   [
+    "archivio_contestuale",
+    "L'intervento umanitario che propongono – cito dal loro documento – dovrebbe: compiersi con l'invio a Gaza di unità della Marina militare disarmate, come avvenne nel 1997 con la missione italiana di soccorso in Albania, significativamente chiamata operazione Pellicano documento ufficiale tabella",
+    "Documento o tabella pertinente."
+   ]
+  ]
+ },
+ "B2": {
+  "claim_id": "clm_6b26af0c0d067313272a",
+  "strategie": [
+   [
+    "precisa",
+    "Voglio dirvi in questa aula che sono ben contento, che l'ufficio di presidenza della Commissione Antimafia, che sia in un'Ido Erio non è faccio parte, cioè non ho tutti i gruppi, ha deciso di andare avanti, sulla relazione mafia palti, che non sarà ritirata, e nessuno si luda che si faccia no scondi",
+    "Il fatto della frase principale, con il contesto necessario a identificarlo."
+   ],
+   [
+    "fonte_ufficiale",
+    "site:gov.it Voglio dirvi in questa aula che sono ben contento, che l'ufficio di presidenza della Commissione Antimafia, che sia in un'Ido Erio non è faccio parte, cioè non ho tutti i gruppi, ha deciso di andare avanti, sulla relazione mafia palti, che non sarà ritirata, e nessuno si luda che si faccia no scondi",
+    "Ricerca nell'archivio dell'ente competente."
+   ],
+   [
+    "confutazione",
+    "Voglio dirvi in questa aula che sono ben contento, che l'ufficio di presidenza della Commissione Antimafia, che sia in un'Ido Erio non è faccio parte, cioè non ho tutti i gruppi, ha deciso di andare avanti, sulla relazione mafia palti, che non sarà ritirata, e nessuno si luda che si faccia no scondi verifica smentita dati ufficiali",
+    "Ricerca di dati o correzioni contrari."
+   ],
+   [
+    "archivio_contestuale",
+    "Voglio dirvi in questa aula che sono ben contento, che l'ufficio di presidenza della Commissione Antimafia, che sia in un'Ido Erio non è faccio parte, cioè non ho tutti i gruppi, ha deciso di andare avanti, sulla relazione mafia palti, che non sarà ritirata, e nessuno si luda che si faccia no scondi documento ufficiale tabella",
+    "Documento o tabella pertinente."
+   ]
+  ]
+ },
+ "C1": {
+  "claim_id": "clm_b81242733ccbea5165db",
+  "strategie": [
+   [
+    "precisa",
+    "Dall'altra parte, invece, il sindaco della città, con gli amministratori locali, ha promosso una manifestazione per l'antifascismo e contro la remigrazione: quella manifestazione ha avuto la presenza di 22.000 persone — manifestazione per la remigrazione, tanto sbandierata da chi pensava di riempire le piazze",
+    "Il fatto della frase principale, con il contesto necessario a identificarlo. Avvisi sulla query: «quella manifestazione» completato con una frase precedente: verificare."
+   ],
+   [
+    "fonte_ufficiale",
+    "site:gov.it Dall'altra parte, invece, il sindaco della città, con gli amministratori locali, ha promosso una manifestazione per l'antifascismo e contro la remigrazione: quella manifestazione ha avuto la presenza di 22.000 persone — manifestazione per la remigrazione, tanto sbandierata da chi pensava di riempire le piazze",
+    "Ricerca nell'archivio dell'ente competente. Avvisi sulla query: «quella manifestazione» completato con una frase precedente: verificare."
+   ],
+   [
+    "confutazione",
+    "Dall'altra parte, invece, il sindaco della città, con gli amministratori locali, ha promosso una manifestazione per l'antifascismo e contro la remigrazione: quella manifestazione ha avuto la presenza di 22.000 persone — manifestazione per la remigrazione, tanto sbandierata da chi pensava di riempire le piazze verifica smentita dati ufficiali",
+    "Ricerca di dati o correzioni contrari. Avvisi sulla query: «quella manifestazione» completato con una frase precedente: verificare."
+   ],
+   [
+    "archivio_contestuale",
+    "Dall'altra parte, invece, il sindaco della città, con gli amministratori locali, ha promosso una manifestazione per l'antifascismo e contro la remigrazione: quella manifestazione ha avuto la presenza di 22.000 persone — manifestazione per la remigrazione, tanto sbandierata da chi pensava di riempire le piazze documento ufficiale tabella",
+    "Documento o tabella pertinente. Avvisi sulla query: «quella manifestazione» completato con una frase precedente: verificare."
+   ]
+  ]
+ },
+ "C2": {
+  "claim_id": "clm_062b7d83f535c75782b1",
+  "strategie": [
+   [
+    "precisa",
+    "Mi piace ricordare una cosa che è avvenuta lo scorso sabato in una delle città che mi ha eletto, Parma: alla manifestazione per la remigrazione, tanto sbandierata da chi pensava di riempire le piazze, sono arrivate solo mille persone, che tra l'altro hanno avuto l'ardire di fare il saluto romano (ma un saluto romano",
+    "Il fatto della frase principale, con il contesto necessario a identificarlo. Avvisi sulla query: frase principale abbreviata."
+   ],
+   [
+    "fonte_ufficiale",
+    "site:gov.it Mi piace ricordare una cosa che è avvenuta lo scorso sabato in una delle città che mi ha eletto, Parma: alla manifestazione per la remigrazione, tanto sbandierata da chi pensava di riempire le piazze, sono arrivate solo mille persone, che tra l'altro hanno avuto l'ardire di fare il saluto romano (ma un saluto romano",
+    "Ricerca nell'archivio dell'ente competente. Avvisi sulla query: frase principale abbreviata."
+   ],
+   [
+    "confutazione",
+    "Mi piace ricordare una cosa che è avvenuta lo scorso sabato in una delle città che mi ha eletto, Parma: alla manifestazione per la remigrazione, tanto sbandierata da chi pensava di riempire le piazze, sono arrivate solo mille persone, che tra l'altro hanno avuto l'ardire di fare il saluto romano (ma un saluto romano verifica smentita dati ufficiali",
+    "Ricerca di dati o correzioni contrari. Avvisi sulla query: frase principale abbreviata."
+   ],
+   [
+    "archivio_contestuale",
+    "Mi piace ricordare una cosa che è avvenuta lo scorso sabato in una delle città che mi ha eletto, Parma: alla manifestazione per la remigrazione, tanto sbandierata da chi pensava di riempire le piazze, sono arrivate solo mille persone, che tra l'altro hanno avuto l'ardire di fare il saluto romano (ma un saluto romano documento ufficiale tabella",
+    "Documento o tabella pertinente. Avvisi sulla query: frase principale abbreviata."
+   ]
+  ]
+ }
+}

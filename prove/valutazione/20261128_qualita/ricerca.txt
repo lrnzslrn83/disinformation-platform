@@ -1,0 +1,28 @@
+--- giro 1
+PDF-evento: stato esecuzione tetto_chiamate_raggiunto | nuove richieste 1 (totale 1/10) | ricerche del claim 1 | evidenze 0 | concluso false | stato_ricerca 'da_completare'
+    precisa -> nessuna_evidenza_pertinente
+SRT-evento: stato esecuzione tetto_chiamate_raggiunto | nuove richieste 1 (totale 2/10) | ricerche del claim 1 | evidenze 0 | concluso false | stato_ricerca 'da_completare'
+    precisa -> nessuna_evidenza_pertinente
+PDF-numero: stato esecuzione tetto_chiamate_raggiunto | nuove richieste 1 (totale 3/10) | ricerche del claim 1 | evidenze 1 | concluso false | stato_ricerca 'da_completare'
+    precisa -> evidenza_raccolta
+SRT-numero: stato esecuzione tetto_chiamate_raggiunto | nuove richieste 1 (totale 4/10) | ricerche del claim 1 | evidenze 0 | concluso false | stato_ricerca 'da_completare'
+    precisa -> nessuna_evidenza_pertinente
+PDF-decisione: stato esecuzione tetto_chiamate_raggiunto | nuove richieste 1 (totale 5/10) | ricerche del claim 1 | evidenze 0 | concluso false | stato_ricerca 'da_completare'
+    precisa -> nessuna_evidenza_pertinente
+--- giro 2
+PDF-evento: stato esecuzione tetto_chiamate_raggiunto | nuove richieste 1 (totale 6/10) | ricerche del claim 2 | evidenze 0 | concluso false | stato_ricerca 'da_completare'
+    precisa -> nessuna_evidenza_pertinente
+    fonte_ufficiale -> nessun_risultato
+SRT-evento: stato esecuzione tetto_chiamate_raggiunto | nuove richieste 1 (totale 7/10) | ricerche del claim 2 | evidenze 0 | concluso false | stato_ricerca 'da_completare'
+    precisa -> nessuna_evidenza_pertinente
+    fonte_ufficiale -> nessun_risultato
+PDF-numero: stato esecuzione tetto_chiamate_raggiunto | nuove richieste 1 (totale 8/10) | ricerche del claim 2 | evidenze 3 | concluso false | stato_ricerca 'da_completare'
+    precisa -> evidenza_raccolta
+    fonte_ufficiale -> evidenza_raccolta
+SRT-numero: stato esecuzione tetto_chiamate_raggiunto | nuove richieste 1 (totale 9/10) | ricerche del claim 2 | evidenze 0 | concluso false | stato_ricerca 'da_completare'
+    precisa -> nessuna_evidenza_pertinente
+    fonte_ufficiale -> nessuna_evidenza_pertinente
+PDF-decisione: stato esecuzione tetto_chiamate_raggiunto | nuove richieste 1 (totale 10/10) | ricerche del claim 2 | evidenze 0 | concluso false | stato_ricerca 'da_completare'
+    precisa -> nessuna_evidenza_pertinente
+    fonte_ufficiale -> documenti_non_recuperati
+RICHIESTE TAVILY TOTALI: 10/10

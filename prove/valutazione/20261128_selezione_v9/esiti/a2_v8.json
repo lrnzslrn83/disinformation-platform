@@ -1,0 +1,90 @@
+[
+ {
+  "controllo": "attribuzione esplicita",
+  "fonte_costruita": "È stato il Governo Meloni a mettere fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.",
+  "attesa_candidata": true,
+  "candidata": false,
+  "riferimento_documentato": false,
+  "attribuzione_documentata": false,
+  "motivo": "parla d'altro: nel brano 4 di 15 parole della frase principale (ne servono 5)",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso | nella convinzione che un professionista non debba inseguire il compenso come un favore | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli"
+ },
+ {
+  "controllo": "attribuzione esplicita, senza citare la legge",
+  "fonte_costruita": "È stato il Governo Meloni a mettere fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali.",
+  "attesa_candidata": true,
+  "candidata": false,
+  "riferimento_documentato": false,
+  "attribuzione_documentata": false,
+  "motivo": "parla d'altro: nel brano 0 di 15 parole della frase principale (ne servono 5)",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso | nella convinzione che un professionista non debba inseguire il compenso come un favore | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli"
+ },
+ {
+  "controllo": "autore taciuto",
+  "fonte_costruita": "Si è così messo fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.",
+  "attesa_candidata": true,
+  "candidata": false,
+  "riferimento_documentato": false,
+  "attribuzione_documentata": false,
+  "motivo": "parla d'altro: nel brano 4 di 15 parole della frase principale (ne servono 5)",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso | nella convinzione che un professionista non debba inseguire il compenso come un favore | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli"
+ },
+ {
+  "controllo": "altro autore",
+  "fonte_costruita": "È stato il Parlamento a mettere fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.",
+  "attesa_candidata": true,
+  "candidata": false,
+  "riferimento_documentato": false,
+  "attribuzione_documentata": false,
+  "motivo": "parla d'altro: nel brano 4 di 15 parole della frase principale (ne servono 5)",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso | nella convinzione che un professionista non debba inseguire il compenso come un favore | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli"
+ },
+ {
+  "controllo": "promessa",
+  "fonte_costruita": "Il Governo ha promesso di mettere fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.",
+  "attesa_candidata": false,
+  "candidata": false,
+  "riferimento_documentato": false,
+  "attribuzione_documentata": false,
+  "motivo": "parla d'altro: nel brano 4 di 15 parole della frase principale (ne servono 5)",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso | nella convinzione che un professionista non debba inseguire il compenso come un favore | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli"
+ },
+ {
+  "controllo": "negazione",
+  "fonte_costruita": "Il Governo non ha messo fine ai disastri causati dai decreti Bersani con l'abolizione delle tariffe professionali, con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso.",
+  "attesa_candidata": false,
+  "candidata": false,
+  "riferimento_documentato": false,
+  "attribuzione_documentata": false,
+  "motivo": "parla d'altro: nel brano 4 di 15 parole della frase principale (ne servono 5)",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso | nella convinzione che un professionista non debba inseguire il compenso come un favore | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli"
+ },
+ {
+  "controllo": "stesso verbo, altro fatto",
+  "fonte_costruita": "Il Governo ha messo fine alle polemiche sulle tariffe professionali.",
+  "attesa_candidata": false,
+  "candidata": false,
+  "riferimento_documentato": false,
+  "attribuzione_documentata": false,
+  "motivo": "parla d'altro: nel brano 0 di 15 parole della frase principale (ne servono 5)",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso | nella convinzione che un professionista non debba inseguire il compenso come un favore | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli"
+ },
+ {
+  "controllo": "stesso verbo, fatto simile: altri decreti",
+  "fonte_costruita": "Il Governo ha messo fine ai disastri causati dai decreti Salvini sulla sicurezza.",
+  "attesa_candidata": false,
+  "candidata": false,
+  "riferimento_documentato": false,
+  "attribuzione_documentata": false,
+  "motivo": "parla d'altro: nel brano 0 di 15 parole della frase principale (ne servono 5)",
+  "coperta": "",
+  "aperta": "Lo ha fatto con la legge 21 aprile 2023, n. 49, la cosiddetta legge dell'equo compenso | nella convinzione che un professionista non debba inseguire il compenso come un favore | il suo lavoro ha un valore e una sua dignità e l'ordinamento deve riconoscerli"
+ }
+]
