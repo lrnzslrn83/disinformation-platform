@@ -41,7 +41,7 @@ COLUMNS = {
         estratto_il_utc aggiornato_il_utc fonte_intervento file_origine pagina pagine oratore identita_parlante
         creato_il_utc data_seduta frase_nucleo frammenti_citazione atto_in_esame titolo_atto titolo_sezione
         tipo_estrazione tipo_decisione avviso_estrazione storico_esiti evento_tipo evento_titolo evento_canale
-        registrazione_avviata_il""".split(),
+        registrazione_avviata_il verificabilita motivo_apertura""".split(),
     "evidenze": """schema_version claim_id evidence_id attempt_ids url titolo ente fonte_ufficiale tipo_documento
         riferimento_preciso brano_pertinente relazione score_rilevanza note_validazione content_hash recuperato_il_utc
         versione_selettore frase_pertinente pagina_documento inizio_nel_testo fine_nel_testo contesto_documento
@@ -83,6 +83,51 @@ def optional(table: DataFrame, name: str):
     return F.when(text(table, name) != "", text(table, name))
 
 
+# Il marcatore delle candidature tenute leggendo i documenti (colonna "confronto" dell'evidenza).
+AGENT_READING = "lettura dell'agente"
+
+
+def candidate_origins(evidence: DataFrame, attempts: DataFrame) -> DataFrame:
+    """Per claim: quante candidature sono automatiche, quante solo lette dall'agente, e il dettaglio leggibile.
+
+    La decisione automatica si legge dal registro dei tentativi (voce "raccolto" per quell'indirizzo): è quella che il
+    selettore ha scritto, anche se brano e copertura dell'evidenza sono stati poi riscritti leggendo la pagina. Non è
+    una revisione umana, che resta in stato_revisione ed esito_umano.
+    """
+    schema = "array<struct<url:string,stato:string,aperto_dopo_il_limite:string>>"
+    accepted = (
+        attempts.select(F.col("claim_id"), F.explode(F.from_json(text(attempts, "risultati"), schema)).alias("voce"))
+        .where(F.col("voce.stato") == "raccolto")
+        .groupBy("claim_id", F.col("voce.url").alias("url"))
+        # 1 solo se OGNI accettazione è avvenuta su una pagina aperta a mano oltre il limite del flusso normale.
+        .agg(F.min(F.when(F.col("voce.aperto_dopo_il_limite").isNotNull(), 1).otherwise(0)).alias("solo_oltre_limite"))
+    )
+    rows = evidence.where(text(evidence, "relazione") == "candidata").select(
+        "claim_id", text(evidence, "url").alias("url"), text(evidence, "confronto").alias("confronto"),
+        text(evidence, "parte_coperta").alias("coperta"), text(evidence, "parte_non_coperta").alias("aperta"),
+    ).join(accepted, ["claim_id", "url"], "left")
+    read = F.col("confronto") == AGENT_READING
+    reading_only = F.col("solo_oltre_limite").isNull() & read
+    origin = (
+        F.when(reading_only, "Solo lettura dell'agente (il selettore automatico non l'aveva accettata)")
+        .when(F.col("solo_oltre_limite") == 1,
+              "Selettore automatico, ma su una pagina oltre il limite di documenti, aperta a mano: "
+              "il flusso normale non l'avrebbe letta")
+        .otherwise("Selettore automatico")
+    )
+    rewritten = F.when(read & ~reading_only, "; brano e parti qui sotto sono stati riscritti dall'agente").otherwise("")
+    detail = F.concat(
+        F.lit("PROVENIENZA: "), origin, rewritten, F.lit("\nFONTE: "), F.col("url"),
+        F.lit("\nDOCUMENTATO: "), F.col("coperta"), F.lit("\nAPERTO: "), F.col("aperta"))
+    return rows.groupBy("claim_id").agg(
+        F.sum(F.when(reading_only, 0).otherwise(1)).alias("n_candidate_automatiche"),
+        F.sum(F.when(reading_only, 1).otherwise(0)).alias("n_candidate_solo_lettura"),
+        F.concat_ws("\n\n", F.transform(F.sort_array(F.collect_list(F.struct(
+            reading_only.alias("ordine"), F.col("url").alias("indirizzo"), detail.alias("testo")))),
+            lambda item: item["testo"])).alias("candidature_dettaglio"),
+    )
+
+
 def claim_view(claims: DataFrame, evidence: DataFrame, attempts: DataFrame, folder: str, root: str,
                manifest: dict) -> DataFrame:
     """Una riga per claim, con le regole di fact_checking_senato.ipynb (is_active, is_reviewed, review_reason).
@@ -98,6 +143,9 @@ def claim_view(claims: DataFrame, evidence: DataFrame, attempts: DataFrame, fold
         relation("ritirata").alias("n_evidenze_ritirate"),
     )
     attempt_counts = attempts.groupBy("claim_id").agg(F.count(F.lit(1)).alias("n_tentativi"))
+    # Gli indirizzi delle sole fonti candidate, in ordine stabile: una riga per fonte.
+    candidate_sources = evidence.where(text(evidence, "relazione") == "candidata").groupBy("claim_id").agg(
+        F.concat_ws("\n", F.sort_array(F.collect_set(text(evidence, "url")))).alias("fonti_candidate"))
 
     source_kind = (
         F.when(text(claims, "fonte_claim").isin("pdf", "srt"), text(claims, "fonte_claim"))
@@ -144,6 +192,9 @@ def claim_view(claims: DataFrame, evidence: DataFrame, attempts: DataFrame, fold
         optional(claims, "file_origine").alias("file_origine"),
         *[optional(claims, name).alias(name) for name in
           ("evento_tipo", "evento_titolo", "evento_canale", "registrazione_avviata_il")],
+        # Analisi delle verifiche: null nelle sedute che non l'hanno.
+        optional(claims, "verificabilita").alias("verificabilita"),
+        optional(claims, "motivo_apertura").alias("motivo_apertura"),
         complete.alias("ricerca_conclusa"),
         as_saved("stato_ricerca").alias("stato_ricerca"),
         optional(claims, "esito_proposto").alias("esito_proposto"),
@@ -156,6 +207,9 @@ def claim_view(claims: DataFrame, evidence: DataFrame, attempts: DataFrame, fold
     )
     counted = (
         base.join(evidence_counts, "claim_id", "left").join(attempt_counts, "claim_id", "left")
+        .join(candidate_sources, "claim_id", "left")
+        .join(candidate_origins(evidence, attempts), "claim_id", "left")
+        .fillna(0, ["n_candidate_automatiche", "n_candidate_solo_lettura"])
         .fillna(0, ["n_evidenze", "n_evidenze_candidate", "n_evidenze_solo_attribuzione", "n_evidenze_ritirate",
                     "n_tentativi"])
     )
@@ -166,6 +220,7 @@ def claim_view(claims: DataFrame, evidence: DataFrame, attempts: DataFrame, fold
         (F.col("n_evidenze") - F.col("n_evidenze_candidate") - F.col("n_evidenze_solo_attribuzione")
          - F.col("n_evidenze_ritirate")).alias("n_evidenze_altre_relazioni"),
         (F.col("n_evidenze_candidate") > 0).alias("ha_fonte_candidata"),
+        "fonti_candidate", "n_candidate_automatiche", "n_candidate_solo_lettura", "candidature_dettaglio",
         "n_tentativi",
         F.lit(manifest["cartella"]).alias("cartella_origine"),
         F.lit(manifest["versione"]).alias("versione_raw"),

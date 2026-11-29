@@ -65,6 +65,39 @@ def verify_inputs(spark: SparkSession, hdfs: Hdfs, root: str, processed: str) ->
     return problems
 
 
+def transcript_minutes(spark: SparkSession, view: DataFrame) -> dict:
+    """{seduta_id: minuti} dalle trascrizioni archiviate su HDFS: anche i minuti finali senza claim contano."""
+    sources = view.where(F.col("fonte_claim") == "srt").select("seduta_id", "percorso_fonte_hdfs").distinct().collect()
+    minutes = {}
+    for row in sources:
+        if row["percorso_fonte_hdfs"]:
+            text = spark.sparkContext.wholeTextFiles(row["percorso_fonte_hdfs"]).collect()[0][1]
+            value = es_claim.source_minutes(text)
+            if value:
+                minutes[row["seduta_id"]] = value
+    return minutes
+
+
+def category_distribution(groups: list) -> list:
+    """[seduta, categoria, claim] dai gruppi di valori di origine."""
+    totals: dict = {}
+    for group in groups:
+        values = group.asDict()
+        key = (values["seduta_id"], es_claim.verification_category(values))
+        totals[key] = totals.get(key, 0) + values["count"]
+    return sorted([session, category, count] for (session, category), count in totals.items())
+
+
+def origin_distribution(groups: list) -> list:
+    """[seduta, provenienza o None, claim] dai gruppi di valori di origine."""
+    totals: dict = {}
+    for group in groups:
+        values = group.asDict()
+        key = (values["seduta_id"], es_claim.candidate_origin(values))
+        totals[key] = totals.get(key, 0) + values["count"]
+    return [[session, origin, count] for (session, origin), count in totals.items()]
+
+
 def state_distribution(groups: list) -> list:
     """[seduta, stato, claim] dai gruppi di valori di origine."""
     totals: dict = {}
@@ -99,6 +132,10 @@ def expected_from_parquet(spark: SparkSession, view: DataFrame) -> dict:
         # dalla stessa regola usata per i documenti (es_claim.search_state).
         "stato_ricerca_filtro": state_distribution(
             view.groupBy("seduta_id", *es_claim.SEARCH_STATE_INPUTS).count().collect()),
+        "categoria_verifica": category_distribution(
+            view.groupBy("seduta_id", *es_claim.CATEGORY_INPUTS).count().collect()),
+        "provenienza_candidate": origin_distribution(
+            view.groupBy("seduta_id", *es_claim.ORIGIN_INPUTS).count().collect()),
         "stato_revisione": sorted(
             [row["seduta_id"], row["stato_revisione"], row["count"]]
             for row in view.groupBy("seduta_id", "stato_revisione").count().collect()),
@@ -181,13 +218,16 @@ def main() -> None:
         if not report["problemi"]:
             spark.catalog.refreshByPath(f"{processed}/{VIEW}")
             view = spark.read.parquet(f"{processed}/{VIEW}").cache()  # le partizioni si scoprono da sole
-            documents = es_claim.build_documents(row.asDict() for row in view.toLocalIterator())
+            durations = transcript_minutes(spark, view)
+            documents = es_claim.build_documents((row.asDict() for row in view.toLocalIterator()), durations)
+            report["minuti_trascrizione"] = durations
             if len(documents) != view.count():
                 raise es_claim.PublishError("documenti preparati e righe della vista non coincidono")
             expected = expected_from_parquet(spark, view)
             report["spark_conteggi"] = {key: expected[key] for key in ("per_seduta", "totale")}
             report["id_correnti_con_candidata"] = len(expected["id_correnti_con_candidata"])
             report["distribuzione_stato_ricerca"] = expected["distribuzioni"]["stato_ricerca_filtro"]
+            report["distribuzione_categoria_verifica"] = expected["distribuzioni"]["categoria_verifica"]
             if options.check_only:
                 current = es_claim.current_index(es, options.alias)
                 if not current:

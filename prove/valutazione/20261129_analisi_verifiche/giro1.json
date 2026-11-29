@@ -1,0 +1,12 @@
+[
+ {"claim_id": "clm_cac8cf70e3e4789a433f", "fatto": "F01", "n": 1, "query": "Emma Bonino è morta all'età di 78 anni", "motivo": "Primo giro: morte ed età. Nome ricavato dallo stesso discorso."},
+ {"claim_id": "clm_495eb0f7811dc2114e11", "fatto": "F02", "n": 1, "query": "Emma Bonino 1994 Camera dei deputati conferenza dei capigruppo gruppo Forza Italia Riformatori", "motivo": "Primo giro: partecipazione alle riunioni dei capigruppo nel 1994."},
+ {"claim_id": "clm_a99dda0839ea0ffb9a11", "fatto": "F03", "n": 1, "query": "Papa Francesco visita Emma Bonino a casa", "motivo": "Primo giro: la visita."},
+ {"claim_id": "clm_c61e22f68697203c4c1c", "fatto": "F04", "n": 1, "query": "Raffaele Costa vicesegretario segretario del Partito Liberale Italiano fino allo scioglimento", "motivo": "Primo giro: ruoli nel PLI."},
+ {"claim_id": "clm_c61e22f68697203c4c1c", "fatto": "F05", "n": 1, "query": "Raffaele Costa deputato sottosegretario viceministro biografia parlamentare", "motivo": "Primo giro: parlamentare, sottosegretario, viceministro."},
+ {"claim_id": "clm_c61e22f68697203c4c1c", "fatto": "F06", "n": 1, "query": "Raffaele Costa ministro governo Amato governo Ciampi", "motivo": "Primo giro: ministro nei governi Amato e Ciampi; il terzo nome è incerto e non entra nella query."},
+ {"claim_id": "clm_c61e22f68697203c4c1c", "fatto": "F07", "n": 1, "query": "È morto Raffaele Costa a 90 anni, ex segretario del Partito Liberale", "motivo": "Primo giro: morte ed età."},
+ {"claim_id": "clm_fcd9abc1468a8734542b", "fatto": "F08", "n": 1, "query": "Raffaele Costa ministro nel governo Berlusconi", "motivo": "Primo giro: partecipazione a un governo Berlusconi."},
+ {"claim_id": "clm_f844b6c9c748200401a7", "fatto": "F09", "n": 1, "query": "Simone Veil dicembre 1979 Parlamento europeo respinge il bilancio 1980 firma della presidente", "motivo": "Primo giro: la firma sul bilancio della Comunità."},
+ {"claim_id": "clm_5ca9cd7482572e680af5", "fatto": "F10", "n": 1, "query": "Simone Veil biografia ministro della sanità presidente del Parlamento europeo eurodeputata", "motivo": "Primo giro: i tre ruoli."}
+]

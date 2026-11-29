@@ -1,0 +1,232 @@
+[
+ {
+  "n": 1,
+  "claim_id": "clm_cac8cf70e3e4789a433f",
+  "fatto": "F01",
+  "strategia": "verifica_F01_1",
+  "query": "Emma Bonino è morta all'età di 78 anni",
+  "inizio_utc": "2026-11-29T08:45:06+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 2,
+  "claim_id": "clm_495eb0f7811dc2114e11",
+  "fatto": "F02",
+  "strategia": "verifica_F02_1",
+  "query": "Emma Bonino 1994 Camera dei deputati conferenza dei capigruppo gruppo Forza Italia Riformatori",
+  "inizio_utc": "2026-11-29T08:45:09+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 3,
+  "claim_id": "clm_a99dda0839ea0ffb9a11",
+  "fatto": "F03",
+  "strategia": "verifica_F03_1",
+  "query": "Papa Francesco visita Emma Bonino a casa",
+  "inizio_utc": "2026-11-29T08:45:17+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 4,
+  "claim_id": "clm_c61e22f68697203c4c1c",
+  "fatto": "F04",
+  "strategia": "verifica_F04_1",
+  "query": "Raffaele Costa vicesegretario segretario del Partito Liberale Italiano fino allo scioglimento",
+  "inizio_utc": "2026-11-29T08:45:20+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 5,
+  "claim_id": "clm_c61e22f68697203c4c1c",
+  "fatto": "F05",
+  "strategia": "verifica_F05_1",
+  "query": "Raffaele Costa deputato sottosegretario viceministro biografia parlamentare",
+  "inizio_utc": "2026-11-29T08:45:21+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 6,
+  "claim_id": "clm_c61e22f68697203c4c1c",
+  "fatto": "F06",
+  "strategia": "verifica_F06_1",
+  "query": "Raffaele Costa ministro governo Amato governo Ciampi",
+  "inizio_utc": "2026-11-29T08:45:23+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 7,
+  "claim_id": "clm_c61e22f68697203c4c1c",
+  "fatto": "F07",
+  "strategia": "verifica_F07_1",
+  "query": "È morto Raffaele Costa a 90 anni, ex segretario del Partito Liberale",
+  "inizio_utc": "2026-11-29T08:45:25+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 8,
+  "claim_id": "clm_fcd9abc1468a8734542b",
+  "fatto": "F08",
+  "strategia": "verifica_F08_1",
+  "query": "Raffaele Costa ministro nel governo Berlusconi",
+  "inizio_utc": "2026-11-29T08:45:29+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 9,
+  "claim_id": "clm_f844b6c9c748200401a7",
+  "fatto": "F09",
+  "strategia": "verifica_F09_1",
+  "query": "Simone Veil dicembre 1979 Parlamento europeo respinge il bilancio 1980 firma della presidente",
+  "inizio_utc": "2026-11-29T08:45:31+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 10,
+  "claim_id": "clm_5ca9cd7482572e680af5",
+  "fatto": "F10",
+  "strategia": "verifica_F10_1",
+  "query": "Simone Veil biografia ministro della sanità presidente del Parlamento europeo eurodeputata",
+  "inizio_utc": "2026-11-29T08:45:34+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 11,
+  "claim_id": "clm_cac8cf70e3e4789a433f",
+  "fatto": "F01",
+  "strategia": "verifica_F01_2",
+  "query": "morta Emma Bonino a 78 anni storica leader radicale",
+  "inizio_utc": "2026-11-29T08:46:25+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 12,
+  "claim_id": "clm_495eb0f7811dc2114e11",
+  "fatto": "F02",
+  "strategia": "verifica_F02_2",
+  "query": "1994 XII legislatura Emma Bonino presidente di gruppo parlamentare Camera Conferenza dei presidenti di gruppo",
+  "inizio_utc": "2026-11-29T08:46:27+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 13,
+  "claim_id": "clm_c61e22f68697203c4c1c",
+  "fatto": "F04",
+  "strategia": "verifica_F04_2",
+  "query": "Raffaele Costa vicesegretario del Partito Liberale Italiano biografia politico di Mondovì",
+  "inizio_utc": "2026-11-29T08:46:29+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 14,
+  "claim_id": "clm_f844b6c9c748200401a7",
+  "fatto": "F09",
+  "strategia": "verifica_F09_2",
+  "query": "European Parliament rejects 1980 Community budget December 1979 President Simone Veil declares",
+  "inizio_utc": "2026-11-29T08:46:31+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 15,
+  "claim_id": "clm_5ca9cd7482572e680af5",
+  "fatto": "F10",
+  "strategia": "verifica_F10_2",
+  "query": "Simone Veil politica francese ministro della Sanità, prima presidente del Parlamento europeo eletto nel 1979",
+  "inizio_utc": "2026-11-29T08:46:35+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 16,
+  "claim_id": "clm_cac8cf70e3e4789a433f",
+  "fatto": "F01",
+  "strategia": "verifica_F01_3",
+  "query": "Addio a Emma Bonino, aveva 78 anni: è morta l'ex ministra degli Esteri 11 settembre 2026",
+  "inizio_utc": "2026-11-29T08:47:30+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 17,
+  "claim_id": "clm_495eb0f7811dc2114e11",
+  "fatto": "F02",
+  "strategia": "verifica_F02_3",
+  "query": "Emma Bonino 1994 deputata Forza Italia riformatori riunione dei capigruppo Montecitorio",
+  "inizio_utc": "2026-11-29T08:47:33+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 18,
+  "claim_id": "clm_f844b6c9c748200401a7",
+  "fatto": "F09",
+  "strategia": "verifica_F09_3",
+  "query": "Parlamento europeo dicembre 1979 respinge bilancio comunitario 1980, dodicesimi provvisori fino all'estate 1980",
+  "inizio_utc": "2026-11-29T08:47:36+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 19,
+  "claim_id": "clm_5ca9cd7482572e680af5",
+  "fatto": "F10",
+  "strategia": "verifica_F10_3",
+  "query": "Simone Veil historical archives European Parliament presidents political posts held Minister of Health Member of the European Parliament",
+  "inizio_utc": "2026-11-29T08:47:57+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 20,
+  "claim_id": "clm_f844b6c9c748200401a7",
+  "fatto": "F09",
+  "strategia": "verifica_F09_4",
+  "query": "13 décembre 1979 le Parlement européen rejette le budget 1980 Simone Veil signe, Communauté sans budget douzièmes provisoires",
+  "inizio_utc": "2026-11-29T08:48:23+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 21,
+  "claim_id": "clm_495eb0f7811dc2114e11",
+  "fatto": "F02",
+  "strategia": "verifica_F02_4",
+  "query": "Camera dei deputati XII legislatura 1994 resoconto stenografico Bonino riformatori Conferenza dei presidenti di gruppo calendario",
+  "inizio_utc": "2026-11-29T08:48:26+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 22,
+  "claim_id": "clm_f844b6c9c748200401a7",
+  "fatto": "F09",
+  "strategia": "verifica_F09_5",
+  "query": "history EU budget: in December 1979 European Parliament rejected the 1980 draft budget for the first time, adopted only in July 1980",
+  "inizio_utc": "2026-11-29T08:48:40+00:00",
+  "esito": "ok",
+  "risultati": 5
+ },
+ {
+  "n": 23,
+  "claim_id": "clm_495eb0f7811dc2114e11",
+  "fatto": "F02",
+  "strategia": "verifica_F02_5",
+  "query": "Bonino 1994 capogruppo alla Camera gruppo riformatori Forza Italia aprile 1994 storia dei Radicali nella XII legislatura",
+  "inizio_utc": "2026-11-29T08:48:50+00:00",
+  "esito": "ok",
+  "risultati": 5
+ }
+]

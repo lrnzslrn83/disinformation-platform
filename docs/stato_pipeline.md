@@ -1,27 +1,70 @@
-# Stato della pipeline di fact-checking del Senato (28/11/2026)
+# Stato della pipeline di fact-checking del Senato (29/11/2026)
 
 **Dove siamo, cosa funziona, da dove ripartire.** La pipeline va da un resoconto PDF, o da una diretta registrata e
-trascritta, fino a claim consultabili in Kibana; i passaggi fra una fase e l'altra si lanciano a mano. La versione 9
-del selettore delle fonti è completata e provata offline, ma **non è ancora applicata ai dati pubblicati**. Su sedute
-reali funzionano estrazione dei claim dal resoconto PDF e dall'SRT; la pubblicazione (HDFS → Spark → Elasticsearch →
-Kibana) è stata verificata sulle quattro cartelle presenti, con le evidenze del selettore di allora. **La qualità di
-ricerca e selezione delle fonti non è ancora dimostrata:** nelle prove la ricerca ha restituito molte pagine estranee,
-non c'è alcun verdetto automatico affidabile e nessun claim reale ha ricevuto una revisione umana. Domani si riparte
-dalla prova della regola sulle riprese («lo ha fatto») su **nuovi claim PDF e fonti reali, con i giudizi attesi fissati
-prima**.
+trascritta, fino a claim consultabili in Kibana; i passaggi fra una fase e l'altra si lanciano a mano. Il 29/11 è stata
+percorsa per intero su una nuova registrazione di 10 minuti, con ricerche passate dal selettore versione 9, e
+pubblicata con una dashboard che mostra quando emergono i claim, quanti hanno una fonte da leggere, da dove viene la
+candidatura e quali rivedere per primi. **La qualità di ricerca e selezione delle fonti non è dimostrata:** su 7 claim
+ricercabili 6 hanno una candidata dopo la lettura dell'agente, ma il selettore automatico ha accettato una sola fonte,
+su una pagina che il flusso normale non avrebbe aperto. Non c'è alcun verdetto automatico affidabile e nessun claim
+reale ha ricevuto una revisione umana. Si riparte dai due limiti emersi sull'SRT (fonti pertinenti scartate, fatti
+saltati in estrazione) e dalla prova della regola sulle riprese («lo ha fatto») su nuovi claim PDF e fonti reali.
+
+**Consultabile anche a Docker spento:** [rapporto sintetico con immagini della dashboard](prova_webtv_20261129/README.md).
+
+## Prova del 29/11: passaggi effettivamente eseguiti
+
+Registrazione `webtv_20261129_0905` (SENATO_1_001, 600 secondi, 09:05:40; seduta `sen_1ea8cbc2b127b259130f`). Il canale
+trasmetteva un palinsesto di repertorio: la data della registrazione non è quella dei discorsi né dei fatti.
+
+| Passaggio | Che cosa è stato fatto ed esito |
+|---|---|
+| Servizi | Avviati namenode, datanode, spark-master, spark-worker, elasticsearch e kibana con Docker Compose |
+| Acquisizione e trascrizione | Dal flusso di Senato Web TV: 10 file WAV e SRT con whisper.cpp |
+| Estrazione | 16 claim dall'SRT con le regole del notebook, LLM spenti |
+| Ricerca | Classificazione fissata prima delle ricerche; query scritte dall'agente ed eseguite con il flusso del notebook; **23 chiamate Tavily basic**, tutte riuscite, al massimo 5 per claim. 43 letture di documenti (29 indirizzi distinti), 27 tentativi di recupero falliti |
+| Archiviazione e indice | HDFS, batch Spark in Parquet, Elasticsearch: controlli superati |
+| Conteggi | ID, categorie, minuti e provenienza uguali in CSV, Parquet ed Elasticsearch |
+| Dashboard | Verificata con un browser senza finestra (grafici, clic, filtri, apertura di una riga), controllata anche su altre due registrazioni e su un resoconto PDF |
+| Riascolto e riesecuzione | Estratto un passaggio dall'audio registrato; notebook rieseguito a rete spenta senza modifiche ai CSV |
+
+| Risultato | Claim |
+|---|---|
+| **Esaminati** | **16** |
+| **Ricercabili** | **7** (gli altri 9 non sono verificabili dal contesto) |
+| **Con fonte candidata dopo la lettura dell'agente** | **6** (16 fonti) |
+| Cercati senza fonte utile | 1 |
+| **Con almeno una candidatura automatica** | **1** |
+| Con candidature emerse solo dalla lettura | 5 |
+
+**L'«1 con candidata automatica» va letto con la sua condizione:** la fonte accettata dal selettore era il quarto
+risultato, oltre il limite di 3 documenti per ricerca, ed è stata aperta a mano dai risultati salvati. **Nel flusso
+normale i claim con candidata automatica sarebbero 0.** La dashboard lo scrive nel dettaglio della riga. La provenienza
+non è una revisione umana: `esito_umano` è vuoto in tutti i 16 claim.
+
+**Due limiti emersi sull'SRT:**
+
+1. **Fonti pertinenti scartate:** 15 delle 16 fonti tenute dopo la lettura erano state scartate dal selettore, tutte fra
+   i primi tre risultati (10 «parla d'altro», 3 «parole in comune sparse», 2 argomento non riconoscibile con la stessa
+   cifra). La pertinenza è un giudizio dell'agente.
+2. **Almeno un fatto saltato in estrazione:** la frase fra 01:00 e 01:13, con le cariche attribuite a Emma Bonino, non è
+   in nessun claim. Le altre eventuali omissioni non sono state contate.
+
+Per il claim sul bilancio e Simone Veil la fonte **documenta soltanto il contesto**: lo dicono il motivo di apertura e
+il dettaglio della riga. Altre discrepanze da rileggere sono nel rapporto sintetico.
 
 ## Fasi
 
 | Fase | Input | Output | Stato effettivo |
 |---|---|---|---|
-| Acquisizione video o resoconto | diretta Senato Web TV (HLS), oppure PDF stenografico scaricato a mano | `minuto_*.wav`, `segmenti.csv`, `registrazione.json`; oppure `resoconto_ufficiale.pdf` | **Funziona.** Si registra solo l'audio. Il PDF non viene scaricato da nessun notebook. Nell'ultima prova dal vivo (10 minuti) il canale trasmetteva filmati di repertorio, non il congresso indicato |
+| Acquisizione video o resoconto | diretta Senato Web TV (HLS), oppure PDF stenografico scaricato a mano | `minuto_*.wav`, `segmenti.csv`, `registrazione.json`; oppure `resoconto_ufficiale.pdf` | **Funziona**, provata di nuovo il 29/11 (10 minuti). Si registra solo l'audio. Il PDF non viene scaricato da nessun notebook |
 | Trascrizione | audio WAV | SRT per minuto e `trascrizione_completa.srt` (whisper.cpp `base` in Docker) | **Funziona, con errori di testo** (nomi e parole storpiati). Nessuna distinzione di chi parla |
-| Estrazione dei claim | resoconto PDF **oppure** SRT | `fact_checking_senato.csv` | **Funziona su sedute reali**, con regole (LLM spenti). PDF: 434 claim (seduta 476) e 1.277 righe, di cui 543 attuali (475, cartella `_verifica`). SRT: 201 claim da una registrazione del 27/11, 18 dalla prova del 28/11. L'estrazione è euristica e va riletta |
-| Ricerca delle fonti | claim, query a regole, Tavily | `tentativi_senato.csv`, documenti scaricati | **Funziona tecnicamente, qualità debole.** Tetto di chiamate per esecuzione; ogni ricerca live richiede autorizzazione. Nella prova v7 su 6 claim: 30 risultati, 19 leggibili, quasi tutti estranei. Alcune pagine di senato.it hanno una verifica anti-bot, che non viene aggirata |
-| Selezione dei brani | documenti leggibili e claim | `evidenze_senato.csv` (candidata, solo attribuzione, ritirata) | **v9 completata, provata su casi costruiti e documenti salvati.** Una candidata è una fonte da leggere, non un verdetto. Non applicata ai dati originali o pubblicati |
-| Verifica delle parti documentate | brano scelto e claim | `parte_coperta`, `parte_non_coperta`, frase che giustifica in `elementi_trovati` | **Introdotta in v8, conservata ed estesa in v9** per le affermazioni. In dubbio la parte resta aperta; una candidata può non documentare nulla. Il contenuto si basa ancora sulle parole. Decisioni, eventi di un atto ed elenchi usano la copertura precedente |
-| Revisione umana | claim ed evidenze nei CSV | `stato_revisione`, `esito_umano`, `note_revisore` | **Prevista, non esercitata su dati reali:** nelle quattro cartelle i claim con `esito_umano` sono 0. La protezione al riesame è stata provata su copie, con una revisione inserita per prova |
-| Pubblicazione dei risultati | CSV della cartella | HDFS, Parquet, indice Elasticsearch, dashboard Kibana | **Collegata, a comandi manuali.** Ultimo stato verificato: 1.930 documenti nell'indice, 1.195 claim correnti uguali in CSV, Parquet, Elasticsearch e Kibana. Non rieseguita dopo le modifiche v7–v9 |
+| Estrazione dei claim | resoconto PDF **oppure** SRT | `fact_checking_senato.csv` | **Funziona su sedute reali**, con regole (LLM spenti). PDF: 434 claim (seduta 476) e 1.277 righe, di cui 543 attuali (475, cartella `_verifica`). SRT: 201 claim (27/11), 18 (28/11), 16 (29/11). Euristica, da rileggere: il 29/11 ha saltato almeno un fatto |
+| Ricerca delle fonti | claim, query a regole, Tavily | `tentativi_senato.csv`, documenti scaricati | **Funziona tecnicamente, qualità debole.** Tetto di chiamate per esecuzione; ogni ricerca live richiede autorizzazione. Il 29/11: 23 chiamate, con **query scritte dall'agente**, non generate dalle regole del notebook. Alcune pagine di senato.it hanno una verifica anti-bot, che non viene aggirata |
+| Selezione dei brani | documenti leggibili e claim | `evidenze_senato.csv` (candidata, solo attribuzione, ritirata) | **v9: sull'SRT del 29/11 ha accettato una sola fonte**, oltre il limite di documenti. Le candidate pubblicate per quella registrazione vengono per 15 su 16 solo dalla lettura dell'agente. Una candidata è una fonte da leggere, non un verdetto. La v9 non è applicata ai dati delle altre sessioni |
+| Verifica delle parti documentate | brano scelto e claim | `parte_coperta`, `parte_non_coperta`, frase che giustifica in `elementi_trovati` | **Introdotta in v8, conservata ed estesa in v9** per le affermazioni. In dubbio la parte resta aperta; una candidata può non documentare nulla. Il contenuto si basa ancora sulle parole. Per le 16 fonti del 29/11 le parti sono state scritte dall'agente |
+| Revisione umana | claim ed evidenze nei CSV | `stato_revisione`, `esito_umano`, `note_revisore` | **Prevista, non esercitata su dati reali:** i claim con `esito_umano` sono 0. La protezione al riesame è stata provata su copie, con una revisione inserita per prova |
+| Pubblicazione dei risultati | CSV della cartella | HDFS, Parquet, indice Elasticsearch, dashboard Kibana | **Collegata, a comandi manuali, rieseguita il 29/11:** 1.946 documenti nell'indice, 1.211 claim correnti, 5 sessioni, 8 claim correnti con fonte candidata. Dashboard con analisi delle verifiche (29 oggetti) |
 
 ## HDFS, Spark, Elasticsearch, Kibana, Kafka
 
@@ -33,64 +76,43 @@ prima**.
 | Kibana | **Sì** | [kibana_dashboard.py](../workers/kibana_dashboard.py) importa [senato_claim.ndjson](../kibana/senato_claim.ndjson); legge l'alias | — |
 | Kafka | **No** | nessun codice o notebook della pipeline lo usa | presente in `docker-compose.yml`; il README principale segnala la prova di produzione e consumo di messaggi |
 
-Nessuna orchestrazione: dopo una modifica ai CSV vanno rilanciati archiviazione e indicizzazione. In questa chiusura i
-container non sono stati controllati né rieseguiti: lo stato di pubblicazione è quello della prova precedente del
-28/11. L'indice contiene evidenze prodotte da selettori precedenti.
+Nessuna orchestrazione: dopo una modifica ai CSV vanno rilanciati archiviazione e indicizzazione. Il 29/11 HDFS,
+Spark, Elasticsearch e Kibana sono stati eseguiti e controllati. Per le sessioni precedenti l'indice contiene evidenze
+prodotte da selettori precedenti.
 
-## Che cosa è cambiato rispetto alla v8
+## Dashboard: analisi delle verifiche
 
-- **Emendamenti e ordini del giorno** ([voci.py](../workers/voci.py)): se il claim ne cita il numero, si cercano nel
-  documento i passaggi su quel numero e sullo stesso atto. Si distinguono **numero assente** (la candidata resta, la
-  frase del claim che cita il numero è aperta), **numero diverso o altro atto** (abbinamento `incompatibile`, salvo
-  parti indipendenti) e **atto non confermato** (candidata con quella frase aperta). Una legislatura diversa è un altro
-  atto.
+- **Claim per minuto** (compresi i minuti a zero) e **cinque categorie esclusive**: con fonte candidata, cercato senza
+  fonte utile, non verificabile dal contesto, in sospeso, non ancora esaminato.
+- **Provenienza per claim distinti:** almeno una candidatura automatica, oppure solo dalla lettura dell'agente. Si
+  ricava dal registro dei tentativi (voce «raccolto»); aprendo una riga, «Candidature: dettaglio» dice per ogni fonte
+  provenienza, parte documentata e parte aperta.
+- **Tabella «Quali rivedere per primi»**; il clic sulle barre filtra la dashboard. La revisione umana resta nel campo
+  «Esito umano», separato da categoria e provenienza.
+
+## Selettore v9: che cosa è cambiato rispetto alla v8
+
+- **Emendamenti e ordini del giorno** ([voci.py](../workers/voci.py)): si cercano i passaggi sullo stesso numero e atto;
+  numero assente, numero diverso, altro atto e atto non confermato sono distinti.
 - **«Lo ha fatto», «farlo»** ([antecedente.py](../workers/antecedente.py)): con un solo antecedente nello stesso
-  intervento, azione e oggetto entrano nella scelta del brano, con la soglia di sempre; i nomi propri dell'oggetto
-  devono comparire. Solo claim PDF con oratore: l'SRT non garantisce lo stesso intervento.
-- Nel notebook cambia solo il passaggio del campo `contesto_intervento`; le query dei 1.767 claim controllati sono
-  identiche. `SELECTOR_VERSION = 9`.
-- La copertura per parti (v8, [copertura.py](../workers/copertura.py)) resta: il numero ora vincola tutta la frase del
-  claim che lo cita quando il passaggio giusto non è stabilito.
+  intervento, azione e oggetto entrano nella scelta del brano. Solo claim PDF con oratore.
+- Offline, su 454 abbinamenti in cache i candidati passano da 80 a 70: eliminati 10 abbinamenti errati sugli
+  emendamenti (lettura dell'agente). Nessuna nuova fonte reale recuperata.
+- **Per le riprese il recupero è stato osservato solo su casi costruiti** (14/15 attese, 6/10 fonti utili; emendamenti
+  14/14), scritti dallo stesso autore del codice: non è una prova cieca.
 
 ## Test eseguiti
 
-- **222 test superati, offline** (`python -m unittest discover -s tests`).
-- 29 casi nuovi costruiti, con giudizio atteso fissato prima di scrivere le due modifiche, su quattro varianti.
-- Regressione offline su 19 documenti, 15 documenti e **454 abbinamenti in cache**, compresi i brani scartati dalla v8.
-- Riesame dei risultati salvati su **copie**: nessuna chiamata di ricerca, storico non accorciato, revisione umana di
-  prova non toccata, seconda esecuzione senza nuovi riesami.
-- Notebook reale con rete bloccata su una **copia** della seduta 476: tutte le celle superate.
-
-## Osservazioni
-
-### Dati reali già noti
-
-- **454 abbinamenti in cache: i candidati passano da 80 a 70. Eliminati 10 abbinamenti errati sugli emendamenti**
-  (numero diverso o assente dal documento, oppure XVII legislatura per un claim della XIX). Il giudizio di «errato» è
-  una lettura dell'agente, non una revisione umana; in quella lettura non risultano fonti utili perse.
-- **Nessuna nuova fonte reale recuperata.** La scelta di un passaggio giusto lontano nello stesso documento è provata
-  solo sui casi costruiti.
-- Restano 9 candidati dubbi su claim con numeri, con numero assente: ora non documentano alcuna parte.
-- Sui 19 e sui 15 documenti non cambiano le candidature (3 e 2). Sui tre documenti di A2 non cambia nulla.
-- La cache non contiene claim con «lo ha fatto» o «farlo»: **non misura la regola sulle riprese**.
-
-### Casi nuovi (costruiti)
-
-| Versione | Emendamenti: attese rispettate | Riprese: attese rispettate | Riprese: fonti utili recuperate |
-|---|---|---|---|
-| v8 | 5/14 | 8/15 | 0/10 |
-| solo emendamenti | 14/14 | 8/15 | 0/10 |
-| solo riprese | 5/14 | 14/15 | 6/10 |
-| v9 | 14/14 | 14/15 | 6/10 |
-
-**Per le riprese come «lo ha fatto» il recupero è stato osservato solo nei casi costruiti** (compresa la frase con
-attribuzione esplicita a partire da claim e contesto reali di A2, con fonte costruita). Casi e codice hanno lo stesso
-autore: non è una prova cieca. Dopo la prima esecuzione, regressione e sonde hanno trovato tre errori che i casi non
-vedevano (atto non indicato trattato come lo stesso; parere documentato su altri emendamenti; «decreti Salvini» scambiati
-per «decreti Bersani»), poi corretti e coperti da test. Il 28/29 sopravvaluta la robustezza.
+- **227 test superati, offline** (`python -m unittest discover -s tests`).
+- 29/11: conteggi calcolati a parte su CSV, Parquet ed Elasticsearch; controlli in Kibana; notebook reale a rete spenta
+  sulla cartella del 29/11, con i CSV invariati.
+- v9: 29 casi costruiti con attese fissate prima, regressione su 19 documenti, 15 documenti e 454 abbinamenti in cache,
+  riesame su copie.
 
 ## Limiti che restano
 
+- SRT: il selettore scarta fonti pertinenti e l'estrazione salta almeno un fatto (prova del 29/11, sopra).
+- Documenti: 27 tentativi di recupero falliti il 29/11; il limite di 3 documenti per ricerca lascia fuori risultati.
 - Ricerca: molte pagine estranee; query lunghe; a volte i nomi necessari restano nel contesto e non entrano nella query.
 - Emendamenti: non riconosciute le voci di allegato senza la parola «emendamento» e i numeri non puntati; gli intervalli
   restano da controllare; lo stesso atto si riconosce dalle citazioni vicine; senza atto nel claim la frase resta aperta.
@@ -107,13 +129,18 @@ Tutti in `prove/valutazione/`: [qualità del fact-checking](../prove/valutazione
 [correzione del selettore (v7)](../prove/valutazione/20261128_correzione_selettore/confronto.md),
 [v7 su sei claim nuovi](../prove/valutazione/20261128_selettore_v7/rapporto.md),
 [copertura (v8)](../prove/valutazione/20261128_copertura_v8/rapporto.md),
-[selezione (v9)](../prove/valutazione/20261128_selezione_v9/rapporto.md). I rapporti più vecchi descrivono lo stato di
+[selezione (v9)](../prove/valutazione/20261128_selezione_v9/rapporto.md),
+[analisi delle verifiche del 29/11](../prove/valutazione/20261129_analisi_verifiche/rapporto.md). I rapporti più vecchi descrivono lo stato di
 allora; alcuni loro collegamenti puntano a file rimasti in locale.
 
 ## Che cosa non è nel repository
 
 Il repository è pubblico. Restano solo sul PC di lavoro (esclusi da [.gitignore](../.gitignore)):
 
+- **Sessione del 29/11:** `prove/live/senatoweb_runs/webtv_20261129_0905/` (WAV, SRT, CSV, documenti scaricati, clip di
+  riascolto, controlli, backup, anche degli oggetti Kibana). Della sua valutazione restano locali le cartelle `kibana/` e
+  `kibana_prima/` (immagini e testi di lavoro, copia degli oggetti installati). Gli script di quella valutazione si
+  rieseguono solo con la cartella della sessione.
 - **Registrazioni:** `prove/live/senatoweb_runs/20261127_113310/` e `webtv_20261128_1853/` (audio, SRT, CSV),
   `prove/live/senato_1h/` (circa 22 minuti), `prove/live/senato_10min.wav`, `prova_live.wav`; il video
   `prove/live/tg_comparison/20261126_115009/tg1/tg1.mkv` (598 MB).
@@ -133,12 +160,16 @@ di questi file nel repository.**
 
 ## Da dove ripartire
 
-**Cartella della seduta:** `prove/archivio/senato/2026-11-17_seduta_476/` (PDF), insieme a
-`prove/archivio/senato/2026-11-11_seduta_475_verifica/`.
+**Primo punto, senza nuove ricerche:** sui documenti salvati del 29/11 studiare perché il selettore scarta le fonti
+pertinenti su frasi lunghe e trascritte male, e rileggere l'SRT per contare i fatti saltati. I 16 claim sono ormai dati
+di sviluppo: una correzione va provata su un'altra registrazione, con i giudizi fissati prima.
+
+**Secondo punto:** la regola sulle riprese. **Cartella della seduta:** `prove/archivio/senato/2026-11-17_seduta_476/`
+(PDF), insieme a `prove/archivio/senato/2026-11-11_seduta_475_verifica/`.
 
 **Attenzione:** eseguire [fact_checking_senato.ipynb](../notebooks/fact_checking_senato.ipynb) su una cartella con
-risultati salvati li **riesamina con la v9 anche con `SEARCH_ENABLED = False`**. Usare una copia. La `SESSION_DIRECTORY`
-salvata nel notebook punta ancora alla cartella `webtv_20261128_1853`.
+risultati salvati da versioni precedenti li **riesamina con la v9 anche con `SEARCH_ENABLED = False`**. Usare una copia.
+La `SESSION_DIRECTORY` salvata nel notebook punta ancora alla cartella `webtv_20261128_1853`.
 
 ```powershell
 # 1. Controllo di partenza

@@ -40,6 +40,13 @@ class SavedObjectsTest(unittest.TestCase):
             self.assertEqual(set(linked), {p["panelIndex"] for p in panels if p["type"] != "markdown"})
             for key in linked.values():
                 attributes = self.by_key[key]["attributes"]
+                if key[0] == "visualization":  # il filtro dell'insieme sta nella query del grafico
+                    spec = json.loads(json.loads(attributes["visState"])["params"]["spec"])
+                    url = spec["data"][0]["url"]
+                    self.assertEqual(url["body"]["aggs"]["insieme"]["filter"], {"term": {"corrente": definition["current"]}})
+                    self.assertTrue(url["%context%"])  # filtri e ricerca della dashboard valgono anche qui
+                    self.assertEqual(url["index"], es_claim.ALIAS)
+                    continue
                 if key[0] == "lens":
                     filters = attributes["state"]["filters"]
                 else:
@@ -49,6 +56,28 @@ class SavedObjectsTest(unittest.TestCase):
             banner = panels[0]["embeddableConfig"]["content"]
             self.assertIn(f"Stai consultando: **{definition['title']}**", banner)
             self.assertIn(k.DASHBOARD_ID[definition["other"]], banner)
+
+    def test_the_analysis_charts_use_indexed_fields_and_filter_on_click(self):
+        for set_name, definition in k.SETS.items():
+            for spec, field in ((k.minute_spec(definition["current"]), "minuto_inizio"),
+                                (k.category_spec(definition["current"]), "categoria_verifica"),
+                                (k.origin_spec(definition["current"]), "provenienza_candidate")):
+                text = json.dumps(spec)
+                for name in re.findall(r'"field": "(minuto_inizio|registrazione_minuti|seduta_id|categoria_verifica)"', text):
+                    self.assertIn(name, es_claim.mappings()["properties"])
+                update = spec["signals"][0]["on"][0]["update"]
+                self.assertIn(f"match_phrase: {{{field}:", update)
+                self.assertIn(k.DATA_VIEW, update)
+        # In Vega ogni segno con un nome è anche un insieme di dati: gli stessi nomi rompono il grafico.
+        for spec in (k.minute_spec(True), k.category_spec(True), k.origin_spec(True)):
+            data, marks = [d["name"] for d in spec["data"]], [m["name"] for m in spec["marks"] if "name" in m]
+            self.assertEqual(len(data + marks), len(set(data + marks)), data + marks)
+            self.assertLessEqual({m["from"]["data"] for m in spec["marks"] if "from" in m}, set(data))
+        # I minuti vengono dalla durata, non dai claim: anche quelli a zero hanno una posizione.
+        self.assertIn("sequence(1, datum.durata.value + 1)", json.dumps(k.minute_spec(True)))
+        # Tutte le categorie sono elencate: quella con zero claim resta visibile.
+        shown = [row["categoria"] for row in k.category_spec(True)["data"][2]["values"]]
+        self.assertEqual(shown, list(es_claim.CATEGORIES))
 
     def test_the_four_indicators_count_documents_with_the_view_flags(self):
         for set_name, definition in k.SETS.items():

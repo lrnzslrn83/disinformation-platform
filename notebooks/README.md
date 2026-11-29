@@ -426,7 +426,7 @@ dashboard. Senza `--apri` stampa soltanto i collegamenti:
 - Claim correnti: <http://127.0.0.1:5601/app/dashboards#/view/disinfo-senato-claim-correnti>
 - Claim storici: <http://127.0.0.1:5601/app/dashboards#/view/disinfo-senato-claim-storici>
 
-Ripetere il comando aggiorna gli stessi 21 oggetti (ID fissi), **sovrascrivendo le modifiche fatte a mano** a quegli
+Ripetere il comando aggiorna gli stessi 29 oggetti (ID fissi), **sovrascrivendo le modifiche fatte a mano** a quegli
 oggetti: per personalizzare, salva una copia con un altro nome. Il file si può importare anche da *Stack Management >
 Saved Objects*. È preparato per Kibana 9.5 (la versione di `docker-compose.yml`). Per cambiare la dashboard si
 modifica [kibana_dashboard.py](../workers/kibana_dashboard.py) e si rigenera il file con `--genera`.
@@ -450,6 +450,26 @@ non c'è un campo temporale.
 **Aggiornamenti.** La data view `disinfo-senato-claim` legge l'alias, senza asterisco: nuove versioni dell'indice e
 nuove sedute PDF o SRT compaiono con «Refresh» o ricaricando la pagina, senza reinstallare. I numeri non sono salvati
 nella dashboard.
+
+**Analisi delle verifiche.** Sotto gli indicatori:
+
+- **Quando emergono i claim:** barre per minuto di inizio (1 = da 00:00 a 00:59), una volta per claim, con i minuti a
+  zero. La durata viene dalla trascrizione archiviata su HDFS. Per leggere i minuti scegli una sola registrazione; i
+  resoconti PDF non hanno minuti.
+- **Quanti hanno trovato una fonte:** categorie esclusive che sommano ai claim della selezione (con fonte candidata,
+  cercato senza fonte utile, non verificabile dal contesto, in sospeso, non ancora esaminato).
+- **Da dove vengono le candidature:** claim distinti con almeno una candidatura automatica, oppure con candidature
+  emerse solo dalla lettura di chi analizza. La decisione automatica viene dal registro dei tentativi; aprendo una riga,
+  «Candidature: dettaglio» riporta per ogni fonte provenienza, parte documentata e parte aperta. Una candidatura
+  automatica su una pagina aperta a mano oltre il limite è segnalata. Nessuna delle due è una revisione umana.
+- **Quali rivedere per primi:** citazione, timestamp, tentativi, candidate, perché resta aperto, esito umano e
+  indirizzi delle candidate, ordinati per priorità di lettura.
+
+Un clic su una barra aggiunge il filtro corrispondente (si toglie dalla barra dei filtri; Kibana lo ricorda finché
+resta aperta la sessione). Le regole di categoria, motivo e priorità sono in [es_claim.py](../workers/es_claim.py).
+`verificabilita` e `motivo_apertura` sono colonne facoltative di `fact_checking_senato.csv`, compilate da chi legge i
+claim: senza, un claim mai cercato risulta «non ancora esaminato». **Nessuna di queste voci è un giudizio sulla
+veridicità**: lo è solo `esito_umano`.
 
 **Stato della ricerca.** Tabella, filtro e distribuzione usano il campo `stato_ricerca_filtro` dell'indice
 (sezione 7); la dashboard non calcola nulla e aggiunge soltanto le etichette, prese dalla stessa regola. Aprendo una

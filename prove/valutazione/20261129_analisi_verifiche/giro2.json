@@ -1,0 +1,7 @@
+[
+ {"claim_id": "clm_cac8cf70e3e4789a433f", "fatto": "F01", "n": 2, "query": "morta Emma Bonino a 78 anni storica leader radicale", "motivo": "Secondo giro: nel primo giro nessuna pagina leggibile sul fatto."},
+ {"claim_id": "clm_495eb0f7811dc2114e11", "fatto": "F02", "n": 2, "query": "1994 XII legislatura Emma Bonino presidente di gruppo parlamentare Camera Conferenza dei presidenti di gruppo", "motivo": "Secondo giro: Wikipedia riporta incarichi di capogruppo solo fino al 1983."},
+ {"claim_id": "clm_c61e22f68697203c4c1c", "fatto": "F04", "n": 2, "query": "Raffaele Costa vicesegretario del Partito Liberale Italiano biografia politico di Mondovì", "motivo": "Secondo giro: documentato l'ultimo segretario, non l'incarico di vicesegretario. Ultima chiamata del claim."},
+ {"claim_id": "clm_f844b6c9c748200401a7", "fatto": "F09", "n": 2, "query": "European Parliament rejects 1980 Community budget December 1979 President Simone Veil declares", "motivo": "Secondo giro: il primo giro ha trovato solo il discorso di luglio 1979."},
+ {"claim_id": "clm_5ca9cd7482572e680af5", "fatto": "F10", "n": 2, "query": "Simone Veil politica francese ministro della Sanità, prima presidente del Parlamento europeo eletto nel 1979", "motivo": "Secondo giro: il primo giro non ha trovato pagine sui ruoli."}
+]

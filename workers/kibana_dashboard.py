@@ -29,7 +29,8 @@ SUPPORTED_VERSION = "9.5"
 DATA_VIEW = es_claim.ALIAS  # id della data view uguale al nome dell'alias
 PREFIX = "disinfo-senato"
 # Versioni di migrazione dei saved object in Kibana 9.5.6, lette da un'esportazione della stessa installazione.
-MIGRATION = {"index-pattern": "8.0.0", "lens": "10.1.0", "search": "10.13.0", "dashboard": "10.3.0"}
+MIGRATION = {"index-pattern": "8.0.0", "lens": "10.1.0", "search": "10.13.0", "dashboard": "10.3.0",
+             "visualization": "8.5.0"}
 
 # I due insiemi: ogni pannello porta il proprio filtro, quindi filtri e ricerche della dashboard possono solo
 # restringerlo. Non c'è un modo di mescolare per errore correnti e storici sotto la stessa etichetta.
@@ -60,14 +61,25 @@ LABELS = {
     "fonte_candidata_etichetta": "Fonte candidata",
     "esito_umano_etichetta": "Esito umano", "insieme_etichetta": "Insieme", "claim_id": "ID claim",
     "esito_proposto": "Esito proposto (automatico)", "percorso_fonte_hdfs": "Fonte su HDFS", "parlante": "Parlante",
+    "categoria_verifica": "Categoria di verifica", "motivo_aperto": "Perché resta aperto",
+    "priorita_revisione": "Priorità", "minuto_inizio": "Minuto", "fonti_candidate": "Fonti candidate (indirizzi)",
+    "provenienza_candidate": "Provenienza candidature", "candidature_dettaglio": "Candidature: dettaglio",
+    "n_candidate_automatiche": "Candidate automatiche", "n_candidate_solo_lettura": "Candidate da sola lettura",
 }
+REVIEW_COLUMNS = (
+    ("priorita_revisione", 80), ("citazione", 420), ("riferimento_fonte", 190), ("categoria_verifica", 170),
+    ("provenienza_candidate", 190),
+    ("n_tentativi", 90), ("n_evidenze_candidate", 100), ("motivo_aperto", 420), ("esito_umano_etichetta", 150),
+    ("fonti_candidate", 360), ("claim_id", 230),
+)
 TABLE_COLUMNS = (  # (campo, larghezza in pixel): fisse, così su schermi stretti la citazione resta leggibile
     ("citazione", 480), ("seduta_id", 180), ("evento_titolo", 220), ("riferimento_fonte", 190), ("n_evidenze", 95),
     ("n_evidenze_candidate", 100), ("n_tentativi", 90), ("stato_revisione", 130), ("stato_ricerca_filtro", 150),
     ("esito_umano_etichetta", 150), ("insieme_etichetta", 90),
 )
 CONTROLS = (  # (campo, titolo, larghezza)
-    ("seduta_id", "Seduta o registrazione", "large"), ("stato_ricerca_filtro", "Stato ricerca", "medium"),
+    ("seduta_id", "Seduta o registrazione", "large"), ("categoria_verifica", "Categoria di verifica", "medium"),
+    ("stato_ricerca_filtro", "Stato ricerca", "medium"),
     ("fonte_candidata_etichetta", "Fonte candidata", "medium"), ("stato_revisione", "Stato revisione", "medium"),
     ("esito_umano_etichetta", "Esito umano", "medium"),
 )
@@ -75,7 +87,9 @@ CONTROLS = (  # (campo, titolo, larghezza)
 REQUIRED_FIELDS = {
     "seduta_id", "claim_id", "citazione", "corrente", "ha_fonte_candidata", "da_revisionare", "in_coda_di_riesame",
     "stato_ricerca_filtro", "stato_ricerca", "stato_revisione", "esito_umano", "riferimento_fonte", "n_evidenze",
-    "n_evidenze_candidate", "n_tentativi", "cartella_origine",
+    "n_evidenze_candidate", "n_tentativi", "cartella_origine", "categoria_verifica", "motivo_aperto",
+    "priorita_revisione", "minuto_inizio", "registrazione_minuti", "fonti_candidate", "provenienza_candidate",
+    "candidature_dettaglio",
 }
 
 
@@ -179,27 +193,203 @@ def sessions_table(set_name: str) -> dict:
 
 
 def claim_table(set_name: str) -> dict:
+    return saved_search(set_name, f"{PREFIX}-{set_name}-tabella",
+                        f"Claim uno per uno ({SETS[set_name]['title'].lower()})", TABLE_COLUMNS,
+                        [["seduta_id", "asc"]], "Claim")
+
+
+def saved_search(set_name: str, identifier: str, title: str, table_columns: tuple, sort: list, label: str) -> dict:
     reference = "kibanaSavedObjectMeta.searchSourceJSON.index"
     filter_reference = "kibanaSavedObjectMeta.searchSourceJSON.filter[0].meta.index"
     source = {"query": {"language": "kuery", "query": ""}, "indexRefName": reference,
               "filter": [set_filter(SETS[set_name]["current"], filter_reference, "indexRefName")]}
-    columns = [name for name, _ in TABLE_COLUMNS]
+    columns = [name for name, _ in table_columns]
     # Dalla 9.5 le impostazioni di una ricerca salvata stanno nelle schede di Discover (una sola, con ID stabile).
     tab = {
         "columns": columns,
-        "sort": [["seduta_id", "asc"]], "rowHeight": 5, "headerRowHeight": 2, "rowsPerPage": 25, "sampleSize": 500,
-        "grid": {"columns": {name: {"width": width} for name, width in TABLE_COLUMNS if width}},
+        "sort": sort, "rowHeight": 5, "headerRowHeight": 2, "rowsPerPage": 25, "sampleSize": 500,
+        "grid": {"columns": {name: {"width": width} for name, width in table_columns if width}},
         "hideChart": True, "isTextBasedQuery": False, "timeRestore": False,
         "kibanaSavedObjectMeta": {"searchSourceJSON": compact(source)},
     }
-    identifier = f"{PREFIX}-{set_name}-tabella"
     attributes = {
-        "title": f"Claim uno per uno ({SETS[set_name]['title'].lower()})", "description": "",
-        "tabs": [{"id": str(uuid.uuid5(uuid.NAMESPACE_URL, identifier)), "label": "Claim", "attributes": tab}],
+        "title": title, "description": "",
+        "tabs": [{"id": str(uuid.uuid5(uuid.NAMESPACE_URL, identifier)), "label": label, "attributes": tab}],
     }
     return saved_object("search", identifier, attributes, [
         {"type": "index-pattern", "id": DATA_VIEW, "name": reference},
         {"type": "index-pattern", "id": DATA_VIEW, "name": filter_reference}])
+
+
+# --- Analisi delle verifiche ------------------------------------------------------------------------------
+# Due grafici Vega: Lens non disegna i minuti senza claim in testa o in coda. Interrogano l'alias con i filtri e la
+# ricerca della dashboard (%context%), quindi valgono per qualunque registrazione scelta; un clic su una barra aggiunge
+# il filtro corrispondente, che restringe anche la tabella.
+
+TEXT_COLOR = "#7B8496"
+
+
+def _vega_query(current: bool, aggregations: dict) -> dict:
+    return {"name": "risposta", "format": {"property": "aggregations.insieme"},
+            "url": {"%context%": True, "index": es_claim.ALIAS, "body": {"size": 0, "aggs": {"insieme": {
+                "filter": {"term": {"corrente": current}}, "aggs": aggregations}}}}}
+
+
+def _flatten(name: str, field: str, key: str) -> dict:
+    return {"name": name, "source": "risposta", "transform": [
+        {"type": "flatten", "fields": [f"{field}.buckets"], "as": ["gruppo"]},
+        {"type": "formula", "expr": "datum.gruppo.key", "as": key},
+        {"type": "formula", "expr": "datum.gruppo.doc_count", "as": "claim"}]}
+
+
+def _base_spec() -> dict:
+    return {"$schema": "https://vega.github.io/schema/vega/v5.json", "config": {"kibana": {"renderer": "svg"}},
+            "autosize": {"type": "fit", "contains": "padding"}, "padding": {"left": 6, "right": 16, "top": 6, "bottom": 6}}
+
+
+def _text(source: str | None, **encode: Any) -> dict:
+    mark = {"type": "text", "encode": {"update": {"fill": {"value": TEXT_COLOR}, **encode}}}
+    if source:
+        mark["from"] = {"data": source}
+    return mark
+
+
+def minute_spec(current: bool) -> dict:
+    """Claim per minuto di inizio: ogni claim una volta; i minuti senza claim restano con zero."""
+    click = (f"kibanaAddFilter({{match_phrase: {{minuto_inizio: datum.minuto}}}}, '{DATA_VIEW}', "
+             "'Minuto ' + datum.minuto)")
+    return {**_base_spec(), "padding": {"left": 6, "right": 16, "top": 26, "bottom": 6},
+            "data": [
+                _vega_query(current, {"minuti": {"terms": {"field": "minuto_inizio", "size": 5000}},
+                                      "durata": {"max": {"field": "registrazione_minuti"}},
+                                      "sedute": {"cardinality": {"field": "seduta_id"}}}),
+                _flatten("conteggi", "minuti", "minuto"),
+                {"name": "somma", "source": "conteggi", "transform": [
+                    {"type": "aggregate", "ops": ["sum"], "fields": ["claim"], "as": ["totale"]}]},
+                {"name": "minuti", "source": "risposta", "transform": [
+                    {"type": "formula", "expr": "datum.durata.value ? sequence(1, datum.durata.value + 1) : []", "as": "serie"},
+                    {"type": "flatten", "fields": ["serie"], "as": ["minuto"]},
+                    {"type": "project", "fields": ["minuto"]},
+                    {"type": "lookup", "from": "conteggi", "key": "minuto", "fields": ["minuto"], "values": ["claim"],
+                     "as": ["claim"], "default": 0}]},
+            ],
+            "signals": [{"name": "filtra", "value": None,
+                         "on": [{"events": "@aree:click, @barre:click", "update": click}]}],
+            "scales": [
+                {"name": "x", "type": "band", "domain": {"data": "minuti", "field": "minuto"}, "range": "width",
+                 "paddingInner": 0.2},
+                {"name": "y", "type": "linear", "domain": {"data": "minuti", "field": "claim"}, "range": "height",
+                 "zero": True, "nice": True, "domainMin": 0}],
+            "axes": [
+                {"orient": "bottom", "scale": "x", "title": "Minuto della registrazione (1 = da 00:00 a 00:59)",
+                 "labelOverlap": True, "labelColor": TEXT_COLOR, "titleColor": TEXT_COLOR},
+                {"orient": "left", "scale": "y", "title": "Claim", "tickMinStep": 1, "format": "d",
+                 "labelColor": TEXT_COLOR, "titleColor": TEXT_COLOR}],
+            "marks": [
+                {"type": "rect", "name": "barre", "from": {"data": "minuti"}, "encode": {"update": {
+                    "x": {"scale": "x", "field": "minuto"}, "width": {"scale": "x", "band": 1},
+                    "y": {"scale": "y", "field": "claim"}, "y2": {"scale": "y", "value": 0},
+                    "fill": {"value": "#4C78A8"}}}},
+                {**_text("minuti", x={"signal": "scale('x', datum.minuto) + bandwidth('x') / 2"},
+                         y={"signal": "scale('y', datum.claim) - 4"}, align={"value": "center"},
+                         text={"signal": "bandwidth('x') >= 13 ? '' + datum.claim : ''"}), "name": "valori"},
+                # Area trasparente su tutta l'altezza: si può cliccare anche una barra molto bassa.
+                {"type": "rect", "name": "aree", "from": {"data": "minuti"}, "encode": {"update": {
+                    "x": {"scale": "x", "field": "minuto"}, "width": {"scale": "x", "band": 1}, "y": {"value": 0},
+                    "y2": {"signal": "height"}, "fill": {"value": "#000000"}, "fillOpacity": {"value": 0},
+                    "cursor": {"value": "pointer"},
+                    "tooltip": {"signal": "{'Minuto': datum.minuto, 'Claim': datum.claim}"}}}},
+                {**_text("risposta", x={"value": 0}, y={"value": -12}, fontWeight={"value": "bold"}, text={"signal": (
+                    "!datum.durata.value ? 'Nessun claim con un minuto: selezione vuota o solo resoconti PDF' : "
+                    "datum.sedute.value > 1 ? 'Attenzione: ' + datum.sedute.value + ' registrazioni nella selezione, "
+                    "i minuti si sommano. Scegline una.' : 'Una registrazione di ' + datum.durata.value + ' minuti'")}),
+                 "name": "avviso"},
+                {**_text("somma", x={"signal": "width"}, y={"value": -12}, align={"value": "right"},
+                         text={"signal": "'Claim nel grafico: ' + datum.totale"}), "name": "totale"},
+            ]}
+
+
+def category_spec(current: bool) -> dict:
+    """Una categoria per claim: le barre sommano ai claim della selezione."""
+    values = [{"categoria": name, "facoltativa": name == es_claim.NOT_EXAMINED} for name in es_claim.CATEGORIES]
+    return bars_spec(current, "categoria_verifica", values, "Totale: ", "#72B7B2")
+
+
+def origin_spec(current: bool) -> dict:
+    """Claim distinti con candidate: almeno una automatica, oppure tutte emerse solo dalla lettura."""
+    values = [{"categoria": name, "facoltativa": False} for name in es_claim.ORIGINS]
+    return bars_spec(current, "provenienza_candidate", values, "Claim con candidata: ", "#F2A65A")
+
+
+def bars_spec(current: bool, field: str, values: list, total: str, color: str) -> dict:
+    click = f"kibanaAddFilter({{match_phrase: {{{field}: datum.categoria}}}}, '{DATA_VIEW}', datum.categoria)"
+    return {**_base_spec(), "padding": {"left": 6, "right": 36, "top": 26, "bottom": 6},
+            "data": [
+                _vega_query(current, {"categorie": {"terms": {"field": field, "size": 20}}}),
+                _flatten("conteggi", "categorie", "categoria"),
+                {"name": "elenco", "values": values, "transform": [
+                    {"type": "lookup", "from": "conteggi", "key": "categoria", "fields": ["categoria"], "values": ["claim"],
+                     "as": ["claim"], "default": 0},
+                    {"type": "filter", "expr": "!datum.facoltativa || datum.claim > 0"}]},
+                {"name": "somma", "source": "elenco", "transform": [
+                    {"type": "aggregate", "ops": ["sum"], "fields": ["claim"], "as": ["totale"]}]},
+            ],
+            "signals": [{"name": "filtra", "value": None,
+                         "on": [{"events": "@aree:click, @barre:click", "update": click}]}],
+            "scales": [
+                {"name": "y", "type": "band", "domain": {"data": "elenco", "field": "categoria"}, "range": "height",
+                 "padding": 0.2},
+                {"name": "x", "type": "linear", "domain": {"data": "elenco", "field": "claim"}, "range": "width",
+                 "zero": True, "nice": True, "domainMin": 0}],
+            "axes": [{"orient": "left", "scale": "y", "labelLimit": 220, "labelColor": TEXT_COLOR, "ticks": False},
+                     {"orient": "bottom", "scale": "x", "tickMinStep": 1, "format": "d", "title": "Claim",
+                      "labelColor": TEXT_COLOR, "titleColor": TEXT_COLOR}],
+            "marks": [
+                {"type": "rect", "name": "barre", "from": {"data": "elenco"}, "encode": {"update": {
+                    "y": {"scale": "y", "field": "categoria"}, "height": {"scale": "y", "band": 1},
+                    "x": {"scale": "x", "value": 0}, "x2": {"scale": "x", "field": "claim"},
+                    "fill": {"value": color}}}},
+                {**_text("elenco", x={"signal": "scale('x', datum.claim) + 6"},
+                         y={"signal": "scale('y', datum.categoria) + bandwidth('y') / 2"}, baseline={"value": "middle"},
+                         text={"signal": "'' + datum.claim"}), "name": "valori"},
+                {"type": "rect", "name": "aree", "from": {"data": "elenco"}, "encode": {"update": {
+                    "y": {"scale": "y", "field": "categoria"}, "height": {"scale": "y", "band": 1}, "x": {"value": 0},
+                    "x2": {"signal": "width"}, "fill": {"value": "#000000"}, "fillOpacity": {"value": 0},
+                    "cursor": {"value": "pointer"},
+                    "tooltip": {"signal": "{'Categoria': datum.categoria, 'Claim': datum.claim}"}}}},
+                {**_text("somma", x={"signal": "width"}, y={"value": -12}, align={"value": "right"},
+                         fontWeight={"value": "bold"}, text={"signal": f"'{total}' + datum.totale + ' claim'"}),
+                 "name": "totale"},
+            ]}
+
+
+def vega(set_name: str, key: str, title: str, spec: dict) -> dict:
+    state = {"title": title, "type": "vega", "aggs": [], "params": {"spec": compact(spec)}}
+    source = {"query": {"language": "kuery", "query": ""}, "filter": []}
+    return saved_object("visualization", f"{PREFIX}-{set_name}-verifiche-{key}", {
+        "title": f"{title} ({SETS[set_name]['title'].lower()})", "description": "", "version": 1,
+        "visState": compact(state), "uiStateJSON": "{}",
+        "kibanaSavedObjectMeta": {"searchSourceJSON": compact(source)}})
+
+
+def review_table(set_name: str) -> dict:
+    return saved_search(set_name, f"{PREFIX}-{set_name}-verifiche-tabella",
+                        f"Quali rivedere per primi ({SETS[set_name]['title'].lower()})", REVIEW_COLUMNS,
+                        [["priorita_revisione", "asc"], ["timestamp_inizio", "asc"]], "Claim da rivedere")
+
+
+ANALYSIS_TEXT = "\n".join([
+    "## Analisi delle verifiche",
+    "**Una fonte candidata è una fonte da leggere, non una prova**: nessun grafico di questa sezione dice se un claim "
+    "è vero. Il solo giudizio sulla veridicità è la colonna **Esito umano**.",
+    "**Provenienza:** «automatica» = accettata dal selettore, **anche su una pagina oltre il limite di documenti aperta a mano** (lo segnala il dettaglio della riga); «solo lettura» = tenuta dall'agente leggendo la pagina. "
+    "**Nessuna delle due è una revisione umana.** Aprendo una riga, il campo **Candidature: dettaglio** dice per ogni "
+    "fonte da dove viene, che cosa documenta e che cosa resta aperto.",
+    "**Clicca una barra** per filtrare la dashboard e vedere nella tabella i claim che la compongono; il filtro "
+    "compare in alto e si toglie da lì. Scegli una sola registrazione in «Seduta o registrazione» per leggere i minuti.",
+    "**Priorità** = ordine di lettura: 1 con fonte candidata (si può controllare subito), 2 in sospeso, 3 cercato senza "
+    "fonte utile, 4 non ancora esaminato, 5 non verificabile, 9 già revisionato.",
+])
 
 
 # --- Dashboard ------------------------------------------------------------------------------------------
@@ -240,13 +430,23 @@ def dashboard(set_name: str) -> list[dict]:
         distribution(set_name, "esito", "Esito umano", "esito_umano_etichetta"),
     ]
     by_session, table = sessions_table(set_name), claim_table(set_name)
+    current = SETS[set_name]["current"]
+    minutes = vega(set_name, "minuti", "Quando emergono i claim", minute_spec(current))
+    categories = vega(set_name, "categorie", "Quanti hanno trovato una fonte", category_spec(current))
+    origins = vega(set_name, "provenienza", "Da dove vengono le candidature (claim distinti)", origin_spec(current))
+    to_review = review_table(set_name)
     layout = [(item, 12 * n, 8, 12, 7) for n, item in enumerate(kpi)]
-    layout += [(item, 16 * n, 15, 16, 9) for n, item in enumerate(charts)]
-    layout += [(by_session, 0, 24, 48, 9), (table, 0, 33, 48, 30)]
+    layout += [(minutes, 0, 23, 28, 14), (categories, 28, 23, 20, 14), (origins, 0, 37, 48, 9),
+               (to_review, 0, 46, 48, 28)]
+    layout += [(item, 16 * n, 74, 16, 9) for n, item in enumerate(charts)]
+    layout += [(by_session, 0, 83, 48, 9), (table, 0, 92, 48, 30)]
 
     panels = [{"type": "markdown", "panelIndex": "avviso", "gridData": {"i": "avviso", "x": 0, "y": 0, "w": 48, "h": 8},
                "embeddableConfig": {"content": banner(set_name), "settings": {"open_links_in_new_tab": False},
                                     "hidePanelTitles": True, "hide_title": True}}]
+    panels.append({"type": "markdown", "panelIndex": "analisi", "gridData": {"i": "analisi", "x": 0, "y": 15, "w": 48, "h": 8},
+                   "embeddableConfig": {"content": ANALYSIS_TEXT, "settings": {"open_links_in_new_tab": False},
+                                        "hidePanelTitles": True, "hide_title": True}})
     references = []
     for item, x, y, width, height in layout:
         index = item["id"].removeprefix(f"{PREFIX}-{set_name}-")
@@ -280,7 +480,7 @@ def dashboard(set_name: str) -> list[dict]:
         "kibanaSavedObjectMeta": {"searchSourceJSON": compact(
             {"query": {"language": "kuery", "query": ""}, "filter": []})},
     }, references)
-    return [*kpi, *charts, by_session, table, page]
+    return [*kpi, minutes, categories, origins, to_review, *charts, by_session, table, page]
 
 
 def objects() -> list[dict]:

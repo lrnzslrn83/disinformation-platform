@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import hashlib
 import json
+import math
+import re
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -47,6 +49,11 @@ VIEW_FIELDS: dict[str, dict[str, Any]] = {
     "n_evidenze": INTEGER, "n_evidenze_candidate": INTEGER, "n_evidenze_solo_attribuzione": INTEGER,
     "n_evidenze_ritirate": INTEGER, "n_evidenze_altre_relazioni": INTEGER, "ha_fonte_candidata": BOOLEAN,
     "n_tentativi": INTEGER, "cartella_origine": KEYWORD, "versione_raw": KEYWORD,
+    "verificabilita": KEYWORD, "motivo_apertura": LONG_REFERENCE, "fonti_candidate": LONG_REFERENCE,
+    # Provenienza delle candidature (spark_elabora_sedute.candidate_origins): automatiche o solo lette dall'agente.
+    "n_candidate_automatiche": INTEGER, "n_candidate_solo_lettura": INTEGER,
+    # Testo e non keyword: con più fonti supera il limite dei termini e deve restare leggibile nel dettaglio.
+    "candidature_dettaglio": {"type": "text", "analyzer": "italian"},
 }
 # Aggiunti dall'indicizzazione per filtri e aggregazioni: derivano soltanto dai valori qui sopra.
 DERIVED_FIELDS = {
@@ -55,6 +62,12 @@ DERIVED_FIELDS = {
     "stato_ricerca_filtro": KEYWORD,  # vedi search_state(); stato_ricerca resta com'è, per la tracciabilità
     "pagine_numeri": INTEGER,
     "sottotitoli": KEYWORD,
+    "provenienza_candidate": KEYWORD,  # vedi candidate_origin(); null senza candidate
+    "categoria_verifica": KEYWORD,  # vedi verification_category()
+    "motivo_aperto": LONG_REFERENCE,
+    "priorita_revisione": INTEGER,
+    "minuto_inizio": INTEGER,  # null senza timestamp SRT
+    "registrazione_minuti": INTEGER,  # durata della trascrizione, uguale per tutti i claim della seduta
 }
 
 SETTINGS = {
@@ -133,6 +146,82 @@ def search_state_label(code: str) -> str:
     return SEARCH_STATE_LABELS.get(code, code)
 
 
+# --- Analisi delle verifiche -------------------------------------------------------------------------
+# Regole uniche per la dashboard: una sola categoria per claim (le categorie sommano al totale), perché il claim resta
+# aperto, in che ordine leggerli. Una fonte candidata è da leggere: nessuna di queste regole dice se il claim è vero.
+
+WITH_CANDIDATE = "Con fonte candidata"
+SEARCHED_NOTHING = "Cercato senza fonte utile"
+NOT_VERIFIABLE = "Non verificabile dal contesto"
+SUSPENDED = "In sospeso (errore o limite)"
+NOT_EXAMINED = "Non ancora esaminato"
+CATEGORIES = (WITH_CANDIDATE, SEARCHED_NOTHING, NOT_VERIFIABLE, SUSPENDED, NOT_EXAMINED)
+SUSPENDED_STATES = {"da_completare", "accesso_impedito", "errore_provider", "documenti_non_recuperati",
+                    "elenco_incompleto", "errore_llm", "non_eseguibile"}
+# Ordine di lettura, non di importanza né di verità. 9: già revisionato da una persona.
+REVIEW_PRIORITY = {WITH_CANDIDATE: 1, SUSPENDED: 2, SEARCHED_NOTHING: 3, NOT_EXAMINED: 4, NOT_VERIFIABLE: 5}
+SRT_TIME = re.compile(r"(\d+):(\d\d):(\d\d)[,.](\d{1,3})")
+CATEGORY_INPUTS = ("ha_fonte_candidata", "verificabilita", *SEARCH_STATE_INPUTS)
+
+
+def verification_category(row: dict[str, Any]) -> str:
+    """La categoria di un claim, dai campi di vista_claim."""
+    if row["ha_fonte_candidata"]:
+        return WITH_CANDIDATE
+    if row["verificabilita"] == "non_verificabile":
+        return NOT_VERIFIABLE
+    if search_state(row) in SUSPENDED_STATES:
+        return SUSPENDED
+    if (row["n_tentativi"] or 0) > 0:
+        return SEARCHED_NOTHING if row["ricerca_conclusa"] is True else SUSPENDED
+    return NOT_EXAMINED
+
+
+WITH_AUTOMATIC = "Almeno una candidatura automatica"
+READING_ONLY = "Solo dalla lettura dell'agente"
+ORIGINS = (WITH_AUTOMATIC, READING_ONLY)
+ORIGIN_INPUTS = ("ha_fonte_candidata", "n_candidate_automatiche")
+
+
+def candidate_origin(row: dict[str, Any]) -> str | None:
+    """Per claim, non per fonte: basta una candidatura automatica. Nessuna delle due voci è una revisione umana."""
+    if not row["ha_fonte_candidata"]:
+        return None
+    return WITH_AUTOMATIC if (row["n_candidate_automatiche"] or 0) > 0 else READING_ONLY
+
+
+def open_reason(row: dict[str, Any], category: str) -> str:
+    if row["revisione_umana_presente"]:
+        return "Revisionato da una persona: vedi l'esito umano."
+    if row["motivo_apertura"]:
+        return row["motivo_apertura"]
+    return {
+        WITH_CANDIDATE: "Fonti candidate da leggere: nessuna revisione umana.",
+        SEARCHED_NOTHING: "Ricerca conclusa senza fonti candidate: nessuna revisione umana.",
+        NOT_VERIFIABLE: "Non verificabile dal contesto.",
+        SUSPENDED: f"Ricerca non conclusa: {search_state_label(search_state(row))}.",
+        NOT_EXAMINED: "Non ancora esaminato: mai cercato e non classificato.",
+    }[category]
+
+
+def _seconds(match: re.Match) -> float:
+    hours, minutes, seconds, fraction = match.groups()
+    return int(hours) * 3600 + int(minutes) * 60 + int(seconds) + int(fraction.ljust(3, "0")) / 1000
+
+
+def start_minute(row: dict[str, Any]) -> int | None:
+    """Il minuto della registrazione in cui il claim inizia (1 = da 00:00 a 00:59). None senza timestamp SRT."""
+    match = SRT_TIME.fullmatch(str(row.get("timestamp_inizio") or "").strip())
+    return int(_seconds(match) // 60) + 1 if row.get("fonte_claim") == "srt" and match else None
+
+
+def source_minutes(srt_text: str) -> int | None:
+    """Quanti minuti copre la trascrizione, dall'ultimo sottotitolo (fino a un secondo oltre non apre un minuto)."""
+    ends = [_seconds(match) for line in srt_text.splitlines() if "-->" in line
+            for match in [SRT_TIME.search(line.split("-->", 1)[1])] if match]
+    return max(1, math.ceil((max(ends) - 1) / 60)) if ends else None
+
+
 # --- Documenti ----------------------------------------------------------------------------------------
 
 def document_id(seduta_id: str, claim_id: str) -> str:
@@ -149,7 +238,7 @@ def _list(value: str | None, kind: type) -> list | None:
         return None  # il valore originale resta comunque nel documento
 
 
-def build_document(row: dict[str, Any]) -> tuple[str, dict[str, Any]]:
+def build_document(row: dict[str, Any], minutes: int | None = None) -> tuple[str, dict[str, Any]]:
     """Una riga di vista_claim -> (_id, documento). I valori della vista restano come sono."""
     unknown, missing = set(row) - set(VIEW_FIELDS), set(VIEW_FIELDS) - set(row)
     if unknown or missing:
@@ -158,7 +247,14 @@ def build_document(row: dict[str, Any]) -> tuple[str, dict[str, Any]]:
     if not row["seduta_id"] or not row["claim_id"] or ":" in row["seduta_id"]:
         raise PublishError(f"seduta_id o claim_id non utilizzabili: {row['seduta_id']!r}, {row['claim_id']!r}")
     document = {name: row[name] for name in VIEW_FIELDS}
+    category = verification_category(row)
     document.update(
+        provenienza_candidate=candidate_origin(row),
+        categoria_verifica=category,
+        motivo_aperto=open_reason(row, category),
+        priorita_revisione=9 if row["revisione_umana_presente"] else REVIEW_PRIORITY[category],
+        minuto_inizio=start_minute(row),
+        registrazione_minuti=minutes if row["fonte_claim"] == "srt" else None,
         da_revisionare=not row["revisione_umana_presente"],
         in_coda_di_riesame=bool(row["motivo_riesame"]),
         stato_ricerca_filtro=search_state(row),
@@ -168,10 +264,11 @@ def build_document(row: dict[str, Any]) -> tuple[str, dict[str, Any]]:
     return document_id(row["seduta_id"], row["claim_id"]), document
 
 
-def build_documents(rows: Iterable[dict[str, Any]]) -> dict[str, dict[str, Any]]:
+def build_documents(rows: Iterable[dict[str, Any]], minutes: dict[str, int] | None = None) -> dict[str, dict[str, Any]]:
+    """minutes: {seduta_id: minuti della trascrizione} per le sedute da SRT."""
     documents: dict[str, dict[str, Any]] = {}
     for row in rows:
-        identifier, document = build_document(row)
+        identifier, document = build_document(row, (minutes or {}).get(row["seduta_id"]))
         if identifier in documents:
             raise PublishError(f"vista_claim ha due righe per {identifier}")
         documents[identifier] = document

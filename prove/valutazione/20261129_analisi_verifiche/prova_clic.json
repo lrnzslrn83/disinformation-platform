@@ -1,0 +1,9 @@
+[
+ {"nome": "clic_con_fonte", "seduta": "sen_1ea8cbc2b127b259130f", "clic": {"grafico": "categorie", "indice": 0}, "immagine": true},
+ {"nome": "clic_senza_fonte", "seduta": "sen_1ea8cbc2b127b259130f", "clic": {"grafico": "categorie", "indice": 1}},
+ {"nome": "clic_non_verificabile", "seduta": "sen_1ea8cbc2b127b259130f", "clic": {"grafico": "categorie", "indice": 2}},
+ {"nome": "clic_minuto_7", "seduta": "sen_1ea8cbc2b127b259130f", "clic": {"grafico": "minuti", "indice": 6}},
+ {"nome": "altra_webtv_28", "seduta": "sen_7c7a0b3eaf48822dc5d4", "immagine": true},
+ {"nome": "altra_del_27", "seduta": "sen_79a1252dec24ce577afe", "immagine": true},
+ {"nome": "altra_pdf_476", "seduta": "sen_19_476_2026_11_17"}
+]

@@ -17,6 +17,58 @@ def row(claim_id="c1", seduta_id="sen_prova", **values):
     return base
 
 
+class VerificationRulesTest(unittest.TestCase):
+    def test_each_claim_has_exactly_one_category_so_they_add_up(self):
+        cases = [
+            (dict(ha_fonte_candidata=True, n_tentativi=2, ricerca_conclusa=True, stato_ricerca="completata"), c.WITH_CANDIDATE),
+            (dict(n_tentativi=3, ricerca_conclusa=True, stato_ricerca="completata"), c.SEARCHED_NOTHING),
+            (dict(verificabilita="non_verificabile"), c.NOT_VERIFIABLE),
+            (dict(n_tentativi=1, ricerca_conclusa=False, stato_ricerca="errore_provider"), c.SUSPENDED),
+            (dict(n_tentativi=5, ricerca_conclusa=False, stato_ricerca="da_completare"), c.SUSPENDED),
+            (dict(n_tentativi=2, ricerca_conclusa=False, stato_ricerca="accesso_impedito", ha_fonte_candidata=True), c.WITH_CANDIDATE),
+            (dict(), c.NOT_EXAMINED),
+        ]
+        for values, expected in cases:
+            self.assertEqual(c.verification_category(row(**values)), expected, values)
+        documents = c.build_documents(row(f"c{i}", **values) for i, (values, _) in enumerate(cases))
+        self.assertEqual({d["categoria_verifica"] for d in documents.values()} - set(c.CATEGORIES), set())
+
+    def test_the_origin_is_counted_once_per_claim_and_is_not_a_human_review(self):
+        self.assertIsNone(c.candidate_origin(row(ha_fonte_candidata=False)))
+        mixed = row(ha_fonte_candidata=True, n_candidate_automatiche=1, n_candidate_solo_lettura=4)
+        self.assertEqual(c.candidate_origin(mixed), c.WITH_AUTOMATIC)
+        read = row(ha_fonte_candidata=True, n_candidate_automatiche=0, n_candidate_solo_lettura=3)
+        _, document = c.build_document(read)
+        self.assertEqual(document["provenienza_candidate"], c.READING_ONLY)
+        self.assertTrue(document["da_revisionare"])
+        self.assertIsNone(document["esito_umano"])
+
+    def test_the_reason_and_the_reading_order_never_stand_for_a_verdict(self):
+        _, written = c.build_document(row(ha_fonte_candidata=True, motivo_apertura="Resta aperta la data."))
+        self.assertEqual((written["motivo_aperto"], written["priorita_revisione"]), ("Resta aperta la data.", 1))
+        _, reviewed = c.build_document(row(ha_fonte_candidata=True, revisione_umana_presente=True, esito_umano="supportata"))
+        self.assertEqual(reviewed["priorita_revisione"], 9)
+        self.assertIn("persona", reviewed["motivo_aperto"])
+        self.assertIsNone(written["esito_umano"])
+
+    def test_the_minute_comes_from_the_start_time_and_the_length_from_the_transcript(self):
+        for start, minute in (("00:00:00,000", 1), ("00:00:59,990", 1), ("00:01:00,000", 2), ("01:00:05,500", 61)):
+            self.assertEqual(c.start_minute(row(fonte_claim="srt", timestamp_inizio=start)), minute)
+        self.assertIsNone(c.start_minute(row(fonte_claim="pdf", timestamp_inizio="")))
+        srt = """1
+00:00:00,000 --> 00:00:05,000
+uno
+
+2
+00:09:48,000 --> 00:10:00,020
+[Musica]
+"""
+        self.assertEqual(c.source_minutes(srt), 10)  # i minuti senza claim restano nella durata
+        self.assertIsNone(c.source_minutes("nessun sottotitolo"))
+        _, pdf = c.build_document(row(fonte_claim="pdf"), 10)
+        self.assertIsNone(pdf["registrazione_minuti"])
+
+
 class FakeElasticsearch:
     """Solo le chiamate usate dalla pubblicazione."""
 
